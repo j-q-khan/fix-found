@@ -11240,6 +11240,36 @@
       "level": "Mid level",
       "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial / explainer; last part",
       "watermark": true
+    },
+    {
+      "name": "Claude Fable 1 - Whats New and Price",
+      "series": "Claude Fable",
+      "part": 1,
+      "brand": "CLAUDE FABLE",
+      "guide": "new",
+      "title": "Claude Fable 5.2: What's New, What It Costs and Who Should Use It",
+      "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; review / what-is",
+      "watermark": true
+    },
+    {
+      "name": "Claude Fable 2 - Fable vs Opus",
+      "series": "Claude Fable",
+      "part": 2,
+      "brand": "CLAUDE FABLE",
+      "guide": "new",
+      "title": "Claude Fable vs Opus: When Anthropic's Top Model Is Worth Double",
+      "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; comparison (borderline phrase, kept by Jabran; must go deeper than Claude Opus Part 2 and link it)",
+      "watermark": true
+    },
+    {
+      "name": "Claude Fable 3 - Mythos Explained",
+      "series": "Claude Fable",
+      "part": 3,
+      "brand": "CLAUDE FABLE",
+      "guide": "new",
+      "title": "Claude Mythos 5.2 Explained: What It Is and Who Can Get It",
+      "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; explainer",
+      "watermark": true
     }
   ]
 }
