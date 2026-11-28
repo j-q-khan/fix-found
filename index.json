@@ -10653,7 +10653,7 @@
       "series": "AI Voice",
       "part": 4,
       "brand": "AI VOICE",
-      "guide": "new",
+      "guide": "render approved",
       "title": "AI Avatar Video: Make a Talking Avatar With HeyGen (Avatar 6 Tutorial)",
       "level": "Novice",
       "guide_note": "2026-11-26: approved, 4 parts (guide/ai-voice-plan.md section 2 and the top; Jabran: \"As recommended / Docs only / Auto post\"); Part 5 (free plans) not made, a free-options chapter goes in Part 1; kit guide/ai-voice-kit (board module avk.py), paths ai-voice (scripts, images, github; repo folder ai-toolbox-prompts/ai-voice), build folders guide/ai-voice-N-<slug>/, thumbnails guide/creator-thumbnails/ai-voice (thumbs2 key ai-voice); docs only: no sign-ups, no generations, no product audio, every screen a licensed docs screenshot or a drawn board labelled as drawn, output boards \"Example output\"; posting: autopost, public as each part passes every gate, one at a time, playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); colour in COLOUR-RULES.md row \"AI Voice\"; facts guide/ai-voice-facts.md ([S] rows never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aivoice.md; tutorial; stock avatars drawn, no realistic people shown as real; Synthesia as the alternative",
@@ -11024,7 +11024,7 @@
       "series": "Cursor AI",
       "part": 1,
       "brand": "CURSOR AI",
-      "guide": "new",
+      "guide": "render check",
       "title": "Cursor AI Tutorial for Beginners: Download, Set Up and Make Your First Edit",
       "guide_note": "2026-11-28: approved, 4 parts (guide/cursor-ai-plan.md §3; slug and paths cursor-ai); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; Cursor spoken as written; kit guide/cursor-ai-kit, thumbnails guide/creator-thumbnails/cursor-ai, images guide/cursor-ai-images/CREDITS.md (Cursor terms: no implied licenses, so drawn boards)",
       "watermark": true
@@ -11158,7 +11158,7 @@
       "series": "AI YouTube",
       "part": 1,
       "brand": "AI YOUTUBE",
-      "guide": "new",
+      "guide": "render check",
       "title": "AI YouTube Channel: What's Allowed, What Gets Demonetized, and the 2027 Change",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/ai-youtube-plan.md section 2; Jabran: \"Titles OK, keep Part 3, docs only, autopost at the gates\"); slug and paths ai-youtube (kit guide/ai-youtube-kit, board module aytk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-youtube); names \"AI YouTube N - ...\", so build folders guide/ai-youtube-N-<slug>/; thumbnails guide/creator-thumbnails/ai-youtube (thumbs2 key ai-youtube, prefix ayt_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/ai-youtube-images/CREDITS.md), output boards \"Example output\" on invented subjects, no realistic generated people shown as real; no income claims; never show this channel's own repo, pipeline, stats or earnings; posting: AUTOPOST public as each part passes every gate, one at a time; playlist (plan section 8) made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: all names as written (YouTube, Shorts, Ask Studio, Gemini, Gemini Omni, NotebookLM, Claude), A.I. and A.P.I. dotted, no aside; facts guide/ai-youtube-facts.md (only [F] rows spoken; prices \"was ... when checked\"); colour light violet-orchid 294 degrees (COLOUR-RULES.md); \"Not affiliated with YouTube, Google or Anthropic.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-aiyoutube.md; explainer",
@@ -11195,6 +11195,50 @@
       "title": "AI YouTube Automation: The Honest Way, Step by Step, With Claude",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/ai-youtube-plan.md section 2; Jabran: \"Titles OK, keep Part 3, docs only, autopost at the gates\"); slug and paths ai-youtube (kit guide/ai-youtube-kit, board module aytk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-youtube); names \"AI YouTube N - ...\", so build folders guide/ai-youtube-N-<slug>/; thumbnails guide/creator-thumbnails/ai-youtube (thumbs2 key ai-youtube, prefix ayt_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/ai-youtube-images/CREDITS.md), output boards \"Example output\" on invented subjects, no realistic generated people shown as real; no income claims; never show this channel's own repo, pipeline, stats or earnings; posting: AUTOPOST public as each part passes every gate, one at a time; playlist (plan section 8) made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: all names as written (YouTube, Shorts, Ask Studio, Gemini, Gemini Omni, NotebookLM, Claude), A.I. and A.P.I. dotted, no aside; facts guide/ai-youtube-facts.md (only [F] rows spoken; prices \"was ... when checked\"); colour light violet-orchid 294 degrees (COLOUR-RULES.md); \"Not affiliated with YouTube, Google or Anthropic.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-aiyoutube.md; tutorial; last part",
+      "watermark": true
+    },
+    {
+      "name": "Google Antigravity 1 - Download, Setup and First Task",
+      "series": "Google Antigravity",
+      "part": 1,
+      "brand": "GOOGLE ANTIGRAVITY",
+      "guide": "new",
+      "title": "How to Use Google Antigravity 2.0: Download, Setup and Your First Task",
+      "level": "Novice",
+      "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Google Antigravity 2 - Build an App from One Prompt",
+      "series": "Google Antigravity",
+      "part": 2,
+      "brand": "GOOGLE ANTIGRAVITY",
+      "guide": "new",
+      "title": "How to Use Google Antigravity to Build an App from One Prompt",
+      "level": "Novice",
+      "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Google Antigravity 3 - Free Plan Limits and Models",
+      "series": "Google Antigravity",
+      "part": 3,
+      "brand": "GOOGLE ANTIGRAVITY",
+      "guide": "new",
+      "title": "Google Antigravity Free Plan: Limits, Models and What Pro Adds",
+      "level": "Novice",
+      "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; review; time-sensitive: five models leave 2026-11-30, name only the default",
+      "watermark": true
+    },
+    {
+      "name": "Google Antigravity 4 - Rules, Skills and Control",
+      "series": "Google Antigravity",
+      "part": 4,
+      "brand": "GOOGLE ANTIGRAVITY",
+      "guide": "new",
+      "title": "Google Antigravity Agents: Rules, Skills and Staying in Control",
+      "level": "Mid level",
+      "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial / explainer; last part",
       "watermark": true
     }
   ]
