@@ -11066,11 +11066,15 @@
       "series": "Cursor AI",
       "part": 3,
       "brand": "CURSOR AI",
-      "guide": "render check",
+      "guide": "posted",
       "title": "Cursor MCP Setup: Add MCP Servers to Cursor AI With mcp.json",
       "guide_note": "2026-11-28: approved, 4 parts (guide/cursor-ai-plan.md §3; slug and paths cursor-ai); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; Cursor spoken as written; kit guide/cursor-ai-kit, thumbnails guide/creator-thumbnails/cursor-ai, images guide/cursor-ai-images/CREDITS.md (Cursor terms: no implied licenses, so drawn boards)",
       "watermark": true,
-      "guide_playlist": "PLQE2EsnfUHV4"
+      "guide_playlist": "PLQE2EsnfUHV4",
+      "guide_youtube_url": "https://youtu.be/DccLhXlNv80",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Cursor AI 4 - Rules vs Skills",
@@ -11198,7 +11202,7 @@
       "series": "AI YouTube",
       "part": 2,
       "brand": "AI YOUTUBE",
-      "guide": "render check",
+      "guide": "render approved",
       "title": "YouTube AI Tools: Ask Studio, Auto Dubbing and Every AI Feature in YouTube Studio",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/ai-youtube-plan.md section 2; Jabran: \"Titles OK, keep Part 3, docs only, autopost at the gates\"); slug and paths ai-youtube (kit guide/ai-youtube-kit, board module aytk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-youtube); names \"AI YouTube N - ...\", so build folders guide/ai-youtube-N-<slug>/; thumbnails guide/creator-thumbnails/ai-youtube (thumbs2 key ai-youtube, prefix ayt_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/ai-youtube-images/CREDITS.md), output boards \"Example output\" on invented subjects, no realistic generated people shown as real; no income claims; never show this channel's own repo, pipeline, stats or earnings; posting: AUTOPOST public as each part passes every gate, one at a time; playlist (plan section 8) made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: all names as written (YouTube, Shorts, Ask Studio, Gemini, Gemini Omni, NotebookLM, Claude), A.I. and A.P.I. dotted, no aside; facts guide/ai-youtube-facts.md (only [F] rows spoken; prices \"was ... when checked\"); colour light violet-orchid 294 degrees (COLOUR-RULES.md); \"Not affiliated with YouTube, Google or Anthropic.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-aiyoutube.md; tutorial",
