@@ -11202,12 +11202,16 @@
       "series": "AI YouTube",
       "part": 2,
       "brand": "AI YOUTUBE",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "YouTube AI Tools: Ask Studio, Auto Dubbing and Every AI Feature in YouTube Studio",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/ai-youtube-plan.md section 2; Jabran: \"Titles OK, keep Part 3, docs only, autopost at the gates\"); slug and paths ai-youtube (kit guide/ai-youtube-kit, board module aytk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-youtube); names \"AI YouTube N - ...\", so build folders guide/ai-youtube-N-<slug>/; thumbnails guide/creator-thumbnails/ai-youtube (thumbs2 key ai-youtube, prefix ayt_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/ai-youtube-images/CREDITS.md), output boards \"Example output\" on invented subjects, no realistic generated people shown as real; no income claims; never show this channel's own repo, pipeline, stats or earnings; posting: AUTOPOST public as each part passes every gate, one at a time; playlist (plan section 8) made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: all names as written (YouTube, Shorts, Ask Studio, Gemini, Gemini Omni, NotebookLM, Claude), A.I. and A.P.I. dotted, no aside; facts guide/ai-youtube-facts.md (only [F] rows spoken; prices \"was ... when checked\"); colour light violet-orchid 294 degrees (COLOUR-RULES.md); \"Not affiliated with YouTube, Google or Anthropic.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-aiyoutube.md; tutorial",
       "watermark": true,
-      "guide_playlist": "PLB3jYNTj5yZY"
+      "guide_playlist": "PLB3jYNTj5yZY",
+      "guide_youtube_url": "https://youtu.be/ykJQ93Ykz1Y",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "AI YouTube 3 - AI Shorts",
