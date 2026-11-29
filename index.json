@@ -11439,6 +11439,79 @@
       "title": "Azure AI Foundry Pricing: What Models, Agents and Search Cost, and How to Test Your App",
       "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Mid; tutorial with a cost-cap chapter; last part",
       "watermark": true
+    },
+    {
+      "name": "Agentforce 1 - Agentforce Explained",
+      "series": "Agentforce",
+      "part": 1,
+      "brand": "AGENTFORCE",
+      "guide": "new",
+      "title": "Agentforce Explained: What Salesforce's AI Agents Do, What It Costs, and How to Try It",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Agentforce 2 - Build Your First Agent",
+      "series": "Agentforce",
+      "part": 2,
+      "brand": "AGENTFORCE",
+      "guide": "new",
+      "title": "Agentforce Tutorial: Build Your First Agent in Agentforce Builder (Trailhead Playground)",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Agentforce 3 - Vibes in VS Code",
+      "series": "Agentforce",
+      "part": 3,
+      "brand": "AGENTFORCE",
+      "guide": "new",
+      "title": "Agentforce Vibes: Build Salesforce Apps in VS Code by Describing Them",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Agentforce 4 - Coworker AI Teammate",
+      "series": "Agentforce",
+      "part": 4,
+      "brand": "AGENTFORCE",
+      "guide": "new",
+      "title": "Agentforce Coworker: Salesforce's AI Teammate in Teams, Claude and ChatGPT",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI Animation 1 - Best Tool for Each Job",
+      "series": "AI Animation",
+      "part": 1,
+      "brand": "AI ANIMATION",
+      "guide": "new",
+      "title": "AI Animation Generator: The Best AI Animation Tool for Each Job (and What's Free)",
+      "guide_note": "2026-11-29: approved, 3 parts (guide/ai-animation-plan.md, Status block; the channel owner: \"1 yes 2 B 3 docs only 4 b 5 autopost\"; Part 4, Blender, cut); slug and paths ai-animation (kit guide/ai-animation-kit, board module anmk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-animation); names \"AI Animation N - ...\", so build folders guide/ai-animation-N-<slug>/; thumbnails guide/creator-thumbnails/ai-animation (thumbs2 key ai-animation, prefix anm_); docs only: nothing signed up for, installed or run; makers' docs screenshots cleared by the lead (guide/ai-animation-images/CREDITS.md), other screens drawn boards labelled as drawn, every generated clip \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; facts guide/ai-animation-facts.md (only [F] facts spoken; [S] never); pronunciation: Kling as written (K1), ComfyUI as the channel says it (\"Comfy U.I.\", caption ComfyUI), Viggle, Vidu and Wan PENDING the channel owner's pick (written as spelt until then), no aside; colour light jade 161 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-aianimation.md; motion only, never stills; no kids' content, no studio-style imitation, no realistic generated people shown as real; prices \"was ... when checked on <date>\"; level Novice; review / what-is (character animation by job: Runway Act-Two, Kling Motion Control, Viggle Mix, Vidu Q4 Reference-to-Video, Wan Animate 2 in ComfyUI; free plans in the makers' words)",
+      "watermark": true,
+      "generation": 5
+    },
+    {
+      "name": "AI Animation 2 - Anime From One Image",
+      "series": "AI Animation",
+      "part": 2,
+      "brand": "AI ANIMATION",
+      "guide": "new",
+      "title": "AI Anime Animation: Animate an Anime Character From One Image",
+      "guide_note": "2026-11-29: approved, 3 parts (guide/ai-animation-plan.md, Status block; the channel owner: \"1 yes 2 B 3 docs only 4 b 5 autopost\"; Part 4, Blender, cut); slug and paths ai-animation (kit guide/ai-animation-kit, board module anmk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-animation); names \"AI Animation N - ...\", so build folders guide/ai-animation-N-<slug>/; thumbnails guide/creator-thumbnails/ai-animation (thumbs2 key ai-animation, prefix anm_); docs only: nothing signed up for, installed or run; makers' docs screenshots cleared by the lead (guide/ai-animation-images/CREDITS.md), other screens drawn boards labelled as drawn, every generated clip \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; facts guide/ai-animation-facts.md (only [F] facts spoken; [S] never); pronunciation: Kling as written (K1), ComfyUI as the channel says it (\"Comfy U.I.\", caption ComfyUI), Viggle, Vidu and Wan PENDING the channel owner's pick (written as spelt until then), no aside; colour light jade 161 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-aianimation.md; motion only, never stills; no kids' content, no studio-style imitation, no realistic generated people shown as real; prices \"was ... when checked on <date>\"; level Novice; tutorial (Vidu's anime claim is about Q3, said as Vidu's; Viggle anime templates; one character kept the same across shots)",
+      "watermark": true,
+      "generation": 5
+    },
+    {
+      "name": "AI Animation 3 - Cartoon That Moves and Talks",
+      "series": "AI Animation",
+      "part": 3,
+      "brand": "AI ANIMATION",
+      "guide": "new",
+      "title": "AI Cartoon Animation: Make Your Cartoon Character Move and Talk",
+      "guide_note": "2026-11-29: approved, 3 parts (guide/ai-animation-plan.md, Status block; the channel owner: \"1 yes 2 B 3 docs only 4 b 5 autopost\"; Part 4, Blender, cut); slug and paths ai-animation (kit guide/ai-animation-kit, board module anmk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-animation); names \"AI Animation N - ...\", so build folders guide/ai-animation-N-<slug>/; thumbnails guide/creator-thumbnails/ai-animation (thumbs2 key ai-animation, prefix anm_); docs only: nothing signed up for, installed or run; makers' docs screenshots cleared by the lead (guide/ai-animation-images/CREDITS.md), other screens drawn boards labelled as drawn, every generated clip \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; facts guide/ai-animation-facts.md (only [F] facts spoken; [S] never); pronunciation: Kling as written (K1), ComfyUI as the channel says it (\"Comfy U.I.\", caption ComfyUI), Viggle, Vidu and Wan PENDING the channel owner's pick (written as spelt until then), no aside; colour light jade 161 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-aianimation.md; motion only, never stills; no kids' content, no studio-style imitation, no realistic generated people shown as real; prices \"was ... when checked on <date>\"; level Novice; tutorial; last part (Viggle Mix, Kling's stylized-humanoid caveat, Vidu Q4 voice references, Runway Act-Two; Adobe's preset-only line is [S], unspoken until fetched)",
+      "watermark": true,
+      "generation": 5
     }
   ]
 }
