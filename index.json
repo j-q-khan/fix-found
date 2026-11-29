@@ -10661,12 +10661,16 @@
       "series": "AI Voice",
       "part": 4,
       "brand": "AI VOICE",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "AI Avatar Video: Make a Talking Avatar With HeyGen (Avatar 6 Tutorial)",
       "level": "Novice",
       "guide_note": "2026-11-26: approved, 4 parts (guide/ai-voice-plan.md section 2 and the top; Jabran: \"As recommended / Docs only / Auto post\"); Part 5 (free plans) not made, a free-options chapter goes in Part 1; kit guide/ai-voice-kit (board module avk.py), paths ai-voice (scripts, images, github; repo folder ai-toolbox-prompts/ai-voice), build folders guide/ai-voice-N-<slug>/, thumbnails guide/creator-thumbnails/ai-voice (thumbs2 key ai-voice); docs only: no sign-ups, no generations, no product audio, every screen a licensed docs screenshot or a drawn board labelled as drawn, output boards \"Example output\"; posting: autopost, public as each part passes every gate, one at a time, playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); colour in COLOUR-RULES.md row \"AI Voice\"; facts guide/ai-voice-facts.md ([S] rows never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aivoice.md; tutorial; stock avatars drawn, no realistic people shown as real; Synthesia as the alternative",
       "watermark": true,
-      "guide_playlist": "PLfpV7mXU7FNo"
+      "guide_playlist": "PLfpV7mXU7FNo",
+      "guide_youtube_url": "https://youtu.be/OknI6ccdb7o",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "AI Image 1 - Best Generator for Each Job",
@@ -11047,11 +11051,15 @@
       "series": "Cursor AI",
       "part": 2,
       "brand": "CURSOR AI",
-      "guide": "render check",
+      "guide": "posted",
       "title": "Cursor AI Agent: Build a Website From One Prompt and Undo What You Don't Want",
       "guide_note": "2026-11-28: approved, 4 parts (guide/cursor-ai-plan.md §3; slug and paths cursor-ai); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; Cursor spoken as written; kit guide/cursor-ai-kit, thumbnails guide/creator-thumbnails/cursor-ai, images guide/cursor-ai-images/CREDITS.md (Cursor terms: no implied licenses, so drawn boards)",
       "watermark": true,
-      "guide_playlist": "PLQE2EsnfUHV4"
+      "guide_playlist": "PLQE2EsnfUHV4",
+      "guide_youtube_url": "https://youtu.be/XFKFYmBlI50",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Cursor AI 3 - MCP Setup",
@@ -11222,12 +11230,16 @@
       "series": "Google Antigravity",
       "part": 1,
       "brand": "GOOGLE ANTIGRAVITY",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "How to Use Google Antigravity 2.0: Download, Setup and Your First Task",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial; 2026-11-28 render approved: QA passed, pre-render and final MP4 viewer passes PASS (sheets/p01-viewer-pass.md), autopost per Jabran",
       "watermark": true,
-      "guide_playlist": "PLU2uy5OpqEdk"
+      "guide_playlist": "PLU2uy5OpqEdk",
+      "guide_youtube_url": "https://youtu.be/XUeukQI8r1I",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Google Antigravity 2 - Build an App from One Prompt",
