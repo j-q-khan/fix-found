@@ -11182,12 +11182,16 @@
       "series": "AI YouTube",
       "part": 1,
       "brand": "AI YOUTUBE",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "AI YouTube Channel: What's Allowed, What Gets Demonetized, and the 2027 Change",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/ai-youtube-plan.md section 2; Jabran: \"Titles OK, keep Part 3, docs only, autopost at the gates\"); slug and paths ai-youtube (kit guide/ai-youtube-kit, board module aytk.py; scripts, images, github; repo folder ai-toolbox-prompts/ai-youtube); names \"AI YouTube N - ...\", so build folders guide/ai-youtube-N-<slug>/; thumbnails guide/creator-thumbnails/ai-youtube (thumbs2 key ai-youtube, prefix ayt_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/ai-youtube-images/CREDITS.md), output boards \"Example output\" on invented subjects, no realistic generated people shown as real; no income claims; never show this channel's own repo, pipeline, stats or earnings; posting: AUTOPOST public as each part passes every gate, one at a time; playlist (plan section 8) made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: all names as written (YouTube, Shorts, Ask Studio, Gemini, Gemini Omni, NotebookLM, Claude), A.I. and A.P.I. dotted, no aside; facts guide/ai-youtube-facts.md (only [F] rows spoken; prices \"was ... when checked\"); colour light violet-orchid 294 degrees (COLOUR-RULES.md); \"Not affiliated with YouTube, Google or Anthropic.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-aiyoutube.md; explainer",
       "watermark": true,
-      "guide_playlist": "PLB3jYNTj5yZY"
+      "guide_playlist": "PLB3jYNTj5yZY",
+      "guide_youtube_url": "https://youtu.be/Dgh0jawP8ao",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "AI YouTube 2 - YouTube AI Tools",
@@ -11246,12 +11250,16 @@
       "series": "Google Antigravity",
       "part": 2,
       "brand": "GOOGLE ANTIGRAVITY",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "How to Use Google Antigravity to Build an App from One Prompt",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; tutorial; 2026-11-29 render approved: QA passed, pre-render (round 2) and final MP4 viewer passes PASS (sheets/p02-viewer-pass.md), autopost per Jabran",
       "watermark": true,
-      "guide_playlist": "PLU2uy5OpqEdk"
+      "guide_playlist": "PLU2uy5OpqEdk",
+      "guide_youtube_url": "https://youtu.be/tb1tZkSRzZU",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Google Antigravity 3 - Free Plan Limits and Models",
