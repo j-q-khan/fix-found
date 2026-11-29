@@ -10756,11 +10756,15 @@
       "series": "Claude Opus",
       "part": 2,
       "brand": "CLAUDE OPUS",
-      "guide": "render check",
+      "guide": "posted",
       "title": "Claude Opus vs Sonnet: Which Claude Model to Use (and When Fable Is Worth It)",
       "guide_note": "2026-11-26: approved, 4 parts (guide/claude-opus-plan.md section 3; Jabran: \"Yes, Autopost, docs only\"); slug and paths claude-opus (kit guide/claude-opus-kit, board module copk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-opus); names \"Claude Opus N - ...\", so build folders guide/claude-opus-N-<slug>/; thumbnails guide/creator-thumbnails/claude-opus (thumbs2 key claude-opus); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-opus-images/CREDITS.md), output boards \"Example output\", no benchmark numbers spoken; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Opus, Sonnet, Haiku, Fable as written, versions \"five point five\", no aside; facts guide/claude-opus-facts.md ([S] never spoken; Opus is \"our strongest daily driver\", Fable 5.2 is the most capable); colour pale lilac violet 265 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudeopus.md; level Novice; comparison",
       "watermark": true,
-      "guide_playlist": "PLa-eQbb_PowM"
+      "guide_playlist": "PLa-eQbb_PowM",
+      "guide_youtube_url": "https://youtu.be/pb_E3YD_T4I",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Claude Opus 3 - Website and Game From One Prompt",
@@ -11302,10 +11306,15 @@
       "series": "Claude Fable",
       "part": 1,
       "brand": "CLAUDE FABLE",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "Claude Fable 5.2: What's New, What It Costs and Who Should Use It",
       "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; review / what-is",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLalP_UKM-PJk",
+      "guide_youtube_url": "https://youtu.be/yPULLIiZUIA",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Claude Fable 2 - Fable vs Opus",
@@ -11315,7 +11324,8 @@
       "guide": "render check",
       "title": "Claude Fable vs Opus: When Anthropic's Top Model Is Worth Double",
       "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; comparison (borderline phrase, kept by Jabran; must go deeper than Claude Opus Part 2 and link it)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLalP_UKM-PJk"
     },
     {
       "name": "Claude Fable 3 - Mythos Explained",
@@ -11325,7 +11335,8 @@
       "guide": "render check",
       "title": "Claude Mythos 5.2 Explained: What It Is and Who Can Get It",
       "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; explainer",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLalP_UKM-PJk"
     }
   ]
 }
