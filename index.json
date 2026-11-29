@@ -10545,13 +10545,17 @@
       "series": "Always-On AI Agents",
       "part": 3,
       "brand": "ALWAYS-ON AGENTS",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "Grok Bot Setup and Use Cases: What xAI's Always-On Agent Can Do for You",
       "level": "Novice",
       "guide_note": "2026-11-26: approved, 6 parts (guide/always-on-agents-plan.md section 3; Jabran: \"Yes\", then \"autop post, docs only\"); slug and paths always-on-agents (kit guide/always-on-agents-kit, scripts, images, github; repo folder ai-toolbox-prompts/always-on-agents); names \"Always-On AI Agents N - ...\", so build folders guide/always-on-ai-agents-N-<slug>/; thumbnails guide/creator-thumbnails/always-on-agents; docs only: no sign-ups, no tests, every screen a licensed docs screenshot or a drawn board labelled as drawn, output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation as written, xAI spoken \"x A.I.\" (caption xAI), ChatGPT \"Chat G P T\" (G2); facts guide/always-on-agents-facts.md ([S] never spoken); colour per plan section 5 and COLOUR-RULES.md; writer brief guide/creator-series-kit/WRITER-BRIEF-alwayson.md; tutorial",
       "watermark": true,
       "guide_playlist": "PLTZSJ0kzxJt8",
-      "notes": "2026-11-28: every gate passed except one listen spot (4:42 \"keep every send\", whisper hears \"everyone sent\"); Jabran: \"Just post part 3\" (approved as it is)."
+      "notes": "2026-11-28: every gate passed except one listen spot (4:42 \"keep every send\", whisper hears \"everyone sent\"); Jabran: \"Just post part 3\" (approved as it is).",
+      "guide_youtube_url": "https://youtu.be/qYudy6N2RTE",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Always-On AI Agents 4 - Claude Duet Explained",
