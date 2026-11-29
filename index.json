@@ -11351,10 +11351,11 @@
       "series": "Multi-Agent AI",
       "part": 1,
       "brand": "MULTI-AGENT AI",
-      "guide": "new",
+      "guide": "render check",
       "title": "Multi Agent Systems Explained: When One AI Agent Beats Many",
       "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Novice; explainer (Anthropic's 90.2% and about 15x tokens each said with what it was measured against; links Agentic AI 2, LLM 6, Claude Agents)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLUcAgbqRlteA"
     },
     {
       "name": "Multi-Agent AI 2 - Agent Team in n8n",
@@ -11364,7 +11365,8 @@
       "guide": "new",
       "title": "Multi Agent n8n: Build an AI Agent Team With No Code",
       "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Novice; tutorial (starts where AI Automation with n8n 3 ends: orchestrator plus AI Agent Tool sub-agents; throwaway key, dummy data, a spending cap; settle the n8n version conflict, facts sheet 2, before any version is spoken)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLUcAgbqRlteA"
     },
     {
       "name": "Multi-Agent AI 3 - Agent From Scratch",
@@ -11374,7 +11376,8 @@
       "guide": "new",
       "title": "LLM Agent From Scratch: The Loop, Tools and Memory in Plain Python",
       "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Mid level (the step up said aloud); tutorial, docs only (borderline phrase, kept by Jabran; the build half of LLM 6, credits Lilian Weng's 2023 post by name, output \"Example output\")",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLUcAgbqRlteA"
     },
     {
       "name": "Multi-Agent AI 4 - Microsoft Agent Framework",
@@ -11384,6 +11387,57 @@
       "guide": "new",
       "title": "Microsoft Agent Framework Tutorial: Your First Agent and Workflow in Python",
       "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Mid level; tutorial, docs only; HELD until github.com/microsoft/agent-framework is back with LICENSE and a clean release; any pip line pins a safe version (facts sheet 1.1: agent-framework==1.26.0 or a later clean release Microsoft names); licence unconfirmed, never spoken until it is",
+      "watermark": true,
+      "guide_playlist": "PLUcAgbqRlteA"
+    },
+    {
+      "name": "Azure AI Foundry 1 - Setup and First Project",
+      "series": "Azure AI Foundry",
+      "part": 1,
+      "brand": "AZURE AI FOUNDRY",
+      "guide": "new",
+      "title": "Azure AI Foundry Tutorial for Beginners: Set Up Microsoft Foundry and Your First Project",
+      "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Novice; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Azure AI Foundry 2 - Models and Claude",
+      "series": "Azure AI Foundry",
+      "part": 2,
+      "brand": "AZURE AI FOUNDRY",
+      "guide": "new",
+      "title": "Azure AI Foundry Models: The Model Catalog and Claude in Microsoft Foundry",
+      "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Novice to Mid; tutorial; kept as the AI-pairing exception (plan section 2)",
+      "watermark": true
+    },
+    {
+      "name": "Azure AI Foundry 3 - Agent Service First Agent",
+      "series": "Azure AI Foundry",
+      "part": 3,
+      "brand": "AZURE AI FOUNDRY",
+      "guide": "new",
+      "title": "Azure AI Foundry Agent Service: Build Your First AI Agent",
+      "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Mid; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Azure AI Foundry 4 - RAG With Foundry IQ",
+      "series": "Azure AI Foundry",
+      "part": 4,
+      "brand": "AZURE AI FOUNDRY",
+      "guide": "new",
+      "title": "Azure AI Foundry RAG With Azure AI Search (Foundry IQ): Chat With Your Documents",
+      "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Mid; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Azure AI Foundry 5 - Pricing and Evaluation",
+      "series": "Azure AI Foundry",
+      "part": 5,
+      "brand": "AZURE AI FOUNDRY",
+      "guide": "new",
+      "title": "Azure AI Foundry Pricing: What Models, Agents and Search Cost, and How to Test Your App",
+      "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Mid; tutorial with a cost-cap chapter; last part",
       "watermark": true
     }
   ]
