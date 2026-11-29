@@ -10771,11 +10771,15 @@
       "series": "Claude Opus",
       "part": 3,
       "brand": "CLAUDE OPUS",
-      "guide": "render check",
+      "guide": "uploaded private",
       "title": "Claude Opus Website and Game: Build Each From One Prompt",
       "guide_note": "2026-11-26: approved, 4 parts (guide/claude-opus-plan.md section 3; Jabran: \"Yes, Autopost, docs only\"); slug and paths claude-opus (kit guide/claude-opus-kit, board module copk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-opus); names \"Claude Opus N - ...\", so build folders guide/claude-opus-N-<slug>/; thumbnails guide/creator-thumbnails/claude-opus (thumbs2 key claude-opus); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-opus-images/CREDITS.md), output boards \"Example output\", no benchmark numbers spoken; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Opus, Sonnet, Haiku, Fable as written, versions \"five point five\", no aside; facts guide/claude-opus-facts.md ([S] never spoken; Opus is \"our strongest daily driver\", Fable 5.2 is the most capable); colour pale lilac violet 265 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudeopus.md; level Novice; tutorial (borderline phrases, kept by Jabran)",
       "watermark": true,
-      "guide_playlist": "PLa-eQbb_PowM"
+      "guide_playlist": "PLa-eQbb_PowM",
+      "guide_youtube_url": "https://youtu.be/1YfCdZa-jzk",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "private (Jabran publishes from Studio)"
     },
     {
       "name": "Claude Opus 4 - Animation Made With Code",
@@ -11282,12 +11286,16 @@
       "series": "Google Antigravity",
       "part": 3,
       "brand": "GOOGLE ANTIGRAVITY",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "Google Antigravity Free Plan: Limits, Models and What Pro Adds",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts (guide/google-antigravity-plan.md section 3; Jabran: \"Yes, all 4 titles OK\", \"Auto post, docs only\"); slug and paths google-antigravity (kit guide/google-antigravity-kit, board module gagk.py; scripts, images, github; repo folder ai-toolbox-prompts/google-antigravity); names \"Google Antigravity N - ...\", so build folders guide/google-antigravity-N-<slug>/; thumbnails guide/creator-thumbnails/google-antigravity (thumbs2 key google-antigravity, prefix gag_); docs only: nothing installed, signed into or run, outputs labelled \"Example output\", only [F] facts spoken (guide/google-antigravity-facts.md); drawn boards (no licensed screenshot: guide/google-antigravity-images/CREDITS.md); AUTOPOST public at the gates one at a time (Jabran 2026-11-28); Antigravity and Gemini spoken as written, AGENTS.md \"agents dot M.D.\", no aside; generation 5 (no generation field); guide_playlist not set yet: the lead makes the playlist before Part 1 uploads; colour night-sky violet (COLOUR-RULES.md); \"Not affiliated with Google.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-googleantigravity.md; review; time-sensitive: five models leave 2026-11-30, name only the default; 2026-11-29 render approved: QA passed, pre-render (round 2) and final MP4 viewer passes PASS (sheets/p03-viewer-pass.md), autopost per Jabran",
       "watermark": true,
-      "guide_playlist": "PLU2uy5OpqEdk"
+      "guide_playlist": "PLU2uy5OpqEdk",
+      "guide_youtube_url": "https://youtu.be/DDBLm72chDQ",
+      "guide_uploaded_on": "2026-11-29",
+      "generation": 5,
+      "guide_visibility": "public"
     },
     {
       "name": "Google Antigravity 4 - Rules, Skills and Control",
@@ -11321,7 +11329,7 @@
       "series": "Claude Fable",
       "part": 2,
       "brand": "CLAUDE FABLE",
-      "guide": "render check",
+      "guide": "render approved",
       "title": "Claude Fable vs Opus: When Anthropic's Top Model Is Worth Double",
       "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; comparison (borderline phrase, kept by Jabran; must go deeper than Claude Opus Part 2 and link it)",
       "watermark": true,
@@ -11337,6 +11345,46 @@
       "guide_note": "2026-11-28: approved, 3 parts (guide/claude-fable-plan.md section 3; Jabran: \"Yes, keep Part 2, docs only, auto post\"); slug and paths claude-fable (kit guide/claude-fable-kit, board module fabk.py; scripts, images, github; repo folder ai-toolbox-prompts/claude-fable); names \"Claude Fable N - ...\", so build folders guide/claude-fable-N-<slug>/; thumbnails guide/creator-thumbnails/claude-fable (thumbs2 key claude-fable); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/claude-fable-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Fable, Mythos, Opus as written (F1, M1), versions \"five point two\", no aside; facts guide/claude-fable-facts.md ([S] never spoken; Anthropic's wording only: Fable 5.2 is \"most capable model open to all customers\"; Mythos is \"verified through Anthropic's verification programs\", never \"most people can't get it\"); colour light orchid pink 320 degrees (COLOUR-RULES.md); writer brief guide/creator-series-kit/WRITER-BRIEF-claudefable.md; level Novice; explainer",
       "watermark": true,
       "guide_playlist": "PLalP_UKM-PJk"
+    },
+    {
+      "name": "Multi-Agent AI 1 - One Agent or Many",
+      "series": "Multi-Agent AI",
+      "part": 1,
+      "brand": "MULTI-AGENT AI",
+      "guide": "new",
+      "title": "Multi Agent Systems Explained: When One AI Agent Beats Many",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Novice; explainer (Anthropic's 90.2% and about 15x tokens each said with what it was measured against; links Agentic AI 2, LLM 6, Claude Agents)",
+      "watermark": true
+    },
+    {
+      "name": "Multi-Agent AI 2 - Agent Team in n8n",
+      "series": "Multi-Agent AI",
+      "part": 2,
+      "brand": "MULTI-AGENT AI",
+      "guide": "new",
+      "title": "Multi Agent n8n: Build an AI Agent Team With No Code",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Novice; tutorial (starts where AI Automation with n8n 3 ends: orchestrator plus AI Agent Tool sub-agents; throwaway key, dummy data, a spending cap; settle the n8n version conflict, facts sheet 2, before any version is spoken)",
+      "watermark": true
+    },
+    {
+      "name": "Multi-Agent AI 3 - Agent From Scratch",
+      "series": "Multi-Agent AI",
+      "part": 3,
+      "brand": "MULTI-AGENT AI",
+      "guide": "new",
+      "title": "LLM Agent From Scratch: The Loop, Tools and Memory in Plain Python",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Mid level (the step up said aloud); tutorial, docs only (borderline phrase, kept by Jabran; the build half of LLM 6, credits Lilian Weng's 2023 post by name, output \"Example output\")",
+      "watermark": true
+    },
+    {
+      "name": "Multi-Agent AI 4 - Microsoft Agent Framework",
+      "series": "Multi-Agent AI",
+      "part": 4,
+      "brand": "MULTI-AGENT AI",
+      "guide": "new",
+      "title": "Microsoft Agent Framework Tutorial: Your First Agent and Workflow in Python",
+      "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Mid level; tutorial, docs only; HELD until github.com/microsoft/agent-framework is back with LICENSE and a clean release; any pip line pins a safe version (facts sheet 1.1: agent-framework==1.26.0 or a later clean release Microsoft names); licence unconfirmed, never spoken until it is",
+      "watermark": true
     }
   ]
 }
