@@ -11168,7 +11168,7 @@
       "series": "Grok AI",
       "part": 4,
       "brand": "GROK AI",
-      "guide": "new",
+      "guide": "render approved",
       "title": "Grok AI Free vs SuperGrok: Is Paying Worth It?",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/grok-ai-plan.md section 3; Jabran: \"Yes, all 4 parts, keep Part 4, auto post, docs only\"); slug and paths grok-ai (kit guide/grok-ai-kit, board module grkk.py; scripts, images, github; repo folder ai-toolbox-prompts/grok-ai); names \"Grok AI N - ...\", so build folders guide/grok-ai-N-<slug>/; thumbnails guide/creator-thumbnails/grok-ai (thumbs2 key grok-ai, prefix grk_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/grok-ai-images/CREDITS.md), output boards \"Example output\" on invented subjects, no real people, no photo edits of people, no politics; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Grok, SuperGrok, Imagine as written, xAI spoken \"x A.I.\" (caption xAI), never \"SpaceXSI\" aloud, ChatGPT \"Chat G P T\" undotted (G2), A.I. dotted, no aside; facts guide/grok-ai-facts.md (only [F] rows spoken; x.ai legal pages and grok.com blocked; prices \"was ... when checked\"); colour pale lemon-lime 75 degrees (COLOUR-RULES.md); \"Not affiliated with xAI, X, SpaceX or OpenAI.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-grokai.md; review; last part",
@@ -11513,7 +11513,7 @@
       "series": "Azure AI Foundry",
       "part": 4,
       "brand": "AZURE AI FOUNDRY",
-      "guide": "new",
+      "guide": "render approved",
       "title": "Azure AI Foundry RAG With Azure AI Search (Foundry IQ): Chat With Your Documents",
       "guide_note": "2026-11-29: approved, 5 parts (guide/azure-ai-foundry-plan.md section 2; Jabran: \"proceed, docs only, auto post\"); slug and paths azure-ai-foundry (kit guide/azure-ai-foundry-kit, board module aafk.py; scripts, images, github; repo folder ai-toolbox-prompts/azure-ai-foundry); names \"Azure AI Foundry N - ...\", so build folders guide/azure-ai-foundry-N-<slug>/; thumbnails guide/creator-thumbnails/azure-ai-foundry (thumbs2 key azure-ai-foundry, prefix aaf_); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (Learn image licence unconfirmed: guide/azure-ai-foundry-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation (Jabran 2026-11-29): Azure as written (A1), RAG spoken \"rag\" (R2, caption RAG), Foundry IQ spoken \"Foundry I.Q.\" (F1), no aside; facts guide/azure-ai-foundry-facts.md ([S] never spoken; Claude needs pay-as-you-go, fact 3.12; no Mythos availability claim); colour light forge gold 52/52/46 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-azureaifoundry.md; never show subscriptions, keys, tenant IDs or bills; level Mid; tutorial",
       "watermark": true,
@@ -11617,10 +11617,11 @@
       "series": "How to Use AI for Everyday Jobs",
       "part": 1,
       "brand": "HOW TO USE AI FOR",
-      "guide": "new",
+      "guide": "render approved",
       "title": "How to Use AI for Marketing: A Week of Social Posts From One Idea, Scheduled Free",
-      "guide_note": "2026-11-30: approved, 3 parts (guide/how-to-use-ai-for-plan.md, Status block; Jabran picked '3 parts as proposed', flyer as a short chapter of Part 2; resume, interior design and art cut); slug and paths how-to-use-ai-for (kit guide/how-to-use-ai-for-kit; scripts, images, github; repo folder ai-toolbox-prompts/how-to-use-ai-for); thumbnails guide/creator-thumbnails/how-to-use-ai-for; docs only: nothing signed up for, installed or run; every screen a drawn board labelled as drawn, any output 'Example output' (guide/how-to-use-ai-for-images/CREDITS.md); posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; deep dive 8-10 min, 10 max; facts guide/how-to-use-ai-for-facts.md and its three sheets (only [F] facts spoken; [S], including every Canva fact, never); pronunciation: names as written, ChatGPT 'Chat G P T' (G2), no aside; writer brief guide/creator-series-kit/WRITER-BRIEF-howtouseaifor.md",
-      "watermark": true
+      "guide_note": "2026-11-30: approved, 3 parts (guide/how-to-use-ai-for-plan.md, Status block; Jabran picked '3 parts as proposed', flyer as a short chapter of Part 2; resume, interior design and art cut); slug and paths how-to-use-ai-for (kit guide/how-to-use-ai-for-kit; scripts, images, github; repo folder ai-toolbox-prompts/how-to-use-ai-for); thumbnails guide/creator-thumbnails/how-to-use-ai-for; docs only: nothing signed up for, installed or run; every screen a drawn board labelled as drawn, any output 'Example output' (guide/how-to-use-ai-for-images/CREDITS.md); posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; deep dive 8-10 min, 10 max; facts guide/how-to-use-ai-for-facts.md and its three sheets (only [F] facts spoken; [S], including every Canva fact, never); pronunciation: names as written, ChatGPT 'Chat G P T' (G2), no aside; writer brief guide/creator-series-kit/WRITER-BRIEF-howtouseaifor.md; 2026-11-30: Part 1 passed critic, pre-render viewer pass (3 board fixes, re-check PASS), render QA and final MP4 pass; render approved under the series autopost OK",
+      "watermark": true,
+      "guide_playlist": "PLP1WSlGHuyag"
     },
     {
       "name": "How to Use AI for 2 - Logo Design",
@@ -11630,7 +11631,8 @@
       "guide": "new",
       "title": "How to Use AI for Logo Design: Make a Free Logo, and What You Can't Own",
       "guide_note": "2026-11-30: approved, 3 parts (guide/how-to-use-ai-for-plan.md, Status block; Jabran picked '3 parts as proposed', flyer as a short chapter of Part 2; resume, interior design and art cut); slug and paths how-to-use-ai-for (kit guide/how-to-use-ai-for-kit; scripts, images, github; repo folder ai-toolbox-prompts/how-to-use-ai-for); thumbnails guide/creator-thumbnails/how-to-use-ai-for; docs only: nothing signed up for, installed or run; every screen a drawn board labelled as drawn, any output 'Example output' (guide/how-to-use-ai-for-images/CREDITS.md); posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; deep dive 8-10 min, 10 max; facts guide/how-to-use-ai-for-facts.md and its three sheets (only [F] facts spoken; [S], including every Canva fact, never); pronunciation: names as written, ChatGPT 'Chat G P T' (G2), no aside; writer brief guide/creator-series-kit/WRITER-BRIEF-howtouseaifor.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLP1WSlGHuyag"
     },
     {
       "name": "How to Use AI for 3 - Presentations",
@@ -11640,7 +11642,8 @@
       "guide": "new",
       "title": "How to Use AI for Presentations: Free Slide Makers Compared, Without the Watermark",
       "guide_note": "2026-11-30: approved, 3 parts (guide/how-to-use-ai-for-plan.md, Status block; Jabran picked '3 parts as proposed', flyer as a short chapter of Part 2; resume, interior design and art cut); slug and paths how-to-use-ai-for (kit guide/how-to-use-ai-for-kit; scripts, images, github; repo folder ai-toolbox-prompts/how-to-use-ai-for); thumbnails guide/creator-thumbnails/how-to-use-ai-for; docs only: nothing signed up for, installed or run; every screen a drawn board labelled as drawn, any output 'Example output' (guide/how-to-use-ai-for-images/CREDITS.md); posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5; deep dive 8-10 min, 10 max; facts guide/how-to-use-ai-for-facts.md and its three sheets (only [F] facts spoken; [S], including every Canva fact, never); pronunciation: names as written, ChatGPT 'Chat G P T' (G2), no aside; writer brief guide/creator-series-kit/WRITER-BRIEF-howtouseaifor.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLP1WSlGHuyag"
     },
     {
       "name": "AI Agent for Business 1 - Small Business Agent",
