@@ -11660,9 +11660,9 @@
       "series": "AI Agent for Business",
       "part": 2,
       "brand": "AI AGENT FOR BUSINESS",
-      "guide": "new",
+      "guide": "render approved",
       "title": "AI Agent for Social Media: Draft, Approve and Schedule a Week of Posts",
-      "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads",
+      "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads; 2026-11-30 Part 2: every gate passed (critic, pre-render viewer pass + re-check, render QA, final MP4 pass; one caption wraps Claude/Code inside a single box at 9:24, accepted by the lead); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-agent-for/part-02",
       "watermark": true
     },
     {
