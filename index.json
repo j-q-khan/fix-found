@@ -6444,64 +6444,76 @@
       "generation": 2
     },
     {
-      "name": "OpenBao 3 - OpenBao Unseal and Secrets Explained",
+      "name": "OpenBao 3 - Unseal and KV Secrets",
       "series": "OpenBao",
       "part": 3,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao Unseal and KV Secrets Explained: Unseal Keys, Auto Unseal and Your First Secret"
     },
     {
-      "name": "OpenBao 4 - OpenBao Kubernetes Secrets Tutorial",
+      "name": "OpenBao 4 - Kubernetes Auth and Secrets",
       "series": "OpenBao",
       "part": 4,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao Kubernetes Tutorial: Kubernetes Auth and Secrets for Your Pods"
     },
     {
-      "name": "OpenBao 5 - OpenBao Dynamic Secrets for Databases",
+      "name": "OpenBao 5 - Dynamic Database Secrets",
       "series": "OpenBao",
       "part": 5,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao Dynamic Secrets: The Database Secrets Engine with PostgreSQL"
     },
     {
-      "name": "OpenBao 6 - OpenBao PKI: Run Your Own Certificate Authority",
+      "name": "OpenBao 6 - PKI Certificate Authority",
       "series": "OpenBao",
       "part": 6,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao PKI Secrets Engine: Run Your Own Certificate Authority"
     },
     {
-      "name": "OpenBao 7 - OpenBao Transit: Encryption as a Service",
+      "name": "OpenBao 7 - Transit Encryption",
       "series": "OpenBao",
       "part": 7,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao Transit Secrets Engine: Encryption as a Service"
     },
     {
-      "name": "OpenBao 8 - OpenBao vs Infisical",
+      "name": "OpenBao 8 - vs Infisical",
       "series": "OpenBao",
       "part": 8,
       "brand": "OPENBAO",
-      "guide": "redo",
-      "guide_note": "2026-11-05 Jabran: \"Redo Vikunja and openBao\" (watch-the-best pass, then re-render)",
+      "guide": "new",
+      "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
-      "generation": 4
+      "generation": 5,
+      "watermark": true,
+      "title": "OpenBao vs Infisical: Which Secrets Manager Should You Use?"
     },
     {
       "name": "openHAB 1 - openHAB vs Home Assistant: Which Should You Use?",
@@ -11178,12 +11190,17 @@
       "series": "Grok AI",
       "part": 4,
       "brand": "GROK AI",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Grok AI Free vs SuperGrok: Is Paying Worth It?",
       "level": "Novice",
       "guide_note": "2026-11-28: approved, 4 parts, all Novice (guide/grok-ai-plan.md section 3; Jabran: \"Yes, all 4 parts, keep Part 4, auto post, docs only\"); slug and paths grok-ai (kit guide/grok-ai-kit, board module grkk.py; scripts, images, github; repo folder ai-toolbox-prompts/grok-ai); names \"Grok AI N - ...\", so build folders guide/grok-ai-N-<slug>/; thumbnails guide/creator-thumbnails/grok-ai (thumbs2 key grok-ai, prefix grk_); docs only: nothing signed up for, installed, run or generated, every screen a drawn board labelled as drawn (no licensed screenshot: guide/grok-ai-images/CREDITS.md), output boards \"Example output\" on invented subjects, no real people, no photo edits of people, no politics; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Grok, SuperGrok, Imagine as written, xAI spoken \"x A.I.\" (caption xAI), never \"SpaceXSI\" aloud, ChatGPT \"Chat G P T\" undotted (G2), A.I. dotted, no aside; facts guide/grok-ai-facts.md (only [F] rows spoken; x.ai legal pages and grok.com blocked; prices \"was ... when checked\"); colour pale lemon-lime 75 degrees (COLOUR-RULES.md); \"Not affiliated with xAI, X, SpaceX or OpenAI.\" in every description; writer brief guide/creator-series-kit/WRITER-BRIEF-grokai.md; review; last part",
       "watermark": true,
-      "guide_playlist": "PLH2Cs-3BBZSA"
+      "guide_playlist": "PLH2Cs-3BBZSA",
+      "guide_youtube_url": "https://youtu.be/_SV2vuu2ZxM",
+      "guide_uploaded_on": "2026-12-01",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T01:00:00Z",
+      "guide_visibility": "private until Wed 02 Dec 2026 20:00 EST, then public automatically"
     },
     {
       "name": "CAD with Claude 1 - Fusion 360 Official MCP",
@@ -11720,22 +11737,32 @@
       "series": "AI Agent for Business",
       "part": 1,
       "brand": "AI AGENT FOR BUSINESS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI Agent for Business: What One Can Really Do for a Small Business, and the First One to Set Up",
       "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads; 2026-11-30 Part 1: every gate passed (critic, pre-render viewer pass + re-check, render QA, final MP4 pass); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-agent-for/part-01 (7a33e3e); upload waits for the quota reset and the playlist",
       "watermark": true,
-      "guide_playlist": "PLQ9k75X5uKn4"
+      "guide_playlist": "PLQ9k75X5uKn4",
+      "guide_youtube_url": "https://youtu.be/uPU0S0tC3Lg",
+      "guide_uploaded_on": "2026-12-01",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T02:00:00Z",
+      "guide_visibility": "private until Wed 02 Dec 2026 21:00 EST, then public automatically"
     },
     {
       "name": "AI Agent for Business 2 - Social Media Agent",
       "series": "AI Agent for Business",
       "part": 2,
       "brand": "AI AGENT FOR BUSINESS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI Agent for Social Media: Draft, Approve and Schedule a Week of Posts",
       "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads; 2026-11-30 Part 2: every gate passed (critic, pre-render viewer pass + re-check, render QA, final MP4 pass; one caption wraps Claude/Code inside a single box at 9:24, accepted by the lead); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-agent-for/part-02",
       "watermark": true,
-      "guide_playlist": "PLQ9k75X5uKn4"
+      "guide_playlist": "PLQ9k75X5uKn4",
+      "guide_youtube_url": "https://youtu.be/m4crKeyLchY",
+      "guide_uploaded_on": "2026-12-01",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T03:00:00Z",
+      "guide_visibility": "private until Wed 02 Dec 2026 22:00 EST, then public automatically"
     },
     {
       "name": "AI Agent for Business 3 - Email Agent",
