@@ -6480,7 +6480,7 @@
       "series": "OpenBao",
       "part": 5,
       "brand": "OPENBAO",
-      "guide": "new",
+      "guide": "render approved",
       "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
       "generation": 5,
@@ -11658,11 +11658,16 @@
       "series": "Agentforce",
       "part": 4,
       "brand": "AGENTFORCE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Agentforce Coworker: Salesforce's AI Teammate in Teams, Claude and ChatGPT",
       "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLR0ttQr1R-98"
+      "guide_playlist": "PLR0ttQr1R-98",
+      "guide_youtube_url": "https://youtu.be/NTd_s9P_-cs",
+      "guide_uploaded_on": "2026-12-02",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T19:00:00Z",
+      "guide_visibility": "private until Thu 03 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "AI Animation 1 - Best Tool for Each Job",
