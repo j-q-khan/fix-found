@@ -6448,24 +6448,32 @@
       "series": "OpenBao",
       "part": 3,
       "brand": "OPENBAO",
-      "guide": "render approved",
+      "guide": "scheduled",
       "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
       "generation": 5,
       "watermark": true,
-      "title": "OpenBao Unseal and KV Secrets Explained: Unseal Keys, Auto Unseal and Your First Secret"
+      "title": "OpenBao Unseal and KV Secrets Explained: Unseal Keys, Auto Unseal and Your First Secret",
+      "guide_youtube_url": "https://youtu.be/R8UpkcqHtdQ",
+      "guide_uploaded_on": "2026-12-02",
+      "guide_publish_at": "2026-12-03T16:00:00Z",
+      "guide_visibility": "private until Thu 03 Dec 2026 11:00 EST, then public automatically"
     },
     {
       "name": "OpenBao 4 - Kubernetes Auth and Secrets",
       "series": "OpenBao",
       "part": 4,
       "brand": "OPENBAO",
-      "guide": "render approved",
+      "guide": "scheduled",
       "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
       "generation": 5,
       "watermark": true,
-      "title": "OpenBao Kubernetes Tutorial: Kubernetes Auth and Secrets for Your Pods"
+      "title": "OpenBao Kubernetes Tutorial: Kubernetes Auth and Secrets for Your Pods",
+      "guide_youtube_url": "https://youtu.be/1SeASVZGel8",
+      "guide_uploaded_on": "2026-12-02",
+      "guide_publish_at": "2026-12-03T17:00:00Z",
+      "guide_visibility": "private until Thu 03 Dec 2026 12:00 EST, then public automatically"
     },
     {
       "name": "OpenBao 5 - Dynamic Database Secrets",
@@ -11634,11 +11642,16 @@
       "series": "Agentforce",
       "part": 3,
       "brand": "AGENTFORCE",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Agentforce Vibes: Build Salesforce Apps in VS Code by Describing Them",
       "guide_note": "2026-11-29: approved, 4 parts (guide/agentforce-plan.md section 3; Parts 1, 2 and 4 titles fixed by Jabran the same day; Part 5 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; names as written; generation 5 (no generation field); kit guide/agentforce-kit, thumbnails guide/creator-thumbnails/agentforce, images guide/agentforce-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLR0ttQr1R-98"
+      "guide_playlist": "PLR0ttQr1R-98",
+      "guide_youtube_url": "https://youtu.be/a8XtUc7D8Iw",
+      "guide_uploaded_on": "2026-12-02",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T18:00:00Z",
+      "guide_visibility": "private until Thu 03 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "Agentforce 4 - Coworker AI Teammate",
@@ -11769,22 +11782,32 @@
       "series": "AI Agent for Business",
       "part": 3,
       "brand": "AI AGENT FOR BUSINESS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI Agent for Email: Sort Your Inbox, Draft Replies and Follow Up, With You in Control",
       "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads; 2026-11-30 Part 3: every gate passed (critic, pre-render viewer pass + re-check, render QA, final MP4 pass); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-agent-for/part-03",
       "watermark": true,
-      "guide_playlist": "PLQ9k75X5uKn4"
+      "guide_playlist": "PLQ9k75X5uKn4",
+      "guide_youtube_url": "https://youtu.be/np9M4wkvMwg",
+      "guide_uploaded_on": "2026-12-02",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T04:00:00Z",
+      "guide_visibility": "private until Wed 02 Dec 2026 23:00 EST, then public automatically"
     },
     {
       "name": "AI Agent for Business 4 - Excel Data Analysis Agent",
       "series": "AI Agent for Business",
       "part": 4,
       "brand": "AI AGENT FOR BUSINESS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI Agent for Excel: From a Spreadsheet to a Data Analysis Report",
       "guide_note": "2026-11-30: approved, 4 parts (guide/ai-agent-for-plan.md section 3; slug and paths ai-agent-for); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one at a time, on the staggered slots; names as earlier picks (n8n \"n-eight-n\", ChatGPT \"Chat G P T\"); generation 5 (no generation field); kit guide/ai-agent-for-kit, thumbnails guide/creator-thumbnails/ai-agent-for, images guide/ai-agent-for-images/CREDITS.md; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-01 Part 4: every gate passed (critic, pre-render viewer pass + re-check, render QA, final MP4 pass); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-agent-for/part-04",
       "watermark": true,
-      "guide_playlist": "PLQ9k75X5uKn4"
+      "guide_playlist": "PLQ9k75X5uKn4",
+      "guide_youtube_url": "https://youtu.be/cvtw5bKVvpk",
+      "guide_uploaded_on": "2026-12-02",
+      "generation": 5,
+      "guide_publish_at": "2026-12-03T15:00:00Z",
+      "guide_visibility": "private until Thu 03 Dec 2026 10:00 EST, then public automatically"
     }
   ]
 }
