@@ -6496,12 +6496,15 @@
       "series": "OpenBao",
       "part": 6,
       "brand": "OPENBAO",
-      "guide": "render approved",
+      "guide": "posted",
       "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
       "generation": 5,
       "watermark": true,
-      "title": "OpenBao PKI Secrets Engine: Run Your Own Certificate Authority"
+      "title": "OpenBao PKI Secrets Engine: Run Your Own Certificate Authority",
+      "guide_youtube_url": "https://youtu.be/Nh1-97F_8WI",
+      "guide_uploaded_on": "2026-12-05",
+      "guide_visibility": "public"
     },
     {
       "name": "OpenBao 7 - Transit Encryption",
@@ -11963,7 +11966,7 @@
       "series": "Claude Code Free",
       "part": 2,
       "brand": "CLAUDE CODE FREE",
-      "guide": "new",
+      "guide": "render check",
       "title": "Free LLM API: What FreeLLMAPI Does, and the Free Tiers Behind It",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"free llm api\" (189); Novice to Intermediate; review / what-is; FreeLLMAPI explained, never installed, no install command",
       "watermark": true
