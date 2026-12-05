@@ -20,3 +20,5 @@ One agent per step, and each step's output is a file the next step reads. Nothin
 - The lead doesn't hand-edit scripts or boards to get past a gate. That's what the agents and the files are for.
 - **Builders are short-lived (Gen 6, 2026-12-05):** boards builder → page builder → render-check agent, each fresh, handing over through `sheets/pNN-build-notes.md`. Long single builders re-send 300k+ tokens every turn.
 - **YouTube only (Gen 6):** no TikTok cut at any step unless the entry has `"tiktok": true`.
+
+- **Lean and watched (2026-12-05):** every agent reads only its list in READING-LISTS.md; the lead watches each running agent and replaces one that goes quiet for 20 minutes; the next part is written while this one renders (guide-video SKILL, "Keeping it moving").

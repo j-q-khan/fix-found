@@ -57,6 +57,7 @@ Parse every YAML, JSON and CSV file, run `bash -n` on shell scripts and `python 
 
 ### 5. Mechanics
 - **TTS:** `toolchain/tts_lint.find` returns `[]`. The series' spoken spellings are used, abbreviations are dotted, and numbers are spoken.
+- **Board words (2026-12-05):** run `python -X utf8 toolchain/board_terms.py <script.md>`. It flags board text a viewer pass would fail: RARE (a jargon word on a board the narration hasn't said yet), EARLY (a term the video defines shown before it's said), SPELLING (licence and license both on boards, outside quotes), PARTREF ("Part 5" without its series). Settle every flag: say or explain the word, take it off the board, or write one line in the REVIEW saying why it stands (a verbatim quote whose word is explained by its tag, for example). Copilot Agents Parts 1–2 failed their viewer passes 8 times on board text, at a full viewer run plus a fix agent each; this catches about half of that kind at the script stage. It can't judge whether a spoken word was explained well; you still do.
 - **Captions:** preview each line with `toolchain/vo_build.written`. No abbreviation sits mid-line just before a new sentence, and no command word starts a caption with a capital letter.
 - **Length (Gen 4, RULEBOOK 7):** as long as the topic needs, usually 5–9 minutes (about 900–1,650 words); never padded, never clipped. Fix videos stay short. A part over 10 minutes is split into two. TikTok, when asked for, about 60 seconds.
 - **Hook:** the first sentence answers the title, in about 22 words.

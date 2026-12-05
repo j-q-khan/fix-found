@@ -1,6 +1,6 @@
 # The AI Toolbox rulebook for guide videos
 
-The one place every rule is stated and defined. Jabran, 2026-11-05: the thumbnail, series, topic-finding, watch-research, script, verification, length/voice/structure, video-verification and upload rules "must all be clearly stated and defined". Every agent brief starts with "Read guide/creator-series-kit/RULEBOOK.md". Where a detail file is named, it holds the long form; this file wins on any conflict.
+The one place every rule is stated and defined. Jabran, 2026-11-05: the thumbnail, series, topic-finding, watch-research, script, verification, length/voice/structure, video-verification and upload rules "must all be clearly stated and defined". Every agent brief starts with "Read the <role> list in guide/creator-series-kit/READING-LISTS.md, and only that." (2026-12-05: agents used to read the whole rulebook and every file it names, 66,000 words incl. 50,000 of COLOUR-RULES.md) Where a detail file is named, it holds the long form; this file wins on any conflict.
 
 Each rule says **what** it is, **how** it's done, and **who checks** it.
 
@@ -54,7 +54,7 @@ Entries pinned with `"generation": 5` or lower keep their old rules. A new entry
 | Files to copy | Every part gives the viewer something to use: a working script, config, checklist or template in Full code, plus the free Claude build prompt. All pushed to the public repo `j-q-khan/ai-toolbox-prompts/<series>/part-NN/` before upload. | critic, lead |
 | Playlist and pathways | Every series gets a public playlist in part order with an SEO title and description; from ComfyUI on, each video's description carries the playlist link and previous/next links. | lead at upload |
 | Re-upload protection | From 2026-11-13 (Jabran: "new videos only"), every new part's index entry sets `"watermark": true`, which `toolchain/page.py` turns into a faint @TheAIToolboxChannel in the bottom-right corner for the whole video. Set it before the builder runs, never after a viewer pass. Finished videos are not re-rendered. On TikTok (9:16) cuts it sits top-left under the brand line (`.v #handle` in common.css), and that is correct (Jabran, 2026-11-13: "keep it there"). | lead, viewer pass |
-| Three videos at a time | Steps 4–8 of the pipeline run on at most three videos at a time across all sessions (Jabran, 2026-11-13: "You can build 3 videos at a time across all session"), one part at a time within a series. Before a builder starts, count the build, vo, page and render processes and the render queue; renders still go one at a time through `toolchain/render_queue.py`. | lead |
+| Five videos at a time | Steps 4–8 of the pipeline run on at most five videos at a time across all sessions (Jabran, 2026-12-05: "update to up to 5 at a time"; was three from 2026-11-13). This wins over any saved prompt, kit README or brief that still says three. One part at a time within a series. Before a builder starts, count the build, vo, page and render processes and the render queue; renders still go one at a time through `toolchain/render_queue.py`. | lead |
 
 ## 3. Topic-finding rules
 | Rule | Definition | Checked by |
@@ -117,6 +117,7 @@ Entries pinned with `"generation": 5` or lower keep their old rules. A new entry
 | Copyable files | Every line of every script and config: commands, flags, paths, versions, quoting, `set -euo pipefail`, no secret printed, nothing left on disk after an error, test-only stated. Parse YAML/JSON/CSV, `bash -n`, `py_compile`; run only on fake data in the scratchpad. | critic |
 | Output | A fresh `REVIEW-part-NN.md` with verdict, Q00/Q0 numbers, the 14-question table, assumptions, numbered exact replacements; all applied; BUILD-PROMPT.md and CODE.md kept identical to the script. | critic |
 | Fail routes back | A fail goes to the writer, and the critic runs again. | lead |
+| Board words (2026-12-05) | `toolchain/board_terms.py <script>` runs on the `## Boards` section before any build: jargon on a board not yet spoken, a defined term shown before it is said, mixed spellings outside quotes, "Part N" without its series. The writer runs it on itself; the critic settles every flag in the REVIEW. | writer, critic |
 
 ## 7. Video length, audience, voice, tonality and structure rules
 | Rule | Definition | Checked by |

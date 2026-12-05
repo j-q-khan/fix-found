@@ -10,11 +10,12 @@ You're making a new guide series for my YouTube channel, The AI Toolbox (@TheAIT
 
 ## Read first, before anything else
 1. `CLAUDE.md`
-2. `guide/creator-series-kit/RULEBOOK.md` and every file it names, especially:
+2. `guide/creator-series-kit/RULEBOOK.md`, then:
+   - `READING-LISTS.md`: what each agent reads. Every agent brief starts "Read the <role> list in guide/creator-series-kit/READING-LISTS.md, and only that."
    - `PIPELINE.md`
-   - `VIEWER-PASS.md`, above all its section "Timing is judged strictly BEFORE the render"
-   - `HUMAN-VOICE.md`
    - `IMAGES-AND-CODE.md`
+   - `COLOUR-RULES.md`: only its "Hues in use" table, when you pick the series colour (the file is 50,000 words; never read it whole)
+   - the guide-video skill's "Keeping it moving" section: watch every agent, keep the pipeline full, never stop an agent mid-render
 3. `.claude/skills/guide-video/SKILL.md`. It's the only way a guide part gets made: a pre-series checklist, then the gated steps.
 4. Your memory index, `MEMORY.md`. These notes matter most:
    - `token-budget`
