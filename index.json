@@ -11926,6 +11926,46 @@
       "title": "AI Python Projects for Beginners: A Chatbot, a Private Local Helper and an Agent With a Tool",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true
+    },
+    {
+      "name": "Claude Code Free 1 - Kimi, GLM or DeepSeek",
+      "series": "Claude Code Free",
+      "part": 1,
+      "brand": "CLAUDE CODE FREE",
+      "guide": "new",
+      "title": "Claude Code Free? Run It on Kimi K3, GLM or DeepSeek (and What You Give Up)",
+      "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"claude code free\" (241); Novice; explainer + Kimi setup",
+      "watermark": true
+    },
+    {
+      "name": "Claude Code Free 2 - Free LLM API",
+      "series": "Claude Code Free",
+      "part": 2,
+      "brand": "CLAUDE CODE FREE",
+      "guide": "new",
+      "title": "Free LLM API: What FreeLLMAPI Does, and the Free Tiers Behind It",
+      "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"free llm api\" (189); Novice to Intermediate; review / what-is; FreeLLMAPI explained, never installed, no install command",
+      "watermark": true
+    },
+    {
+      "name": "Claude Code Free 3 - DeepSeek Setup",
+      "series": "Claude Code Free",
+      "part": 3,
+      "brand": "CLAUDE CODE FREE",
+      "guide": "new",
+      "title": "DeepSeek Claude Code Setup: Run Claude Code on DeepSeek V4 for Cents",
+      "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"deepseek claude code\" (119, borderline, kept); Intermediate; tutorial",
+      "watermark": true
+    },
+    {
+      "name": "Claude Code Free 4 - GLM Coding Plan Setup",
+      "series": "Claude Code Free",
+      "part": 4,
+      "brand": "CLAUDE CODE FREE",
+      "guide": "new",
+      "title": "GLM Claude Code Setup: Use Z.ai's GLM 5.4 Coding Plan in Claude Code",
+      "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"glm claude code\" (112, borderline, kept); Intermediate; tutorial",
+      "watermark": true
     }
   ]
 }
