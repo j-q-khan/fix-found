@@ -11529,7 +11529,8 @@
       "title": "Microsoft Agent Framework Tutorial: Your First Agent and Workflow in Python",
       "guide_note": "2026-11-29: approved, 4 parts (guide/multi-agent-ai-plan.md section 2; Jabran: \"Proceed, auto post, docs only\"); slug and paths multi-agent-ai (kit guide/multi-agent-ai-kit, board module magk.py; scripts, images, github; repo folder ai-toolbox-prompts/multi-agent-ai); names \"Multi-Agent AI N - ...\", so build folders guide/multi-agent-ai-N-<slug>/; thumbnails guide/creator-thumbnails/multi-agent-ai (thumbs2 key multi-agent-ai); docs only: nothing signed up for, installed or run, every screen a drawn board labelled as drawn (no licensed screenshot: guide/multi-agent-ai-images/CREDITS.md), output boards \"Example output\"; posting: AUTOPOST public as each part passes every gate, one at a time; playlist made and guide_playlist set before Part 1 uploads; generation 5 (no generation field); pronunciation: Microsoft Agent Framework, Semantic Kernel, AutoGen, Magentic, Foundry as written, n8n per config.json (\"n-eight-n\"), L.L.M., M.C.P., S.D.K. dotted, no aside; facts guide/multi-agent-ai-facts.md ([S] never spoken); colour light signal cyan 186 degrees (COLOUR-RULES.md 2026-11-29); writer brief guide/creator-series-kit/WRITER-BRIEF-multiagentai.md; level Mid level; tutorial, docs only; HELD until github.com/microsoft/agent-framework is back with LICENSE and a clean release; any pip line pins a safe version (facts sheet 1.1: agent-framework==1.26.0 or a later clean release Microsoft names); licence unconfirmed, never spoken until it is",
       "watermark": true,
-      "guide_playlist": "PLUcAgbqRlteA"
+      "guide_playlist": "PLUcAgbqRlteA",
+      "generation": 5
     },
     {
       "name": "Azure AI Foundry 1 - Setup and First Project",

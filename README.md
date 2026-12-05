@@ -16,11 +16,12 @@ proposal skill ─writes─> proposals/*/<STEM>_tools.json ──read-only──
    - `sync.py` runs `scan.py`, then commits and pushes `index.json` and `INDEX.md` only.
    - Every video skill also starts with `git pull` and `python sync.py`.
    - `scan.py` merges a renamed GitHub repo with its old URL and keeps every field the skills write. `--offline` skips the GitHub lookups.
+   - `scan.py` also reads `extra_tools.json`: tools a video points viewers to that no proposal lists. They get 0 jobs, so they're made after the proposal tools.
 2. **Pick.** Work from the top of `INDEX.md`. Tools listed by the most jobs come first.
 3. **Research.** Read the repo fresh: README, docs, examples, licence, latest release. Where possible, run its quickstart. Note the sources and the date.
 4. **Script.** Write the scripts from the templates below. **Jabran approves each script** before anything is rendered.
-5. **Render.** Make the 16:9 and 9:16 versions with the toolchain (`toolchain/README.md`), with captions burned in.
-6. **Review and post.** **Jabran watches the render and approves it.** Then `publish_youtube.py` uploads it automatically, with captions, thumbnail, chapters and playlist (see `PUBLISHING.md`). It refuses any video not marked `render approved`. The TikTok version is uploaded by hand for now.
+5. **Render.** Make the 16:9 version (and a 9:16 TikTok cut only when Jabran asks for one, Generation 6) with the toolchain (`toolchain/README.md`), with captions burned in.
+6. **Review and post.** **Jabran watches the render and approves it.** Then `publish_youtube.py` uploads it automatically, with captions, thumbnail, chapters and playlist (see `PUBLISHING.md`). It refuses any video not marked `render approved`. A TikTok version, when one was asked for, is uploaded by hand.
 
 **Skills:** `/intro-video`, `/howto-video`, `/compare-video` (in `.claude/skills/`).
 
@@ -31,7 +32,7 @@ proposal skill ─writes─> proposals/*/<STEM>_tools.json ──read-only──
 | Made for | every tool | only tools that earn it (most listed, comments ask, or Jabran asks) | each category with 3+ tools |
 | Answers | "What is it, and does it fix my problem?" | "How do I set it up?" | "Which one fits me?" |
 | YouTube (16:9) | about 2 min, ~280 words | 5–8 min, with chapters | 3–4 min |
-| TikTok (9:16) | about 60 s, ~140 words | none | about 60 s |
+| TikTok (9:16), only when asked for (Gen 6) | about 60 s, ~140 words | none | about 60 s |
 
 **Intro, YouTube (about 2 min)**
 
@@ -113,7 +114,7 @@ It then uploads the captions file and the thumbnail, and adds the playlist if on
 
 ## Rules
 
-- **Unbranded.** Jabran's name, face and voice stay out of the videos, and there are no "hire me" or Upwork calls to action. The narration is an AI voice that speaks only about the problem and the tool.
+- **Unbranded.** In AI-voice videos, Jabran's name, face and voice stay out, and the narration is an AI voice that speaks only about the problem and the tool. Future videos in his own voice may use his name and face (from `brand/faces/`, 2026-11-03). There are no "hire me" or Upwork calls to action.
 - **No client details, ever.** Videos, scripts and this repo hold nothing from a proposal except the tool list. Never use the proposals' client-specific text, such as "how it might come in handy".
 - **Facts come fresh from the repo, with a date.** Star counts, licence and release are checked on the day. Nothing comes from memory, and there's no claim that anyone used a tool in production.
 - **A tool is a fix to consider, not an endorsement.** Every video includes the catch.
@@ -130,6 +131,7 @@ It then uploads the captions file and the thumbnail, and adds the playlist if on
 | `sync.py` | Scan, then commit and push the index; also run by the Planning Room hook |
 | `index.json` | The index. `scan.py` recomputes name, repo, url, category, jobs and first_seen; every other field (problem, number, statuses, URLs) belongs to the skills |
 | `INDEX.md` | Readable view of the index |
+| `extra_tools.json` | Tools named in videos (alternatives, "use X for that") that no proposal lists; `scan.py` adds them to the index |
 | `tools/<slug>/` | Per tool: sources, then `intro-youtube/`, `intro-tiktok/`, `howto-youtube/` |
 | `compare/<slug>/` | Per category: sources, then `compare-youtube/`, `compare-tiktok/` |
 | `toolchain/` | The video toolchain (see `toolchain/README.md`) |

@@ -1,0 +1,961 @@
+{
+ "note": "Series queue (2026-11-14). Claim with: python -X utf8 .claude/skills/next-series/claim.py  -- never edit by hand while another chat may be claiming.",
+ "series": [
+  {
+   "slug": "claude-code-vs",
+   "name": "Claude Code vs",
+   "prompt": "guide/claude-code-vs-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "before 2026-11-14"
+  },
+  {
+   "slug": "claude-for-work",
+   "name": "Claude for Work",
+   "prompt": "guide/claude-for-work-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "before 2026-11-14"
+  },
+  {
+   "slug": "claude-code-beginners",
+   "name": "Claude Code for Beginners",
+   "prompt": "guide/claude-code-beginners-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "before 2026-11-14"
+  },
+  {
+   "slug": "mcp-servers",
+   "name": "MCP Servers",
+   "prompt": "guide/mcp-servers-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "before 2026-11-14"
+  },
+  {
+   "slug": "google-ai-studio",
+   "name": "Google AI Studio",
+   "prompt": "guide/google-ai-studio-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "before 2026-11-14"
+  },
+  {
+   "slug": "how-to-use-claude",
+   "name": "How to Use Claude",
+   "score": 355,
+   "prompt": "guide/how-to-use-claude-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "found started 2026-11-14"
+  },
+  {
+   "slug": "claude-design",
+   "name": "Claude Design",
+   "score": 298,
+   "prompt": "guide/claude-design-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-14"
+  },
+  {
+   "slug": "fix-claude-code",
+   "name": "Fix Claude Code",
+   "score": 146,
+   "prompt": "guide/fix-claude-code-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-14"
+  },
+  {
+   "slug": "claude-new-abilities",
+   "name": "Give Claude New Abilities",
+   "score": 220,
+   "prompt": "guide/claude-new-abilities-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-14"
+  },
+  {
+   "slug": "build-ai-agents",
+   "name": "Build AI Agents",
+   "score": 278,
+   "prompt": "guide/build-ai-agents-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-15"
+  },
+  {
+   "slug": "open-models",
+   "name": "Run Open Models",
+   "score": 209,
+   "prompt": "guide/open-models-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-16"
+  },
+  {
+   "slug": "n8n-ai-automation",
+   "name": "AI Automation with n8n",
+   "score": 284,
+   "prompt": "guide/n8n-ai-automation-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-16"
+  },
+  {
+   "slug": "microsoft-copilot",
+   "name": "Microsoft Copilot",
+   "score": 200,
+   "prompt": "guide/microsoft-copilot-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-17"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe Coding",
+   "score": 200,
+   "prompt": "guide/vibe-coding-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-17"
+  },
+  {
+   "slug": "canva-ai",
+   "name": "Canva AI",
+   "score": 225,
+   "prompt": "guide/canva-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-17"
+  },
+  {
+   "slug": "notion-ai",
+   "name": "Notion AI",
+   "score": 217,
+   "prompt": "guide/notion-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-17"
+  },
+  {
+   "slug": "prompt-engineering",
+   "name": "Prompt Engineering",
+   "score": 210,
+   "prompt": "guide/prompt-engineering-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-17"
+  },
+  {
+   "slug": "chatgpt-agent",
+   "name": "ChatGPT Agent",
+   "score": 210,
+   "prompt": "guide/chatgpt-agent-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-18"
+  },
+  {
+   "slug": "notebooklm",
+   "name": "NotebookLM",
+   "score": 202,
+   "prompt": "guide/notebooklm-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-18"
+  },
+  {
+   "slug": "perplexity",
+   "name": "Perplexity",
+   "score": 196,
+   "prompt": "guide/perplexity-new-chat-prompt.md",
+   "status": "in progress",
+   "claimed": "found started 2026-11-19"
+  },
+  {
+   "slug": "figma-ai",
+   "name": "Figma AI",
+   "score": 212,
+   "prompt": "guide/figma-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-19"
+  },
+  {
+   "slug": "gemini-app",
+   "name": "Gemini App",
+   "score": 236,
+   "prompt": "guide/gemini-app-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-18"
+  },
+  {
+   "slug": "google-ai-plans",
+   "name": "Google AI Plans and Gemini vs ChatGPT",
+   "score": 211,
+   "prompt": "guide/gemini-app-plan.md",
+   "status": "done",
+   "claimed": "2026-11-18",
+   "note": "Series B of the Gemini split (guide/gemini-app-plan.md); run by the Gemini App chat after Series A"
+  },
+  {
+   "slug": "gemini-omni",
+   "name": "Gemini Omni and Images",
+   "score": 212,
+   "prompt": "guide/gemini-app-plan.md",
+   "status": "done",
+   "claimed": "2026-11-18",
+   "note": "Series C of the Gemini split (guide/gemini-app-plan.md); run by the Gemini App chat after Series B"
+  },
+  {
+   "slug": "ai-video-editing",
+   "name": "AI Video Editing",
+   "score": 255,
+   "prompt": "guide/ai-video-editing-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-19",
+   "note": "top priority (Jabran, 2026-11-19): higher score ships first, Claude or not"
+  },
+  {
+   "slug": "ai-for-beginners",
+   "name": "AI for Beginners",
+   "score": 317,
+   "prompt": "guide/ai-for-beginners-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-21"
+  },
+  {
+   "slug": "ai-tools",
+   "name": "AI Tools",
+   "score": 285,
+   "prompt": "guide/ai-tools-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-21"
+  },
+  {
+   "slug": "agentic-ai",
+   "name": "Agentic AI",
+   "score": 284,
+   "prompt": "guide/agentic-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-21"
+  },
+  {
+   "slug": "how-to-use-chatgpt",
+   "name": "How to Use ChatGPT",
+   "score": 283,
+   "prompt": "guide/how-to-use-chatgpt-new-chat-prompt.md",
+   "status": "claimed",
+   "claimed": "2026-11-21"
+  },
+  {
+   "slug": "ai-chatbot",
+   "name": "AI Chatbot",
+   "score": 270,
+   "prompt": "guide/ai-chatbot-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-22"
+  },
+  {
+   "slug": "claude-cowork",
+   "name": "Claude Cowork",
+   "score": 269,
+   "prompt": "guide/claude-cowork-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-22"
+  },
+  {
+   "slug": "claude-api",
+   "name": "Claude API",
+   "score": 263,
+   "prompt": "guide/claude-api-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-22"
+  },
+  {
+   "slug": "ai-engineer",
+   "name": "AI Engineer",
+   "score": 286,
+   "prompt": "guide/ai-engineer-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-22"
+  },
+  {
+   "slug": "ai-assistant",
+   "name": "AI Assistant",
+   "score": 283,
+   "prompt": "guide/ai-assistant-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-23"
+  },
+  {
+   "slug": "llm",
+   "name": "LLM",
+   "score": 282,
+   "prompt": "guide/llm-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-23"
+  },
+  {
+   "slug": "ai-video",
+   "name": "AI Video",
+   "score": 282,
+   "prompt": "guide/ai-video-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-23"
+  },
+  {
+   "slug": "ai-app-builder",
+   "name": "AI App Builder",
+   "score": 282,
+   "prompt": "guide/ai-app-builder-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-24"
+  },
+  {
+   "slug": "google-ai",
+   "name": "Google AI",
+   "score": 281,
+   "prompt": "guide/google-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-24"
+  },
+  {
+   "slug": "meta-ai",
+   "name": "Meta AI",
+   "score": 274,
+   "prompt": "guide/meta-ai-new-chat-prompt.md",
+   "status": "claimed",
+   "claimed": "2026-11-24"
+  },
+  {
+   "slug": "claude-agents",
+   "name": "Claude Agents",
+   "score": 286,
+   "prompt": "guide/claude-agents-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-24"
+  },
+  {
+   "slug": "openai-codex",
+   "name": "OpenAI Codex",
+   "score": 270,
+   "prompt": "guide/openai-codex-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-24",
+   "note": "2026-11-23: whopper scout 2026-11-19, queued in score order"
+  },
+  {
+   "slug": "ai-game-development",
+   "name": "AI Game Development",
+   "score": 268,
+   "prompt": "guide/ai-game-development-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-24"
+  },
+  {
+   "slug": "ai-photo-editing",
+   "name": "AI Photo Editing",
+   "score": 265,
+   "prompt": "guide/ai-photo-editing-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-25"
+  },
+  {
+   "slug": "ai-music",
+   "name": "AI Music",
+   "score": 262,
+   "prompt": "guide/ai-music-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-25"
+  },
+  {
+   "slug": "gemini-cli",
+   "name": "Gemini CLI",
+   "score": 260,
+   "prompt": "guide/gemini-cli-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-25"
+  },
+  {
+   "slug": "ai-voice",
+   "name": "AI Voice",
+   "score": 260,
+   "prompt": "guide/ai-voice-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-25"
+  },
+  {
+   "slug": "always-on-agents",
+   "name": "Always-On AI Agents",
+   "score": 170,
+   "prompt": "guide/always-on-agents-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-25",
+   "note": "top of queue by Jabran 2026-11-25 (fresh launches), not by score"
+  },
+  {
+   "slug": "claude-opus",
+   "name": "Claude Opus",
+   "score": 257,
+   "prompt": "guide/claude-opus-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26"
+  },
+  {
+   "slug": "ai-image",
+   "name": "AI Image",
+   "score": 256,
+   "prompt": "guide/ai-image-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26"
+  },
+  {
+   "slug": "claude-small-business",
+   "name": "Claude for Small Business",
+   "score": 312,
+   "prompt": "guide/claude-small-business-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26"
+  },
+  {
+   "slug": "new-in-claude",
+   "name": "New in Claude",
+   "score": 161,
+   "prompt": "guide/new-in-claude-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26",
+   "note": "top of queue by Jabran 2026-11-26 (fresh launches), not by score; engagement series for viewers with access; add new launches as parts"
+  },
+  {
+   "slug": "gemini-for",
+   "name": "Gemini for Home and Work",
+   "score": 309,
+   "prompt": "guide/gemini-for-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26"
+  },
+  {
+   "slug": "chatgpt-for-business",
+   "name": "ChatGPT for Business",
+   "score": 308,
+   "prompt": "guide/chatgpt-for-business-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-26"
+  },
+  {
+   "slug": "cad-with-claude",
+   "name": "CAD with Claude",
+   "prompt": "guide/cad-with-claude-new-chat-prompt.md",
+   "status": "done",
+   "score": 137,
+   "note": "Top of the ready list by Jabran's call 2026-11-26: analytics show AI-angle CAD videos are the channel's best; keep it here, above its score",
+   "claimed": "2026-11-28"
+  },
+  {
+   "slug": "grok-ai",
+   "name": "Grok AI",
+   "score": 257,
+   "prompt": "guide/grok-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-28"
+  },
+  {
+   "slug": "cursor-ai",
+   "name": "Cursor AI",
+   "score": 255,
+   "prompt": "guide/cursor-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-28"
+  },
+  {
+   "slug": "ai-youtube",
+   "name": "AI YouTube",
+   "score": 255,
+   "prompt": "guide/ai-youtube-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-28"
+  },
+  {
+   "slug": "google-antigravity",
+   "name": "Google Antigravity",
+   "score": 255,
+   "prompt": "guide/google-antigravity-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-28",
+   "note": "2026-11-23: whopper scout 2026-11-19, queued in score order"
+  },
+  {
+   "slug": "claude-fable",
+   "name": "Claude Fable",
+   "score": 254,
+   "prompt": "guide/claude-fable-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-28"
+  },
+  {
+   "slug": "multi-agent-ai",
+   "name": "Multi-Agent AI",
+   "score": 247,
+   "prompt": "guide/multi-agent-ai-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-29"
+  },
+  {
+   "slug": "azure-ai-foundry",
+   "name": "Azure AI Foundry",
+   "score": 243,
+   "prompt": "guide/azure-ai-foundry-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-29"
+  },
+  {
+   "slug": "agentforce",
+   "name": "Agentforce",
+   "score": 240,
+   "prompt": "guide/agentforce-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-29"
+  },
+  {
+   "slug": "ai-animation",
+   "name": "AI Animation",
+   "score": 237,
+   "prompt": "guide/ai-animation-new-chat-prompt.md",
+   "status": "claimed",
+   "claimed": "2026-11-29"
+  },
+  {
+   "slug": "youtube-automation-claude",
+   "name": "YouTube Automation with Claude",
+   "score": 185,
+   "prompt": "guide/youtube-automation-claude-new-chat-prompt.md",
+   "status": "merged",
+   "claimed": "merged into ai-youtube 2026-11-19"
+  },
+  {
+   "slug": "ai-avatars-voices",
+   "name": "AI Avatars and Voices",
+   "score": 176,
+   "prompt": "guide/ai-avatars-voices-new-chat-prompt.md",
+   "status": "merged",
+   "claimed": "merged into ai-voice 2026-11-19"
+  },
+  {
+   "slug": "how-to-use-ai-for",
+   "name": "How to Use AI for Everyday Jobs",
+   "score": 403,
+   "prompt": "guide/how-to-use-ai-for-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-30",
+   "note": "deep dives; one part per uncovered job (Jabran 2026-11-30, U.S. English)"
+  },
+  {
+   "slug": "ai-agent-for",
+   "name": "AI Agent for Business",
+   "score": 297,
+   "prompt": "guide/ai-agent-for-new-chat-prompt.md",
+   "status": "done",
+   "claimed": "2026-11-30",
+   "note": "deep dives; one job per part (Jabran 2026-11-30, U.S. English)"
+  },
+  {
+   "slug": "copilot-agents",
+   "name": "Copilot Agents",
+   "score": 280,
+   "prompt": "guide/copilot-agents-new-chat-prompt.md",
+   "status": "claimed",
+   "claimed": "2026-12-03"
+  },
+  {
+   "slug": "ai-course",
+   "name": "AI Course",
+   "score": 277,
+   "prompt": "guide/ai-course-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-character",
+   "name": "AI Character",
+   "score": 275,
+   "prompt": "guide/ai-character-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-python",
+   "name": "AI Python",
+   "score": 273,
+   "prompt": "guide/ai-python-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "gemini-3",
+   "name": "Gemini 3",
+   "score": 268,
+   "prompt": "guide/gemini-3-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-website",
+   "name": "AI Website Builder",
+   "score": 259,
+   "prompt": "guide/ai-website-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-movie",
+   "name": "AI Movie",
+   "score": 258,
+   "prompt": "guide/ai-movie-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "chatgpt-images",
+   "name": "ChatGPT Images",
+   "score": 257,
+   "prompt": "guide/chatgpt-images-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-design",
+   "name": "AI Design",
+   "score": 248,
+   "prompt": "guide/ai-design-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-3d",
+   "name": "AI 3D",
+   "score": 247,
+   "prompt": "guide/ai-3d-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-architecture",
+   "name": "AI Architecture",
+   "score": 245,
+   "prompt": "guide/ai-architecture-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "claude-plugins",
+   "name": "Claude Plugins",
+   "score": 239,
+   "prompt": "guide/claude-plugins-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "chinese-ai-models",
+   "name": "Chinese AI Models",
+   "prompt": "guide/chinese-ai-models-new-chat-prompt.md",
+   "status": "ready",
+   "score": 236
+  },
+  {
+   "slug": "ai-glasses",
+   "name": "AI Glasses",
+   "score": 229,
+   "prompt": "guide/ai-glasses-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-interview",
+   "name": "AI Interview",
+   "score": 227,
+   "prompt": "guide/ai-interview-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "gemini-api",
+   "name": "Gemini API",
+   "score": 223,
+   "prompt": "guide/gemini-api-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-trading",
+   "name": "AI Trading",
+   "score": 218,
+   "prompt": "guide/ai-trading-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "Claude for Trading part added 2026-11-30 (172)"
+  },
+  {
+   "slug": "free-ai-for-students",
+   "name": "Free AI for Students",
+   "score": 218,
+   "prompt": "guide/free-ai-for-students-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "claude-aws",
+   "name": "Claude with AWS",
+   "score": 208,
+   "prompt": "guide/claude-aws-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "github-ai",
+   "name": "GitHub with AI",
+   "score": 208,
+   "prompt": "guide/github-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-workflow-automation",
+   "name": "AI Workflow Automation",
+   "prompt": "guide/ai-workflow-automation-new-chat-prompt.md",
+   "status": "ready",
+   "score": 207,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-29)"
+  },
+  {
+   "slug": "claude-team-plan",
+   "name": "How to Use Claude Part 8: Claude Team Plan",
+   "score": 205,
+   "prompt": "guide/claude-team-plan-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "one part added to How to Use Claude (Jabran 2026-11-30)"
+  },
+  {
+   "slug": "aws-ai-practitioner",
+   "name": "AWS AI Practitioner (AIF-C01)",
+   "score": 203,
+   "prompt": "guide/aws-ai-practitioner-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-jobs",
+   "name": "AI Jobs",
+   "score": 202,
+   "prompt": "guide/ai-jobs-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min; LinkedIn and AI Skills parts added (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "seedance",
+   "name": "Seedance",
+   "prompt": "guide/seedance-new-chat-prompt.md",
+   "status": "ready",
+   "score": 200
+  },
+  {
+   "slug": "open-source-coding-agents",
+   "name": "Open-Source Coding Agents",
+   "prompt": "guide/open-source-coding-agents-new-chat-prompt.md",
+   "status": "ready",
+   "score": 198
+  },
+  {
+   "slug": "ai-agent-apps",
+   "name": "AI Agent Apps",
+   "score": 187,
+   "prompt": "guide/ai-agent-apps-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "higgsfield",
+   "name": "Higgsfield AI",
+   "score": 185,
+   "prompt": "guide/higgsfield-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "davinci-resolve-ai",
+   "name": "DaVinci Resolve with AI",
+   "score": 182,
+   "prompt": "guide/davinci-resolve-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-agency",
+   "name": "AI Agency",
+   "prompt": "guide/ai-agency-new-chat-prompt.md",
+   "status": "ready",
+   "score": 182,
+   "note": "deep dives, 8-10 min; freelancer angle folded in; no income claims (Jabran 2026-11-29)"
+  },
+  {
+   "slug": "pydantic-ai",
+   "name": "Pydantic AI",
+   "prompt": "guide/pydantic-ai-new-chat-prompt.md",
+   "status": "ready",
+   "score": 177
+  },
+  {
+   "slug": "ai-lead-generation",
+   "name": "AI Lead Generation",
+   "score": 176,
+   "prompt": "guide/ai-lead-generation-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "ai-security",
+   "name": "AI Security",
+   "score": 174,
+   "prompt": "guide/ai-security-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "home-assistant-ai",
+   "name": "Home Assistant with AI",
+   "score": 172,
+   "prompt": "guide/home-assistant-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "ai-for-training",
+   "name": "AI for Training Employees",
+   "prompt": "guide/ai-for-training-new-chat-prompt.md",
+   "status": "ready",
+   "score": 171,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-29)"
+  },
+  {
+   "slug": "ai-voice-agents",
+   "name": "AI Voice Agents",
+   "score": 170,
+   "prompt": "guide/ai-voice-agents-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "midjourney",
+   "name": "Midjourney",
+   "score": 170,
+   "prompt": "guide/midjourney-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "claude-electronics",
+   "name": "Claude for Electronics",
+   "score": 169,
+   "prompt": "guide/claude-electronics-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "zotero-ai",
+   "name": "Zotero and AI Research",
+   "score": 169,
+   "prompt": "guide/zotero-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null
+  },
+  {
+   "slug": "is-this-ai",
+   "name": "Is This AI?",
+   "score": 162,
+   "prompt": "guide/is-this-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "unsloth",
+   "name": "Fine-Tune with Unsloth",
+   "prompt": "guide/unsloth-new-chat-prompt.md",
+   "status": "ready",
+   "score": 162
+  },
+  {
+   "slug": "ai-for-writing",
+   "name": "AI for Writing",
+   "score": 155,
+   "prompt": "guide/ai-for-writing-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "pooled brand parts: Claude 155, Gemini 149, ChatGPT 146 (U.S. English, 2026-11-30)"
+  },
+  {
+   "slug": "ai-for-teachers",
+   "name": "AI for Teachers",
+   "score": 154,
+   "prompt": "guide/ai-for-teachers-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "pooled brand parts: Claude 154, ChatGPT 135, Gemini 112 (U.S. English, 2026-11-30)"
+  },
+  {
+   "slug": "ai-browsers",
+   "name": "AI Browsers",
+   "prompt": "guide/ai-browsers-new-chat-prompt.md",
+   "status": "ready",
+   "score": 152
+  },
+  {
+   "slug": "fix-claude-code-2",
+   "name": "Fix Claude Code Parts 7-11: Daily Pains",
+   "score": 147,
+   "prompt": "guide/fix-claude-code-2-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "exception to the 150 bar: follows the 328-view context-limit fix (Jabran 2026-11-30)"
+  },
+  {
+   "slug": "claude-video-editing",
+   "name": "Claude Video Editing",
+   "score": 146,
+   "prompt": "guide/claude-video-editing-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "top priority (Jabran, 2026-11-19)"
+  },
+  {
+   "slug": "ai-evals",
+   "name": "AI Evals",
+   "score": 146,
+   "prompt": "guide/ai-evals-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "fix-ai-apps",
+   "name": "Fix AI Apps",
+   "score": 144,
+   "prompt": "guide/fix-ai-apps-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "turn-off-ai",
+   "name": "Turn Off AI",
+   "score": 142,
+   "prompt": "guide/turn-off-ai-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "deep dives, 8-10 min (Jabran 2026-11-26)"
+  },
+  {
+   "slug": "context-window-full",
+   "name": "Context Window Full",
+   "score": 120,
+   "prompt": "guide/context-window-full-new-chat-prompt.md",
+   "status": "ready",
+   "claimed": null,
+   "note": "exception to the 150 bar: the context-limit pain in ChatGPT, Claude, Cursor, Codex, Gemini (Jabran 2026-11-30)"
+  },
+  {
+   "name": "OpenBao (Parts 3-8 restart)",
+   "slug": "openbao",
+   "prompt": "guide/openbao-restart-new-chat-prompt.md",
+   "status": "claimed",
+   "claimed": "2026-12-01 (fix-found-83, Jabran's order)",
+   "score": null
+  }
+ ]
+}

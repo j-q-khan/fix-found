@@ -1,6 +1,6 @@
 ---
 name: compare-video
-description: Make a Fix Found "How it compares" video for one problem category (the ~5 tools that fix the same problem), as a 3-4 minute 16:9 YouTube video plus a ~60-second 9:16 TikTok cut. Ranks by fit ("pick A if…"), never "best". Researches every tool fresh, waits for Jabran to approve the script and then the render, then uploads to YouTube. Use when he says "compare <category>", "comparison video", "which tool fits". Trigger: /compare-video [category]
+description: Make a Fix Found "How it compares" video for one problem category (the ~5 tools that fix the same problem), as a 3-4 minute 16:9 YouTube video (a ~60-second 9:16 TikTok cut only when Jabran asks for one). Ranks by fit ("pick A if…"), never "best". Researches every tool fresh, waits for Jabran to approve the script and then the render, then uploads to YouTube. Use when he says "compare <category>", "comparison video", "which tool fits". Trigger: /compare-video [category]
 ---
 
 # Comparison video
@@ -25,7 +25,7 @@ If a tool no longer fits the category, or the repo is archived, tell Jabran rath
 
 ## 3. Problem, folders, script, then STOP
 - Write the category's one-line `problem` in `index.json` ("How do you catch your AI giving wrong answers?").
-- Run `python toolchain/new_video.py compare "<category>"`, which creates `compare-youtube/` and `compare-tiktok/`. Comparisons have no number; the stamp reads "Fix found · compared".
+- Run `python toolchain/new_video.py compare "<category>"`, which creates `compare-youtube/` (and `compare-tiktok/` only with `--tiktok`, when Jabran asked for a TikTok cut). Comparisons have no number; the stamp reads "Fix found · compared".
 
 **YouTube script** (~500 words, at most 245 s):
 
@@ -38,7 +38,7 @@ If a tool no longer fits the category, or the repo is archived, tell Jabran rath
 | `catch` | "04  The catch they share" | what's true of all of them |
 | `ask` | "" | the closing question, and that each tool has its own intro |
 
-**TikTok script** (~140 words, at most 65 s): "Five tools, five lines: which one fits you?" Problem → one line per tool → the closing question.
+**TikTok script** (~140 words, at most 65 s) (Generation 6, 2026-12-05: only when Jabran asks for a TikTok cut; then run new_video.py with `--tiktok`. Otherwise skip this section.): "Five tools, five lines: which one fits you?" Problem → one line per tool → the closing question.
 
 **Then:**
 - Draft `upload.json`, filling every SEO field as set out in `README.md` → "SEO". Title: "5 open-source ways to catch your AI lying, compared". Link each tool's posted intro in the description.
@@ -55,5 +55,5 @@ If a tool no longer fits the category, or the repo is archived, tell Jabran rath
 
 ## 5. After he approves the render
 - Set `compare` to `render approved`, then run `.venv/Scripts/python publish_youtube.py compare/<slug>/compare-youtube`.
-- Report the URL and the TikTok file's path.
+- Report the URL, and the TikTok file's path if there is one.
 - Offer to commit; commit only when he says so.

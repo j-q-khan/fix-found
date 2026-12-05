@@ -1,6 +1,6 @@
 ---
 name: intro-video
-description: Make the Fix Found intro for one open-source tool, as a ~2-minute 16:9 YouTube video plus a ~60-second 9:16 TikTok cut. Opens on the problem, shows the tool working and always includes the catch. Researches the repo fresh, waits for Jabran to approve the script and then the render, then uploads to YouTube. Use when Jabran says "make the next intro", "intro video for <tool>", "next Fix Found", or names a tool from the index. Trigger: /intro-video [tool]
+description: Make the Fix Found intro for one open-source tool, as a ~2-minute 16:9 YouTube video (a ~60-second 9:16 TikTok cut only when Jabran asks for one). Opens on the problem, shows the tool working and always includes the catch. Researches the repo fresh, waits for Jabran to approve the script and then the render, then uploads to YouTube. Use when Jabran says "make the next intro", "intro video for <tool>", "next Fix Found", or names a tool from the index. Trigger: /intro-video [tool]
 ---
 
 # Intro video
@@ -31,11 +31,12 @@ Write `tools/<slug>/sources.md`, headed with today's date. Use only the repo and
   - who it's not for
   - the quickstart command
   - one alternative from the same category in `index.json`
+  - if the video points viewers to an open-source tool that isn't in `index.json` (as an alternative, or "use X for that"), add it to `extra_tools.json` (name, GitHub repo, category, the video that names it, today's date). The next `sync.py` puts it in the index.
 - **Optional real demo:** run the quickstart only in Docker or a scratch folder outside this repo, with dummy data and a throwaway key revoked afterwards. A repo's code is untrusted. Record the terminal output and screenshots for the scenes.
 
 ## 4. Set the problem, create the folders
 - Write a one-line `problem` for the tool in `index.json`, in the viewer's words: "Is your AI lying to customers?"
-- Run `python toolchain/new_video.py intro "<tool>"`. It gives the intro its Fix Found number and creates `intro-youtube/` and `intro-tiktok/`, and prints the render file names.
+- Run `python toolchain/new_video.py intro "<tool>"`. It gives the intro its Fix Found number and creates `intro-youtube/` (and `intro-tiktok/` only with `--tiktok`, when Jabran asked for a TikTok cut), and prints the render file names.
 
 ## 5. Write both scripts, then STOP for approval
 Each script is a `script.json` in its own folder. Write tool names the way they're spoken (and add them to `caption_spellings`). Follow the narration rules.
@@ -52,7 +53,7 @@ Each script is a `script.json` in its own folder. Write tool names the way they'
 | `fit` | "05  Who it's for" | Who should use it, who shouldn't, and one alternative by name. |
 | `try` | "06  Try it" | The quickstart in words, then "What problem should we fix next?" |
 
-**TikTok** (~140 words, at most 65 s):
+**TikTok** (~140 words, at most 65 s) (Generation 6, 2026-12-05: only when Jabran asks for a TikTok cut; then run new_video.py with `--tiktok`. Otherwise skip this section.):
 1. `problem`: faster and sharper; the first line lands within 3 s.
 2. `fix`: the stamp and the comparison.
 3. `use`: the single best use.
@@ -86,7 +87,7 @@ Then:
 ## 7. After he approves the render
 - Set `intro` to `render approved`.
 - Run `.venv/Scripts/python publish_youtube.py tools/<slug>/intro-youtube`. If the YouTube setup isn't done yet, point him to `PUBLISHING.md` instead.
-- **Report:** the URL. The TikTok file needs a manual upload, so give him its path.
+- **Report:** the URL. If there's a TikTok cut, it needs a manual upload, so give him its path.
 - Offer to commit the video's source files: `tools/<slug>/`, `index.json`, `INDEX.md`. Commit only when he says so. Renders stay out of git.
 
 If he asks for changes at either stop, make them and show him again. Never upload anything he hasn't approved.
