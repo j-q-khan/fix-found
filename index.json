@@ -11987,6 +11987,46 @@
       "title": "GLM Claude Code Setup: Use Z.ai's GLM 5.4 Coding Plan in Claude Code",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"glm claude code\" (112, borderline, kept); Intermediate; tutorial",
       "watermark": true
+    },
+    {
+      "name": "GitHub with AI 1 - How to Use GitHub with Claude",
+      "series": "GitHub with AI",
+      "part": 1,
+      "brand": "GITHUB WITH AI",
+      "guide": "new",
+      "title": "How to Use GitHub with Claude: Repos, Commits and Pull Requests for Beginners (2026)",
+      "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"how to use github\" (262); Novice; repo, commit, branch, pull request, issue in the browser, Claude explains and writes the messages",
+      "watermark": true
+    },
+    {
+      "name": "GitHub with AI 2 - Copilot Agent Tutorial",
+      "series": "GitHub with AI",
+      "part": 2,
+      "brand": "GITHUB WITH AI",
+      "guide": "new",
+      "title": "GitHub Copilot Agent Tutorial: Assign an Issue and Review Its Pull Request (2026)",
+      "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"github copilot agent\" (212); Novice to Mid; cloud agent (old name once), assign an issue, draft PR, agent mode chapter",
+      "watermark": true
+    },
+    {
+      "name": "GitHub with AI 3 - Claude Code Setup",
+      "series": "GitHub with AI",
+      "part": 3,
+      "brand": "GITHUB WITH AI",
+      "guide": "new",
+      "title": "GitHub Claude Code Setup: Let Claude Open and Fix Pull Requests on Your Repo",
+      "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"github claude\" (210), \"claude code github\" (170); Mid; gh CLI, /install-github-app, GitHub connector; Cursor dropped",
+      "watermark": true
+    },
+    {
+      "name": "GitHub with AI 4 - Claude Code Review",
+      "series": "GitHub with AI",
+      "part": 4,
+      "brand": "GITHUB WITH AI",
+      "guide": "new",
+      "title": "Claude Code Review on GitHub: Set Up the Claude Code GitHub Action",
+      "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"claude code review\" (152, borderline, kept); Mid; the Claude Code GitHub Action, then when Code Review fits",
+      "watermark": true
     }
   ]
 }
