@@ -7406,6 +7406,17 @@
       "generation": 3
     },
     {
+      "name": "Claude Code for Beginners 8 - CLAUDE.md",
+      "series": "Claude Code for Beginners",
+      "part": 8,
+      "brand": "CLAUDE CODE FOR BEGINNERS",
+      "guide": "new",
+      "title": "CLAUDE.md Explained: How to Set Up the File Claude Code Reads Every Session (With Examples)",
+      "guide_note": "level: Novice to Mid level; type: Tutorial (docs only); 2026-12-05: approved (guide/claude-md-plan.md, Jabran: \"Title OK, docs only, auto post\"), ONE video, a bonus after Claude Code for Beginners Part 7 in its playlist PLHGdih6OUQLg (the LLM Part 6 pattern: Parts 1-7 unchanged, thumbnail badge \"BONUS PART\"); docs only, nothing installed, signed into or run; no screenshots (guide/claude-md-images/CREDITS.md: Anthropic's docs state no licence), every screen a drawn board labelled as drawn, any output labelled \"Example output\"; doesn't repeat Claude Code for Beginners Part 7 or Claude Skills Part 2 (both linked); AUTOPOST public at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field), so the upload adds \"The whole Claude Code for Beginners series\" line; \"Claude dot M.D.\", \"agents dot M.D.\", \"skill dot M.D.\" (existing picks), no pronunciation line; [S] facts never spoken; kit guide/claude-md-kit (build.py 8), thumbnail guide/creator-thumbnails/claude-md/01.jpg, facts guide/claude-md-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudemd.md, script guide/claude-md-scripts/part-08.md, repo folder ai-toolbox-prompts/claude-md/part-08. Set up 2026-12-05.",
+      "guide_playlist": "PLHGdih6OUQLg",
+      "watermark": true
+    },
+    {
       "name": "Claude Code vs 1 - Claude vs Code vs Cowork",
       "series": "Claude Code vs",
       "part": 1,
