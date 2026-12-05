@@ -8263,7 +8263,7 @@
       "watermark": true,
       "guide_youtube_url": "https://youtu.be/6nBxdR8KDWQ",
       "guide_uploaded_on": "2026-11-17",
-      "guide_visibility": "private (Jabran publishes from Studio)",
+      "guide_visibility": "public (checked 2026-12-05)",
       "guide_playlist": "PLOUgOGy8Z9Do",
       "generation": 3
     },
@@ -11867,7 +11867,7 @@
       "series": "Copilot Agents",
       "part": 3,
       "brand": "COPILOT AGENTS",
-      "guide": "new",
+      "guide": "render check",
       "title": "Copilot Agents in SharePoint: An Agent That Answers From Your Team's Files",
       "guide_note": "2026-12-03: approved, 3 parts (guide/copilot-agents-plan.md section 3, rows 1-3; Part 4 dropped); docs only, drawn boards and \"Example output\"; AUTOPOST public at the gates, one at a time; only Part 1 goes through the pipeline while the production pause holds (Parts 2-3 wait for Jabran's resume); names as written, no samples; generation 5 (no generation field); kit guide/copilot-agents-kit, thumbnails guide/creator-thumbnails/copilot-agents, images guide/copilot-agents-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
