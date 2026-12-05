@@ -11916,10 +11916,11 @@
       "series": "AI Python",
       "part": 1,
       "brand": "AI PYTHON",
-      "guide": "new",
+      "guide": "render check",
       "title": "How to Install Python (2026): Let Claude Code Do It, or Do It Yourself, Then Set Up VS Code",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLfXasySAOL5w"
     },
     {
       "name": "AI Python 2 - Your First AI Program",
@@ -11929,7 +11930,8 @@
       "guide": "new",
       "title": "AI Python for Beginners: Your First AI Program in 15 Lines, Free",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLfXasySAOL5w"
     },
     {
       "name": "AI Python 3 - Python for AI",
@@ -11939,7 +11941,8 @@
       "guide": "new",
       "title": "Python for AI: The Python You Need First, and What to Skip",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLfXasySAOL5w"
     },
     {
       "name": "AI Python 4 - AI Python Projects",
@@ -11949,14 +11952,15 @@
       "guide": "new",
       "title": "AI Python Projects for Beginners: A Chatbot, a Private Local Helper and an Agent With a Tool",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLfXasySAOL5w"
     },
     {
       "name": "Claude Code Free 1 - Kimi, GLM or DeepSeek",
       "series": "Claude Code Free",
       "part": 1,
       "brand": "CLAUDE CODE FREE",
-      "guide": "new",
+      "guide": "render check",
       "title": "Claude Code Free? Run It on Kimi K3, GLM or DeepSeek (and What You Give Up)",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"claude code free\" (241); Novice; explainer + Kimi setup",
       "watermark": true
