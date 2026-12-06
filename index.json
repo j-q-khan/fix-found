@@ -12274,21 +12274,31 @@
       "series": "AI for Engineers",
       "part": 2,
       "brand": "AI FOR ENGINEERS",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude for Engineering: Calculations, Drawings and Reports You Still Check",
-      "guide_note": "2026-12-06: approved, 2 parts (guide/ai-for-engineers-plan.md section 3); Jabran shrank the queued 5-part series to 2; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-engineers-kit, thumbnails guide/creator-thumbnails/ai-for-engineers, images guide/ai-for-engineers-images/CREDITS.md; facts guide/ai-for-engineers-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforengineers.md; A.I. output is a draft a qualified engineer checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "guide_note": "2026-12-06: approved, 2 parts (guide/ai-for-engineers-plan.md section 3); Jabran shrank the queued 5-part series to 2; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-engineers-kit, thumbnails guide/creator-thumbnails/ai-for-engineers, images guide/ai-for-engineers-images/CREDITS.md; facts guide/ai-for-engineers-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforengineers.md; A.I. output is a draft a qualified engineer checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-06 render check PASS (sheets/p02-render-check.md), render approved under AUTOPOST",
       "watermark": true,
-      "guide_playlist": "PLZ7wY18I4Tpc"
+      "guide_playlist": "PLZ7wY18I4Tpc",
+      "guide_youtube_url": "https://youtu.be/SWDQTRQC8b8",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T23:00:00Z",
+      "guide_visibility": "private until Mon 07 Dec 2026 18:00 EST, then public automatically"
     },
     {
       "name": "Claude Plugins 1 - Plugins Explained",
       "series": "Claude Plugins",
       "part": 1,
       "brand": "CLAUDE PLUGINS",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "Claude Plugins Explained: What They Are, How They Differ From Skills, and How to Add One",
-      "guide_note": "2026-12-06: titles OK'd by Jabran, 3 parts (guide/claude-plugins-plan.md); Parts 1-2 standard (5-6 min), Part 3 a 3-minute part (kit MAX_SEC 180); docs only, nothing installed or run, any output labelled \"Example output\"; one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/claude-plugins-kit, thumbnails guide/creator-thumbnails/claude-plugins, images guide/claude-plugins-images/CREDITS.md (none cleared: every screen drawn); facts guide/claude-plugins-facts.md ([S] facts never spoken); plan support only as both Anthropic pages agree; counts \"when checked\"; partner plugins named as the partner's; \"skill dot M.D.\" / \"Claude dot M.D.\" (his pick A); playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "guide_note": "2026-12-06: titles OK'd by Jabran, 3 parts (guide/claude-plugins-plan.md); Parts 1-2 standard (5-6 min), Part 3 a 3-minute part (kit MAX_SEC 180); docs only, nothing installed or run, any output labelled \"Example output\"; one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/claude-plugins-kit, thumbnails guide/creator-thumbnails/claude-plugins, images guide/claude-plugins-images/CREDITS.md (none cleared: every screen drawn); facts guide/claude-plugins-facts.md ([S] facts never spoken); plan support only as both Anthropic pages agree; counts \"when checked\"; partner plugins named as the partner's; \"skill dot M.D.\" / \"Claude dot M.D.\" (his pick A); playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-06 Part 1: viewer FAIL (Cowork cells) fixed, render check PASS (sheets/p01-render-check.md), render approved under his \"docs only, auto post\"",
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/e0pm0pBny04",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T21:00:00Z",
+      "guide_visibility": "private until Mon 07 Dec 2026 16:00 EST, then public automatically"
     },
     {
       "name": "Claude Plugins 2 - Install and Make One",
