@@ -12226,11 +12226,16 @@
       "series": "Claude Code with Other Models",
       "part": 4,
       "brand": "CLAUDE CODE: OTHER MODELS",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Code with Bedrock: The AWS Setup, Step by Step",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"claude code with bedrock\" (103) + \"claude code vertex ai\" (44); normal length (3-5 min, 550-900 words); Mid level; model access, AWS CLI sign-in, CLAUDE_CODE_USE_BEDROCK and AWS_REGION, pinning, /setup-bedrock; Vertex in 30 seconds (now Google Cloud's Agent Platform); Bedrock and Vertex prices [S], not spoken",
       "watermark": true,
-      "guide_playlist": "PLbFO38b_1wOs"
+      "guide_playlist": "PLbFO38b_1wOs",
+      "guide_youtube_url": "https://youtu.be/i3BOXaE--Ys",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T20:00:00Z",
+      "guide_visibility": "private until Mon 07 Dec 2026 15:00 EST, then public automatically"
     },
     {
       "name": "Claude Code with Other Models 5 - App Store",
@@ -12280,7 +12285,7 @@
       "series": "Claude Plugins",
       "part": 1,
       "brand": "CLAUDE PLUGINS",
-      "guide": "new",
+      "guide": "render check",
       "title": "Claude Plugins Explained: What They Are, How They Differ From Skills, and How to Add One",
       "guide_note": "2026-12-06: titles OK'd by Jabran, 3 parts (guide/claude-plugins-plan.md); Parts 1-2 standard (5-6 min), Part 3 a 3-minute part (kit MAX_SEC 180); docs only, nothing installed or run, any output labelled \"Example output\"; one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/claude-plugins-kit, thumbnails guide/creator-thumbnails/claude-plugins, images guide/claude-plugins-images/CREDITS.md (none cleared: every screen drawn); facts guide/claude-plugins-facts.md ([S] facts never spoken); plan support only as both Anthropic pages agree; counts \"when checked\"; partner plugins named as the partner's; \"skill dot M.D.\" / \"Claude dot M.D.\" (his pick A); playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true
@@ -12303,6 +12308,56 @@
       "guide": "new",
       "title": "Claude Plugins: The Official Ones Worth Installing First",
       "guide_note": "2026-12-06: titles OK'd by Jabran, 3 parts (guide/claude-plugins-plan.md); Parts 1-2 standard (5-6 min), Part 3 a 3-minute part (kit MAX_SEC 180); docs only, nothing installed or run, any output labelled \"Example output\"; one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/claude-plugins-kit, thumbnails guide/creator-thumbnails/claude-plugins, images guide/claude-plugins-images/CREDITS.md (none cleared: every screen drawn); facts guide/claude-plugins-facts.md ([S] facts never spoken); plan support only as both Anthropic pages agree; counts \"when checked\"; partner plugins named as the partner's; \"skill dot M.D.\" / \"Claude dot M.D.\" (his pick A); playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI Trading 1 - Does It Work",
+      "series": "AI Trading",
+      "part": 1,
+      "brand": "AI TRADING",
+      "guide": "new",
+      "title": "AI Trading: Does It Actually Work? What AI Trading Tools Really Do",
+      "guide_note": "2026-12-06: titles OK, 5 parts (guide/ai-trading-plan.md; Jabran added the repos part: \"Add another part to introduce top 10 opensource repos for Trading\", 5-6 min by his pick, as Part 4); facts guide/ai-trading-facts.md (to write after the title OK); EDUCATION ONLY, never financial advice: paper trading or a simulator only, no real money or real account shown, no profit claims, performance numbers, results, back-test figures, win rates or stock picks, no ticker presented as a good buy, \"Education only, not financial advice\" on screen at the start and in every description, no crypto-exchange or forex-bot content, options at most once and never as a strategy, no binary options, bot code only in Docker or a scratch folder with a paper trading key; AUTOPOST at the gates, one video at a time, on the staggered slots; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, code output labelled \"Example output\"; pronunciation: every name as written (Claude, TradingView, Alpaca, GitHub, Python), A.I., A.P.I., M.C.P. spelled; kit guide/ai-trading-kit, thumbnails guide/creator-thumbnails/ai-trading, images guide/ai-trading-images/CREDITS.md; playlist to be made (atk_playlist.py) and guide_playlist set before Part 1 uploads; Part 1: phrase \"ai trading\" (227) + \"trading with ai\" (138), \"ai trading assistant\" (80), \"ai trading tools\" (65), hook question \"does trading with ai work\"; standard length (5-6 min); Novice; a review: the honest answer first (A.I. tools help with research and discipline, they don't predict prices)",
+      "watermark": true
+    },
+    {
+      "name": "AI Trading 2 - Claude for Trading",
+      "series": "AI Trading",
+      "part": 2,
+      "brand": "AI TRADING",
+      "guide": "new",
+      "title": "Claude for Trading: Research a Stock and Write a Trading Plan (Beginners)",
+      "guide_note": "2026-12-06: titles OK, 5 parts (guide/ai-trading-plan.md; Jabran added the repos part: \"Add another part to introduce top 10 opensource repos for Trading\", 5-6 min by his pick, as Part 4); facts guide/ai-trading-facts.md (to write after the title OK); EDUCATION ONLY, never financial advice: paper trading or a simulator only, no real money or real account shown, no profit claims, performance numbers, results, back-test figures, win rates or stock picks, no ticker presented as a good buy, \"Education only, not financial advice\" on screen at the start and in every description, no crypto-exchange or forex-bot content, options at most once and never as a strategy, no binary options, bot code only in Docker or a scratch folder with a paper trading key; AUTOPOST at the gates, one video at a time, on the staggered slots; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, code output labelled \"Example output\"; pronunciation: every name as written (Claude, TradingView, Alpaca, GitHub, Python), A.I., A.P.I., M.C.P. spelled; kit guide/ai-trading-kit, thumbnails guide/creator-thumbnails/ai-trading, images guide/ai-trading-images/CREDITS.md; playlist to be made (atk_playlist.py) and guide_playlist set before Part 1 uploads; Part 2: phrase \"claude for trading\" (179) + \"claude trading\" (188); standard length (5-6 min); Novice; research a stock and write a trading plan, a trading journal prompt as the files-to-copy; no stock picks",
+      "watermark": true
+    },
+    {
+      "name": "AI Trading 3 - Paper Trading Bot",
+      "series": "AI Trading",
+      "part": 3,
+      "brand": "AI TRADING",
+      "guide": "new",
+      "title": "Claude Trading Bot: Build a Paper Trading Bot in Python With Alpaca",
+      "guide_note": "2026-12-06: titles OK, 5 parts (guide/ai-trading-plan.md; Jabran added the repos part: \"Add another part to introduce top 10 opensource repos for Trading\", 5-6 min by his pick, as Part 4); facts guide/ai-trading-facts.md (to write after the title OK); EDUCATION ONLY, never financial advice: paper trading or a simulator only, no real money or real account shown, no profit claims, performance numbers, results, back-test figures, win rates or stock picks, no ticker presented as a good buy, \"Education only, not financial advice\" on screen at the start and in every description, no crypto-exchange or forex-bot content, options at most once and never as a strategy, no binary options, bot code only in Docker or a scratch folder with a paper trading key; AUTOPOST at the gates, one video at a time, on the staggered slots; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, code output labelled \"Example output\"; pronunciation: every name as written (Claude, TradingView, Alpaca, GitHub, Python), A.I., A.P.I., M.C.P. spelled; kit guide/ai-trading-kit, thumbnails guide/creator-thumbnails/ai-trading, images guide/ai-trading-images/CREDITS.md; playlist to be made (atk_playlist.py) and guide_playlist set before Part 1 uploads; Part 3: phrase \"claude trading bot\" (166) + \"trading bot\" (147), \"trading bot python\" (48), \"alpaca paper trading\" (15); standard length (5-6 min); Mid level (says so when it steps up); a paper trading bot in Python with Alpaca's paper account only; links Claude Code for Beginners and Claude API",
+      "watermark": true
+    },
+    {
+      "name": "AI Trading 4 - GitHub Repos",
+      "series": "AI Trading",
+      "part": 4,
+      "brand": "AI TRADING",
+      "guide": "new",
+      "title": "AI Trading on GitHub: 10 Open-Source Trading Repos Worth Knowing",
+      "guide_note": "2026-12-06: titles OK, 5 parts (guide/ai-trading-plan.md; Jabran added the repos part: \"Add another part to introduce top 10 opensource repos for Trading\", 5-6 min by his pick, as Part 4); facts guide/ai-trading-facts.md (to write after the title OK); EDUCATION ONLY, never financial advice: paper trading or a simulator only, no real money or real account shown, no profit claims, performance numbers, results, back-test figures, win rates or stock picks, no ticker presented as a good buy, \"Education only, not financial advice\" on screen at the start and in every description, no crypto-exchange or forex-bot content, options at most once and never as a strategy, no binary options, bot code only in Docker or a scratch folder with a paper trading key; AUTOPOST at the gates, one video at a time, on the staggered slots; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, code output labelled \"Example output\"; pronunciation: every name as written (Claude, TradingView, Alpaca, GitHub, Python), A.I., A.P.I., M.C.P. spelled; kit guide/ai-trading-kit, thumbnails guide/creator-thumbnails/ai-trading, images guide/ai-trading-images/CREDITS.md; playlist to be made (atk_playlist.py) and guide_playlist set before Part 1 uploads; Part 4: 10 open-source trading repos (phrases weak: trading bot github 66, github trading bot 46, open source trading 45; 5-6 min by Jabran's pick); Mid level; stock-capable repos only, each with what it does and its licence; no star counts; no crypto-exchange-only bots; memory ai-for-professional-resources",
+      "watermark": true
+    },
+    {
+      "name": "AI Trading 5 - TradingView",
+      "series": "AI Trading",
+      "part": 5,
+      "brand": "AI TRADING",
+      "guide": "new",
+      "title": "Claude TradingView: Chart Analysis With the TradingView MCP",
+      "guide_note": "2026-12-06: titles OK, 5 parts (guide/ai-trading-plan.md; Jabran added the repos part: \"Add another part to introduce top 10 opensource repos for Trading\", 5-6 min by his pick, as Part 4); facts guide/ai-trading-facts.md (to write after the title OK); EDUCATION ONLY, never financial advice: paper trading or a simulator only, no real money or real account shown, no profit claims, performance numbers, results, back-test figures, win rates or stock picks, no ticker presented as a good buy, \"Education only, not financial advice\" on screen at the start and in every description, no crypto-exchange or forex-bot content, options at most once and never as a strategy, no binary options, bot code only in Docker or a scratch folder with a paper trading key; AUTOPOST at the gates, one video at a time, on the staggered slots; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, code output labelled \"Example output\"; pronunciation: every name as written (Claude, TradingView, Alpaca, GitHub, Python), A.I., A.P.I., M.C.P. spelled; kit guide/ai-trading-kit, thumbnails guide/creator-thumbnails/ai-trading, images guide/ai-trading-images/CREDITS.md; playlist to be made (atk_playlist.py) and guide_playlist set before Part 1 uploads; Part 5: phrase \"claude tradingview\" (122, borderline) + \"claude tradingview mcp\" (76); MAX 3:00 (MAX_SEC 180, about 400-450 words); Mid level; chart analysis with the TradingView MCP; links MCP Servers",
       "watermark": true
     }
   ]
