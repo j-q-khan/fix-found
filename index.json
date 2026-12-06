@@ -12168,7 +12168,8 @@
       "guide": "new",
       "title": "Claude Code with Ollama: Run It on a Local Model",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"claude code with ollama\" (119) + \"claude code with local llm\" (70); normal length (3-5 min, 550-900 words); Mid level; the setup itself (ollama launch claude or the three variables, a model with tools, 64k+ context, local vs :cloud tags); links AI Coding Agents Part 5 and Run Open Models",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLbFO38b_1wOs"
     },
     {
       "name": "Claude Code with Other Models 2 - OpenRouter",
@@ -12178,7 +12179,8 @@
       "guide": "new",
       "title": "Claude Code with OpenRouter: One Key, Many Models",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"claude code with openrouter\" (88); MAX 3:00 (score under 100; MAX_SEC 180, about 400-450 words); Mid level; one key for many models, fees and free-model limits only in OpenRouter's words; links Run Open Models Part 5 (OpenRouter Tutorial)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLbFO38b_1wOs"
     },
     {
       "name": "Claude Code with Other Models 3 - DeepSeek",
@@ -12188,7 +12190,8 @@
       "guide": "new",
       "title": "Claude Code with DeepSeek: Cheaper Runs, and the Catch",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"claude code with deepseek\" (78); MAX 3:00 (score under 100; MAX_SEC 180, about 400-450 words); Mid level; DeepSeek's Anthropic-compatible API, what you give up (ignored fields, data stored in the PRC); made anyway per Jabran despite Claude Code Free Part 3: this series' framing and current facts, link it",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLbFO38b_1wOs"
     },
     {
       "name": "Claude Code with Other Models 4 - Bedrock",
@@ -12198,7 +12201,8 @@
       "guide": "new",
       "title": "Claude Code with Bedrock: The AWS Setup, Step by Step",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"claude code with bedrock\" (103) + \"claude code vertex ai\" (44); normal length (3-5 min, 550-900 words); Mid level; model access, AWS CLI sign-in, CLAUDE_CODE_USE_BEDROCK and AWS_REGION, pinning, /setup-bedrock; Vertex in 30 seconds (now Google Cloud's Agent Platform); Bedrock and Vertex prices [S], not spoken",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLbFO38b_1wOs"
     },
     {
       "name": "Claude Code with Other Models 5 - App Store",
@@ -12208,7 +12212,8 @@
       "guide": "new",
       "title": "Claude Code to App Store: Build and Ship a Small iPhone App",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 5: phrase \"claude code to app store\" (30); MAX 3:00 (score under 100; MAX_SEC 180, about 400-450 words); Mid level; a made-up app, Apple's guidelines 2.1, 4.2, 4.3, 5.1.1, 5.1.2(i), the programme fee as \"was ... when checked\", a Mac with Xcode, upload through Xcode then TestFlight",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLbFO38b_1wOs"
     },
     {
       "name": "AI for Engineers 1 - AI for Engineering",
