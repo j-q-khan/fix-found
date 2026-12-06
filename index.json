@@ -6511,12 +6511,16 @@
       "series": "OpenBao",
       "part": 7,
       "brand": "OPENBAO",
-      "guide": "render approved",
+      "guide": "scheduled",
       "guide_note": "2026-12-01 Jabran: \"Make the remaining videos, use the latest video making rules\". Restart under Gen 5 from guide/openbao-restart-new-chat-prompt.md; old scripts in guide/openbao-scripts are reference only. Autopost at the gates (his 2026-11-07 \"Post when gates pass\"), through the staggered schedule. Kit guide/openbao2-kit, scripts guide/openbao2-scripts, YouTube only (no TikTok, Jabran 2026-12-01).",
       "guide_playlist": "PLFsq8_ReJxgE",
       "generation": 5,
       "watermark": true,
-      "title": "OpenBao Transit Secrets Engine: Encryption as a Service"
+      "title": "OpenBao Transit Secrets Engine: Encryption as a Service",
+      "guide_youtube_url": "https://youtu.be/h7hMBWNfSls",
+      "guide_uploaded_on": "2026-12-05",
+      "guide_publish_at": "2026-12-07T00:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 19:00 EST, then public automatically"
     },
     {
       "name": "OpenBao 8 - vs Infisical",
@@ -12099,22 +12103,32 @@
       "series": "GitHub with AI",
       "part": 3,
       "brand": "GITHUB WITH AI",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "GitHub Claude Code Setup: Let Claude Open and Fix Pull Requests on Your Repo",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"github claude\" (210), \"claude code github\" (170); Mid; gh CLI, /install-github-app, GitHub connector; Cursor dropped",
       "watermark": true,
-      "guide_playlist": "PLE8bfogdEM5g"
+      "guide_playlist": "PLE8bfogdEM5g",
+      "guide_youtube_url": "https://youtu.be/nQnXQ2rBzN4",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T01:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 20:00 EST, then public automatically"
     },
     {
       "name": "GitHub with AI 4 - Claude Code Review",
       "series": "GitHub with AI",
       "part": 4,
       "brand": "GITHUB WITH AI",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Code Review on GitHub: Set Up the Claude Code GitHub Action",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"claude code review\" (152, borderline, kept); Mid; the Claude Code GitHub Action, then when Code Review fits",
       "watermark": true,
-      "guide_playlist": "PLE8bfogdEM5g"
+      "guide_playlist": "PLE8bfogdEM5g",
+      "guide_youtube_url": "https://youtu.be/TMqET4Q2cUA",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T02:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 21:00 EST, then public automatically"
     }
   ]
 }
