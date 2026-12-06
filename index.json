@@ -12237,22 +12237,32 @@
       "series": "Claude Code with Other Models",
       "part": 5,
       "brand": "CLAUDE CODE: OTHER MODELS",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "Claude Code to App Store: Build and Ship a Small iPhone App",
       "guide_note": "2026-12-06: titles OK, 5 parts (guide/claude-code-other-models-plan.md; Jabran: \"Do all the videos but anything below 100 score, keep the length 3 minutes max\", then \"I don't care if the score is low, do as I said\"); facts guide/claude-code-other-models-facts.md (sections 1-10, checked 2026-12-06); AUTOPOST at the gates, one video at a time; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; pronunciation: every name as written (Claude, Ollama, OpenRouter, DeepSeek, Bedrock, Vertex, Xcode, TestFlight), A.I., A.P.I., L.L.M., A.W.S. spelled; kit guide/claude-code-other-models-kit, thumbnails guide/creator-thumbnails/claude-code-other-models, images guide/claude-code-other-models-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodeothermodels.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 5: phrase \"claude code to app store\" (30); MAX 3:00 (score under 100; MAX_SEC 180, about 400-450 words); Mid level; a made-up app, Apple's guidelines 2.1, 4.2, 4.3, 5.1.1, 5.1.2(i), the programme fee as \"was ... when checked\", a Mac with Xcode, upload through Xcode then TestFlight",
       "watermark": true,
-      "guide_playlist": "PLbFO38b_1wOs"
+      "guide_playlist": "PLbFO38b_1wOs",
+      "guide_youtube_url": "https://youtu.be/vq0rF-DymX8",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T18:00:00Z",
+      "guide_visibility": "private until Mon 07 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "AI for Engineers 1 - AI for Engineering",
       "series": "AI for Engineers",
       "part": 1,
       "brand": "AI FOR ENGINEERS",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "AI for Engineering: The AI Tools Civil, Mechanical, Electrical and Network Engineers Use",
-      "guide_note": "2026-12-06: approved, 2 parts (guide/ai-for-engineers-plan.md section 3); Jabran shrank the queued 5-part series to 2; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-engineers-kit, thumbnails guide/creator-thumbnails/ai-for-engineers, images guide/ai-for-engineers-images/CREDITS.md; facts guide/ai-for-engineers-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforengineers.md; A.I. output is a draft a qualified engineer checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "guide_note": "2026-12-06: approved, 2 parts (guide/ai-for-engineers-plan.md section 3); Jabran shrank the queued 5-part series to 2; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-engineers-kit, thumbnails guide/creator-thumbnails/ai-for-engineers, images guide/ai-for-engineers-images/CREDITS.md; facts guide/ai-for-engineers-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforengineers.md; A.I. output is a draft a qualified engineer checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-06 render check PASS (sheets/p01-render-check.md), render approved under AUTOPOST",
       "watermark": true,
-      "guide_playlist": "PLZ7wY18I4Tpc"
+      "guide_playlist": "PLZ7wY18I4Tpc",
+      "guide_youtube_url": "https://youtu.be/MJ8UQiyKA5c",
+      "guide_uploaded_on": "2026-12-06",
+      "generation": 6,
+      "guide_publish_at": "2026-12-07T19:00:00Z",
+      "guide_visibility": "private until Mon 07 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "AI for Engineers 2 - Claude for Engineering",
