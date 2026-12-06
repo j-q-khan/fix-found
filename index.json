@@ -7413,11 +7413,16 @@
       "series": "Claude Code for Beginners",
       "part": 8,
       "brand": "CLAUDE CODE FOR BEGINNERS",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "CLAUDE.md Explained: How to Set Up the File Claude Code Reads Every Session (With Examples)",
       "guide_note": "level: Novice to Mid level; type: Tutorial (docs only); 2026-12-05: approved (guide/claude-md-plan.md, Jabran: \"Title OK, docs only, auto post\"), ONE video, a bonus after Claude Code for Beginners Part 7 in its playlist PLHGdih6OUQLg (the LLM Part 6 pattern: Parts 1-7 unchanged, thumbnail badge \"BONUS PART\"); docs only, nothing installed, signed into or run; no screenshots (guide/claude-md-images/CREDITS.md: Anthropic's docs state no licence), every screen a drawn board labelled as drawn, any output labelled \"Example output\"; doesn't repeat Claude Code for Beginners Part 7 or Claude Skills Part 2 (both linked); AUTOPOST public at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field), so the upload adds \"The whole Claude Code for Beginners series\" line; \"Claude dot M.D.\", \"agents dot M.D.\", \"skill dot M.D.\" (existing picks), no pronunciation line; [S] facts never spoken; kit guide/claude-md-kit (build.py 8), thumbnail guide/creator-thumbnails/claude-md/01.jpg, facts guide/claude-md-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudemd.md, script guide/claude-md-scripts/part-08.md, repo folder ai-toolbox-prompts/claude-md/part-08. Set up 2026-12-05.",
       "guide_playlist": "PLHGdih6OUQLg",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/EU643UxyjF0",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T16:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 11:00 EST, then public automatically"
     },
     {
       "name": "Claude Code vs 1 - Claude vs Code vs Cowork",
@@ -11882,67 +11887,100 @@
       "guide_visibility": "private until Sat 05 Dec 2026 13:00 EST, then public automatically"
     },
     {
+      "guide_playlist": "PLdMGl-_bN2ks",
       "name": "AI Course 1 - The Free Path From Zero",
       "series": "AI Course",
       "part": 1,
       "brand": "AI COURSE",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "AI Course for Beginners: The Free Path From Zero, in Order (2026)",
       "guide_note": "2026-12-05: approved, 3 parts (guide/ai-course-plan.md section 4, rows 1-3; Part 4 Stanford/Harvard dropped, one chapter of Part 1; Part 3 title is the plan's alternative opener); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; pronunciations in guide/creator-series-kit/WRITER-BRIEF-aicourse.md, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-course-kit, thumbnails guide/creator-thumbnails/ai-course, images guide/ai-course-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/7H2VHJLMj9M",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T01:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 20:00 EST, then public automatically"
     },
     {
+      "guide_playlist": "PLdMGl-_bN2ks",
       "name": "AI Course 2 - Claude Academy",
       "series": "AI Course",
       "part": 2,
       "brand": "AI COURSE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Course From Anthropic: Claude Academy's Free Courses, and Which to Take First",
       "guide_note": "2026-12-05: approved, 3 parts (guide/ai-course-plan.md section 4, rows 1-3; Part 4 Stanford/Harvard dropped, one chapter of Part 1; Part 3 title is the plan's alternative opener); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; pronunciations in guide/creator-series-kit/WRITER-BRIEF-aicourse.md, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-course-kit, thumbnails guide/creator-thumbnails/ai-course, images guide/ai-course-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/D7MeceFG7MU",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T15:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 10:00 EST, then public automatically"
     },
     {
+      "guide_playlist": "PLdMGl-_bN2ks",
       "name": "AI Course 3 - AI Certifications",
       "series": "AI Course",
       "part": 3,
       "brand": "AI COURSE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Certification 2026: Which Certificates Are Worth It, and What They Cost",
       "guide_note": "2026-12-05: approved, 3 parts (guide/ai-course-plan.md section 4, rows 1-3; Part 4 Stanford/Harvard dropped, one chapter of Part 1; Part 3 title is the plan's alternative opener); docs only, drawn boards and \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; pronunciations in guide/creator-series-kit/WRITER-BRIEF-aicourse.md, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-course-kit, thumbnails guide/creator-thumbnails/ai-course, images guide/ai-course-images/CREDITS.md (none: drawn boards throughout); playlist to be made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/XI9bRWS5-BQ",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T19:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "AI Python 1 - Install Python",
       "series": "AI Python",
       "part": 1,
       "brand": "AI PYTHON",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "How to Install Python (2026): Let Claude Code Do It, or Do It Yourself, Then Set Up VS Code",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLfXasySAOL5w"
+      "guide_playlist": "PLfXasySAOL5w",
+      "guide_youtube_url": "https://youtu.be/pTTZ55tJ1wI",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T02:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 21:00 EST, then public automatically"
     },
     {
       "name": "AI Python 2 - Your First AI Program",
       "series": "AI Python",
       "part": 2,
       "brand": "AI PYTHON",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Python for Beginners: Your First AI Program in 15 Lines, Free",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLfXasySAOL5w"
+      "guide_playlist": "PLfXasySAOL5w",
+      "guide_youtube_url": "https://youtu.be/19XlnerHHkE",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T03:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 22:00 EST, then public automatically"
     },
     {
       "name": "AI Python 3 - Python for AI",
       "series": "AI Python",
       "part": 3,
       "brand": "AI PYTHON",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Python for AI: The Python You Need First, and What to Skip",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLfXasySAOL5w"
+      "guide_playlist": "PLfXasySAOL5w",
+      "guide_youtube_url": "https://youtu.be/YaFrhWBfoIs",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T18:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "AI Python 4 - AI Python Projects",
@@ -11960,50 +11998,80 @@
       "series": "Claude Code Free",
       "part": 1,
       "brand": "CLAUDE CODE FREE",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "Claude Code Free? Run It on Kimi K3, GLM or DeepSeek (and What You Give Up)",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"claude code free\" (241); Novice; explainer + Kimi setup",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLGKhB8pX_4sM",
+      "guide_youtube_url": "https://youtu.be/yBuALDrUgzk",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-05T23:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 18:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Free 2 - Free LLM API",
       "series": "Claude Code Free",
       "part": 2,
       "brand": "CLAUDE CODE FREE",
-      "guide": "render check",
+      "guide": "scheduled",
       "title": "Free LLM API: What FreeLLMAPI Does, and the Free Tiers Behind It",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"free llm api\" (189); Novice to Intermediate; review / what-is; FreeLLMAPI explained, never installed, no install command",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLGKhB8pX_4sM",
+      "guide_youtube_url": "https://youtu.be/-at6pN8jdXo",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T00:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 19:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Free 3 - DeepSeek Setup",
       "series": "Claude Code Free",
       "part": 3,
       "brand": "CLAUDE CODE FREE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "DeepSeek Claude Code Setup: Run Claude Code on DeepSeek V4 for Cents",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"deepseek claude code\" (119, borderline, kept); Intermediate; tutorial",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLGKhB8pX_4sM",
+      "guide_youtube_url": "https://youtu.be/S2qXD42nrOE",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T04:00:00Z",
+      "guide_visibility": "private until Sat 05 Dec 2026 23:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Free 4 - GLM Coding Plan Setup",
       "series": "Claude Code Free",
       "part": 4,
       "brand": "CLAUDE CODE FREE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "GLM Claude Code Setup: Use Z.ai's GLM 5.4 Coding Plan in Claude Code",
       "guide_note": "2026-12-05: approved, 4 parts (guide/chinese-ai-models-plan.md section 0; series name Claude Code Free, Jabran's choice 2026-12-05; plan and facts guide/chinese-ai-models-plan.md and -facts.md, written under the old working name); Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time; pronunciation (Jabran 2026-12-05): Z.ai spoken \"Zee A.I.\", NIM as a word, G.L.M. spelled, Qwen, Kimi, DeepSeek, OpenRouter, MiniMax as written; kit guide/claude-code-free-kit, thumbnails guide/creator-thumbnails/claude-code-free, images guide/claude-code-free-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-claudecodefree.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"glm claude code\" (112, borderline, kept); Intermediate; tutorial",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLGKhB8pX_4sM",
+      "guide_youtube_url": "https://youtu.be/nFCc_RRtRwU",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T17:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 12:00 EST, then public automatically"
     },
     {
       "name": "GitHub with AI 1 - How to Use GitHub with Claude",
       "series": "GitHub with AI",
       "part": 1,
       "brand": "GITHUB WITH AI",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "How to Use GitHub with Claude: Repos, Commits and Pull Requests for Beginners (2026)",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 1: phrase \"how to use github\" (262); Novice; repo, commit, branch, pull request, issue in the browser, Claude explains and writes the messages",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLE8bfogdEM5g",
+      "guide_youtube_url": "https://youtu.be/oCgwNAaKXow",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T20:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 15:00 EST, then public automatically"
     },
     {
       "name": "GitHub with AI 2 - Copilot Agent Tutorial",
@@ -12013,7 +12081,8 @@
       "guide": "new",
       "title": "GitHub Copilot Agent Tutorial: Assign an Issue and Review Its Pull Request (2026)",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"github copilot agent\" (212); Novice to Mid; cloud agent (old name once), assign an issue, draft PR, agent mode chapter",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLE8bfogdEM5g"
     },
     {
       "name": "GitHub with AI 3 - Claude Code Setup",
@@ -12023,7 +12092,8 @@
       "guide": "new",
       "title": "GitHub Claude Code Setup: Let Claude Open and Fix Pull Requests on Your Repo",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 3: phrase \"github claude\" (210), \"claude code github\" (170); Mid; gh CLI, /install-github-app, GitHub connector; Cursor dropped",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLE8bfogdEM5g"
     },
     {
       "name": "GitHub with AI 4 - Claude Code Review",
@@ -12033,7 +12103,8 @@
       "guide": "new",
       "title": "Claude Code Review on GitHub: Set Up the Claude Code GitHub Action",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 4: phrase \"claude code review\" (152, borderline, kept); Mid; the Claude Code GitHub Action, then when Code Review fits",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLE8bfogdEM5g"
     }
   ]
 }
