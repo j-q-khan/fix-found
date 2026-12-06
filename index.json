@@ -11987,11 +11987,16 @@
       "series": "AI Python",
       "part": 4,
       "brand": "AI PYTHON",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Python Projects for Beginners: A Chatbot, a Private Local Helper and an Agent With a Tool",
       "guide_note": "2026-12-05: approved, 4 parts (guide/ai-python-plan.md section 3, rows 1-4); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; PyPI spoken \"Pie P. I.\", Gradio, winget and Python as written, \"pip\" as a word, no samples; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-python-kit, thumbnails guide/creator-thumbnails/ai-python, images guide/ai-python-images/CREDITS.md (VS Code docs CC BY 3.0 US, Python docs PSF-2.0 with its notice, Ollama MIT; the rest drawn); writer brief guide/creator-series-kit/WRITER-BRIEF-aipython.md; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLfXasySAOL5w"
+      "guide_playlist": "PLfXasySAOL5w",
+      "guide_youtube_url": "https://youtu.be/brOA6h0ru3I",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T21:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 16:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Free 1 - Kimi, GLM or DeepSeek",
