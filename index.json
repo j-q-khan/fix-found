@@ -12083,11 +12083,16 @@
       "series": "GitHub with AI",
       "part": 2,
       "brand": "GITHUB WITH AI",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "GitHub Copilot Agent Tutorial: Assign an Issue and Review Its Pull Request (2026)",
       "guide_note": "2026-12-05: titles OK, 4 parts (guide/github-ai-plan.md; Jabran: \"Titles OK, drop Cursor, docs only, autopost\"); facts guide/github-ai-facts.md; Generation 6, YouTube only (no generation or tiktok field); docs only, no hands-on testing: licensed docs images where CREDITS.md lists them, otherwise drawn boards labelled as drawn, any output labelled \"Example output\", a throwaway public repo, secrets only as placeholders; AUTOPOST at the gates, one video at a time; names as written (GitHub, Copilot, Claude, Actions, VS Code); kit guide/github-ai-kit, thumbnails guide/creator-thumbnails/github-ai, images guide/github-ai-images/CREDITS.md, writer brief guide/creator-series-kit/WRITER-BRIEF-githubai.md; playlist to be made and guide_playlist set before Part 1 uploads; Part 2: phrase \"github copilot agent\" (212); Novice to Mid; cloud agent (old name once), assign an issue, draft PR, agent mode chapter",
       "watermark": true,
-      "guide_playlist": "PLE8bfogdEM5g"
+      "guide_playlist": "PLE8bfogdEM5g",
+      "guide_youtube_url": "https://youtu.be/DYO8NE3b8C0",
+      "guide_uploaded_on": "2026-12-05",
+      "generation": 6,
+      "guide_publish_at": "2026-12-06T23:00:00Z",
+      "guide_visibility": "private until Sun 06 Dec 2026 18:00 EST, then public automatically"
     },
     {
       "name": "GitHub with AI 3 - Claude Code Setup",
