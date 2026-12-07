@@ -12554,20 +12554,25 @@
       "series": "AWS AI Practitioner",
       "part": 1,
       "brand": "AWS AI PRACTITIONER",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AWS AI Practitioner (AIF-C01): Is It Worth It? Exam, Cost and Who It's For",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE; 2026-12-07: Part 1 passed critic, pre-render viewer pass (3 board fixes, re-check PASS), render QA and render check (sheets/p01-render-check.md); render approved under the series AUTOPOST OK",
       "watermark": true,
-      "guide_playlist": "PLSIrIvG9AwJw"
+      "guide_playlist": "PLSIrIvG9AwJw",
+      "guide_youtube_url": "https://youtu.be/ZgCHMlwiqlo",
+      "guide_uploaded_on": "2026-12-07",
+      "generation": 6,
+      "guide_publish_at": "2026-12-09T03:00:00Z",
+      "guide_visibility": "private until Tue 08 Dec 2026 22:00 EST, then public automatically"
     },
     {
       "name": "AWS AI Practitioner 2 - Study Guide",
       "series": "AWS AI Practitioner",
       "part": 2,
       "brand": "AWS AI PRACTITIONER",
-      "guide": "approved",
+      "guide": "render approved",
       "title": "AWS AI Practitioner Study Guide (AIF-C01): All 5 Domains Explained Simply",
-      "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE",
+      "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE; 2026-12-07: Part 2 passed critic, pre-render viewer pass (6 board fixes, re-check PASS), render QA and render check (sheets/p02-render-check.md); render approved under the series AUTOPOST OK",
       "watermark": true,
       "guide_playlist": "PLSIrIvG9AwJw"
     },
@@ -12587,20 +12592,32 @@
       "series": "Seedance",
       "part": 1,
       "brand": "SEEDANCE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Seedance 2.5 Tutorial: Make Your First AI Video From Text or a Picture",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 short parts (guide/seedance-plan.md section 2; he chose \"Keep 3 short parts\"); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); Novice; docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared, any clip or output labelled \"Example output\"; drawn or invented subjects only, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/seedance-kit/sdn_playlist.py); Seedance 3.0 is a rumour, never spoken as a release; pronunciation Seedance, ByteDance, Kling, Veo and Dreamina as written, no aside; kit guide/seedance-kit (board module sdnk.py), thumbnails guide/creator-thumbnails/seedance (thumbs2 key seedance, prefix sdn_), facts guide/seedance-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-seedance.md, images guide/seedance-images/CREDITS.md; AFFIL ByteDance, Kuaishou, Google, Runway, fal, Higgsfield",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLBk-wJF8tnSI",
+      "guide_youtube_url": "https://youtu.be/zh-v6Y51tjc",
+      "guide_uploaded_on": "2026-12-07",
+      "generation": 6,
+      "guide_publish_at": "2026-12-09T04:00:00Z",
+      "guide_visibility": "private until Tue 08 Dec 2026 23:00 EST, then public automatically"
     },
     {
       "name": "Seedance 2 - Free vs Paid",
       "series": "Seedance",
       "part": 2,
       "brand": "SEEDANCE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Seedance 2.5 Free vs Paid: What One AI Video Really Costs",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 short parts (guide/seedance-plan.md section 2; he chose \"Keep 3 short parts\"); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); Novice; docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared, any clip or output labelled \"Example output\"; drawn or invented subjects only, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/seedance-kit/sdn_playlist.py); Seedance 3.0 is a rumour, never spoken as a release; pronunciation Seedance, ByteDance, Kling, Veo and Dreamina as written, no aside; kit guide/seedance-kit (board module sdnk.py), thumbnails guide/creator-thumbnails/seedance (thumbs2 key seedance, prefix sdn_), facts guide/seedance-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-seedance.md, images guide/seedance-images/CREDITS.md; AFFIL ByteDance, Kuaishou, Google, Runway, fal, Higgsfield",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLBk-wJF8tnSI",
+      "guide_youtube_url": "https://youtu.be/7we9OVXAewM",
+      "guide_uploaded_on": "2026-12-07",
+      "generation": 6,
+      "guide_publish_at": "2026-12-09T15:00:00Z",
+      "guide_visibility": "private until Wed 09 Dec 2026 10:00 EST, then public automatically"
     },
     {
       "name": "Seedance 3 - Seedance vs Kling vs Veo",
@@ -12610,7 +12627,8 @@
       "guide": "new",
       "title": "Seedance 2.5 vs Kling 4.0 vs Veo 3.1: Which AI Video Model Should You Use?",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 short parts (guide/seedance-plan.md section 2; he chose \"Keep 3 short parts\"); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); Novice; docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared, any clip or output labelled \"Example output\"; drawn or invented subjects only, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/seedance-kit/sdn_playlist.py); Seedance 3.0 is a rumour, never spoken as a release; pronunciation Seedance, ByteDance, Kling, Veo and Dreamina as written, no aside; kit guide/seedance-kit (board module sdnk.py), thumbnails guide/creator-thumbnails/seedance (thumbs2 key seedance, prefix sdn_), facts guide/seedance-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-seedance.md, images guide/seedance-images/CREDITS.md; AFFIL ByteDance, Kuaishou, Google, Runway, fal, Higgsfield",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLBk-wJF8tnSI"
     }
   ]
 }
