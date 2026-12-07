@@ -12554,10 +12554,11 @@
       "series": "AWS AI Practitioner",
       "part": 1,
       "brand": "AWS AI PRACTITIONER",
-      "guide": "approved",
+      "guide": "render approved",
       "title": "AWS AI Practitioner (AIF-C01): Is It Worth It? Exam, Cost and Who It's For",
-      "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE",
-      "watermark": true
+      "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE; 2026-12-07: Part 1 passed critic, pre-render viewer pass (3 board fixes, re-check PASS), render QA and render check (sheets/p01-render-check.md); render approved under the series AUTOPOST OK",
+      "watermark": true,
+      "guide_playlist": "PLSIrIvG9AwJw"
     },
     {
       "name": "AWS AI Practitioner 2 - Study Guide",
@@ -12567,7 +12568,8 @@
       "guide": "approved",
       "title": "AWS AI Practitioner Study Guide (AIF-C01): All 5 Domains Explained Simply",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLSIrIvG9AwJw"
     },
     {
       "name": "AWS AI Practitioner 3 - Exam Questions",
@@ -12577,7 +12579,8 @@
       "guide": "approved",
       "title": "AWS AI Practitioner Exam Questions (AIF-C01): 15 Original Practice Questions",
       "guide_note": "2026-12-07: titles approved by Jabran, 3 lean parts (guide/aws-ai-practitioner-plan.md section 2); Part 1 a 3-minute part (kit MAX_SEC 180), Parts 2-3 standard 5-6 min; Novice; docs only: nothing signed up for, booked or bought, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads; never exam dumps or real exam questions, every practice question labelled \"Original practice question, not from the exam\", no pass promise, no job or salary claims; pronunciation AIF-C01 spoken \"A.I.F., C. zero one\" (Jabran A1 2026-12-05), A.W.S. dotted, Bedrock and SageMaker as written, no aside; kit guide/aws-ai-practitioner-kit (board module aapk.py), thumbnails guide/creator-thumbnails/aws-ai-practitioner (thumbs2 key aws-ai-practitioner, prefix aap_), facts guide/aws-ai-practitioner-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-awsaipractitioner.md, images guide/aws-ai-practitioner-images/CREDITS.md; AFFIL Amazon Web Services, Pearson VUE",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLSIrIvG9AwJw"
     },
     {
       "name": "Seedance 1 - First AI Video",
