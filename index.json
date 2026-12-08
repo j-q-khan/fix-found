@@ -12730,11 +12730,16 @@
       "series": "Higgsfield AI",
       "part": 3,
       "brand": "HIGGSFIELD AI",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Higgsfield AI Cinema Studio 4.0: Camera Moves That Look Filmed",
       "guide_note": "2026-12-08: titles approved by Jabran, 3 parts (\"3 parts (+ Cinema Studio)\", guide/higgsfield-plan.md section 2); Parts 1 and 2 standard 5-6 minute parts (about 900-1,000 spoken words, kit MAX_SEC 360), Part 3 a 3-minute small part (about 500 words, MAX_SEC 180); Novice (Part 2 Intermediate); docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared (one cleared: Part 2 CLI screenshot, MIT), any clip or output labelled \"Example output\"; drawn or invented subjects only, no Soul ID, no photos of people, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/higgsfield-kit/hgf_playlist.py); [S] facts never spoken (incl. the claude mcp add line); prices \"was ... when checked, on December 8, 2026\"; clip length spoken as 30 s only; credits per generation not published, never spoken; community MCP servers only as warnings; pronunciation Higgsfield as written, no samples, no aside; kit guide/higgsfield-kit (board module hgfk.py), thumbnails guide/creator-thumbnails/higgsfield (thumbs2 key higgsfield, prefix hgf_), facts guide/higgsfield-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-higgsfield.md, images guide/higgsfield-images/CREDITS.md; AFFIL Higgsfield, Anthropic",
       "watermark": true,
-      "guide_playlist": "PLeZfmMMnPHJo"
+      "guide_playlist": "PLeZfmMMnPHJo",
+      "guide_youtube_url": "https://youtu.be/1rdoHexRGpA",
+      "guide_uploaded_on": "2026-12-08",
+      "generation": 6,
+      "guide_publish_at": "2026-12-10T04:00:00Z",
+      "guide_visibility": "private until Wed 09 Dec 2026 23:00 EST, then public automatically"
     },
     {
       "name": "Open-Source Coding Agents 1 - Go vs Console",
@@ -12783,6 +12788,46 @@
       "generation": 6,
       "guide_publish_at": "2026-12-10T03:00:00Z",
       "guide_visibility": "private until Wed 09 Dec 2026 22:00 EST, then public automatically"
+    },
+    {
+      "name": "AI for Finance and Accountants 1 - AI for Finance",
+      "series": "AI for Finance and Accountants",
+      "part": 1,
+      "brand": "AI FOR FINANCE",
+      "guide": "new",
+      "title": "AI for Finance: Reports, Forecasts and Spreadsheets",
+      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Finance and Accountants 2 - AI for Accounting",
+      "series": "AI for Finance and Accountants",
+      "part": 2,
+      "brand": "AI FOR FINANCE",
+      "guide": "new",
+      "title": "AI for Accounting: Bookkeeping, Reconciliations and Audit",
+      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Finance and Accountants 3 - Top 10 Open-Source Repos",
+      "series": "AI for Finance and Accountants",
+      "part": 3,
+      "brand": "AI FOR FINANCE",
+      "guide": "new",
+      "title": "AI for Finance and Accountants: Top 10 Open-Source Repos",
+      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Finance and Accountants 4 - Top 10 AI Skills",
+      "series": "AI for Finance and Accountants",
+      "part": 4,
+      "brand": "AI FOR FINANCE",
+      "guide": "new",
+      "title": "AI for Accountants: Top 10 AI Skills and Where to Get Them",
+      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
