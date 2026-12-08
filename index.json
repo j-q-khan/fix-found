@@ -12828,6 +12828,26 @@
       "title": "AI for Accountants: Top 10 AI Skills and Where to Get Them",
       "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true
+    },
+    {
+      "name": "DaVinci Resolve with AI 1 - Free or Studio",
+      "series": "DaVinci Resolve with AI",
+      "part": 1,
+      "brand": "DAVINCI RESOLVE WITH AI",
+      "guide": "new",
+      "title": "DaVinci Resolve AI Tools: What's Free and What Needs Studio 21",
+      "guide_note": "2026-12-08: titles approved by Jabran (\"Both OK\"), 2 short parts (guide/davinci-resolve-ai-plan.md section 2; he chose \"2 short parts\"); free vs Studio AI tools: free = Dialogue Leveler, Auto Color, Shot Matching, Gyroscopic Stabilization (the old ai-video-editing-facts.md \"no AI is free\" is wrong); every part a 3-minute small-demand part, about 495 spoken words max (kit MAX_SEC 180); Novice; docs only: nothing signed up for, bought, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; DaVinci Resolve 21.2.1, Studio \"was $295 when checked, on 2026-12-08\"; [S] facts (menu paths such as File > Setup AI Assistants, Timeline > Create Subtitles from Audio) never spoken as fact; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/davinci-resolve-ai-kit/dr_playlist.py); pronunciation DaVinci Resolve as written (his 2026-11-19 pick), no aside; kit guide/davinci-resolve-ai-kit (board module drk.py), thumbnails guide/creator-thumbnails/davinci-resolve-ai (thumbs2 key davinci-resolve-ai, prefix dra_), facts guide/davinci-resolve-ai-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-davinciresolveai.md, images guide/davinci-resolve-ai-images/CREDITS.md; AFFIL Blackmagic Design, DaVinci Resolve, Anthropic, Claude",
+      "watermark": true
+    },
+    {
+      "name": "DaVinci Resolve with AI 2 - MCP With Claude",
+      "series": "DaVinci Resolve with AI",
+      "part": 2,
+      "brand": "DAVINCI RESOLVE WITH AI",
+      "guide": "new",
+      "title": "DaVinci Resolve MCP: Edit Videos in DaVinci Resolve With Claude",
+      "guide_note": "2026-12-08: titles approved by Jabran (\"Both OK\"), 2 short parts (guide/davinci-resolve-ai-plan.md section 2; he chose \"2 short parts\"); leads with Blackmagic's built-in MCP server (Studio 21.1+; MCP and Scripting API need Studio), samuelgursky/davinci-resolve-mcp (MIT) one chapter as the option with more tools; every part a 3-minute small-demand part, about 495 spoken words max (kit MAX_SEC 180); Mid level; docs only: nothing signed up for, bought, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; DaVinci Resolve 21.2.1, Studio \"was $295 when checked, on 2026-12-08\"; [S] facts (menu paths such as File > Setup AI Assistants, Timeline > Create Subtitles from Audio) never spoken as fact; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/davinci-resolve-ai-kit/dr_playlist.py); pronunciation DaVinci Resolve as written (his 2026-11-19 pick), no aside; kit guide/davinci-resolve-ai-kit (board module drk.py), thumbnails guide/creator-thumbnails/davinci-resolve-ai (thumbs2 key davinci-resolve-ai, prefix dra_), facts guide/davinci-resolve-ai-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-davinciresolveai.md, images guide/davinci-resolve-ai-images/CREDITS.md; AFFIL Blackmagic Design, DaVinci Resolve, Anthropic, Claude",
+      "watermark": true
     }
   ]
 }
