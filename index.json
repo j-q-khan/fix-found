@@ -12669,6 +12669,36 @@
       "title": "Manus AI vs Claude Cowork vs Genspark vs ChatGPT Work: Which Agent App Fits You?",
       "guide_note": "2026-12-08: titles approved by Jabran, 3 short parts (guide/ai-agent-apps-plan.md section 2; he chose \"3 short parts\" despite narrow phrases under 100); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); Novice; docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn, any task result labelled \"Example output\", dummy data only, never a real account; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/ai-agent-apps-kit/aga_playlist.py); Manus is independent again since 2026-09-01: never call it part of Meta; pronunciation Manus and Genspark as written, no aside; kit guide/ai-agent-apps-kit (board module agak.py), thumbnails guide/creator-thumbnails/ai-agent-apps (thumbs2 key ai-agent-apps, prefix agap), facts guide/ai-agent-apps-facts.md (UNVERIFIED never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-aiagentapps.md, images guide/ai-agent-apps-images/CREDITS.md; AFFIL Manus, Meta, Genspark, Anthropic, Claude, OpenAI, ChatGPT",
       "watermark": true
+    },
+    {
+      "name": "Higgsfield AI 1 - First AI Video",
+      "series": "Higgsfield AI",
+      "part": 1,
+      "brand": "HIGGSFIELD AI",
+      "guide": "new",
+      "title": "Higgsfield AI Tutorial for Beginners: Make Your First AI Video in Cinema Studio",
+      "guide_note": "2026-12-08: titles approved by Jabran, 3 parts (\"3 parts (+ Cinema Studio)\", guide/higgsfield-plan.md section 2); Parts 1 and 2 standard 5-6 minute parts (about 900-1,000 spoken words, kit MAX_SEC 360), Part 3 a 3-minute small part (about 500 words, MAX_SEC 180); Novice (Part 2 Intermediate); docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared (one cleared: Part 2 CLI screenshot, MIT), any clip or output labelled \"Example output\"; drawn or invented subjects only, no Soul ID, no photos of people, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/higgsfield-kit/hgf_playlist.py); [S] facts never spoken (incl. the claude mcp add line); prices \"was ... when checked, on December 8, 2026\"; clip length spoken as 30 s only; credits per generation not published, never spoken; community MCP servers only as warnings; pronunciation Higgsfield as written, no samples, no aside; kit guide/higgsfield-kit (board module hgfk.py), thumbnails guide/creator-thumbnails/higgsfield (thumbs2 key higgsfield, prefix hgf_), facts guide/higgsfield-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-higgsfield.md, images guide/higgsfield-images/CREDITS.md; AFFIL Higgsfield, Anthropic",
+      "watermark": true
+    },
+    {
+      "name": "Higgsfield AI 2 - MCP with Claude",
+      "series": "Higgsfield AI",
+      "part": 2,
+      "brand": "HIGGSFIELD AI",
+      "guide": "new",
+      "title": "Higgsfield AI MCP with Claude: Make AI Videos Just by Chatting",
+      "guide_note": "2026-12-08: titles approved by Jabran, 3 parts (\"3 parts (+ Cinema Studio)\", guide/higgsfield-plan.md section 2); Parts 1 and 2 standard 5-6 minute parts (about 900-1,000 spoken words, kit MAX_SEC 360), Part 3 a 3-minute small part (about 500 words, MAX_SEC 180); Novice (Part 2 Intermediate); docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared (one cleared: Part 2 CLI screenshot, MIT), any clip or output labelled \"Example output\"; drawn or invented subjects only, no Soul ID, no photos of people, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/higgsfield-kit/hgf_playlist.py); [S] facts never spoken (incl. the claude mcp add line); prices \"was ... when checked, on December 8, 2026\"; clip length spoken as 30 s only; credits per generation not published, never spoken; community MCP servers only as warnings; pronunciation Higgsfield as written, no samples, no aside; kit guide/higgsfield-kit (board module hgfk.py), thumbnails guide/creator-thumbnails/higgsfield (thumbs2 key higgsfield, prefix hgf_), facts guide/higgsfield-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-higgsfield.md, images guide/higgsfield-images/CREDITS.md; AFFIL Higgsfield, Anthropic",
+      "watermark": true
+    },
+    {
+      "name": "Higgsfield AI 3 - Cinema Studio",
+      "series": "Higgsfield AI",
+      "part": 3,
+      "brand": "HIGGSFIELD AI",
+      "guide": "new",
+      "title": "Higgsfield AI Cinema Studio 4.0: Camera Moves That Look Filmed",
+      "guide_note": "2026-12-08: titles approved by Jabran, 3 parts (\"3 parts (+ Cinema Studio)\", guide/higgsfield-plan.md section 2); Parts 1 and 2 standard 5-6 minute parts (about 900-1,000 spoken words, kit MAX_SEC 360), Part 3 a 3-minute small part (about 500 words, MAX_SEC 180); Novice (Part 2 Intermediate); docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared (one cleared: Part 2 CLI screenshot, MIT), any clip or output labelled \"Example output\"; drawn or invented subjects only, no Soul ID, no photos of people, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/higgsfield-kit/hgf_playlist.py); [S] facts never spoken (incl. the claude mcp add line); prices \"was ... when checked, on December 8, 2026\"; clip length spoken as 30 s only; credits per generation not published, never spoken; community MCP servers only as warnings; pronunciation Higgsfield as written, no samples, no aside; kit guide/higgsfield-kit (board module hgfk.py), thumbnails guide/creator-thumbnails/higgsfield (thumbs2 key higgsfield, prefix hgf_), facts guide/higgsfield-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-higgsfield.md, images guide/higgsfield-images/CREDITS.md; AFFIL Higgsfield, Anthropic",
+      "watermark": true
     }
   ]
 }
