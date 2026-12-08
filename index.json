@@ -12699,6 +12699,36 @@
       "title": "Higgsfield AI Cinema Studio 4.0: Camera Moves That Look Filmed",
       "guide_note": "2026-12-08: titles approved by Jabran, 3 parts (\"3 parts (+ Cinema Studio)\", guide/higgsfield-plan.md section 2); Parts 1 and 2 standard 5-6 minute parts (about 900-1,000 spoken words, kit MAX_SEC 360), Part 3 a 3-minute small part (about 500 words, MAX_SEC 180); Novice (Part 2 Intermediate); docs only: nothing signed up for, installed, run or generated, every screen drawn and labelled as drawn unless a licensed image is cleared (one cleared: Part 2 CLI screenshot, MIT), any clip or output labelled \"Example output\"; drawn or invented subjects only, no Soul ID, no photos of people, never a real face; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/higgsfield-kit/hgf_playlist.py); [S] facts never spoken (incl. the claude mcp add line); prices \"was ... when checked, on December 8, 2026\"; clip length spoken as 30 s only; credits per generation not published, never spoken; community MCP servers only as warnings; pronunciation Higgsfield as written, no samples, no aside; kit guide/higgsfield-kit (board module hgfk.py), thumbnails guide/creator-thumbnails/higgsfield (thumbs2 key higgsfield, prefix hgf_), facts guide/higgsfield-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-higgsfield.md, images guide/higgsfield-images/CREDITS.md; AFFIL Higgsfield, Anthropic",
       "watermark": true
+    },
+    {
+      "name": "Open-Source Coding Agents 1 - Go vs Console",
+      "series": "Open-Source Coding Agents",
+      "part": 1,
+      "brand": "OPEN-SOURCE CODING AGENTS",
+      "guide": "new",
+      "title": "OpenCode Go vs Zen (Now Console): Which OpenCode Plan Costs Less?",
+      "guide_note": "2026-12-08: titles approved by Jabran (\"All three OK\"), 3 short parts (guide/open-source-coding-agents-plan.md section 3; he picked 3 short parts); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); levels Part 1 Novice to Intermediate, Part 2 Novice, Part 3 Intermediate (this part: Novice to Intermediate); docs only: no sign-ups, installs or spending, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/open-source-coding-agents-kit/osc_playlist.py); \"Zen\" is retired (now OpenCode Console): the title keeps the search word, the script says \"what used to be called Zen\" once; pronunciation Cline spoken \"Kline\", caption Cline (config.json key), OpenCode, Zen and Go as written, no aside; YOLO mode is [S], never spoken; kit guide/open-source-coding-agents-kit (board module osck.py), thumbnails guide/creator-thumbnails/open-source-coding-agents (thumbs2 key open-source-coding-agents, prefix osc_), facts guide/open-source-coding-agents-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-opensourcecodingagents.md, images guide/open-source-coding-agents-images/CREDITS.md; AFFIL Anomaly, Cline Bot Inc., Microsoft, Anthropic",
+      "watermark": true
+    },
+    {
+      "name": "Open-Source Coding Agents 2 - Cline in VS Code",
+      "series": "Open-Source Coding Agents",
+      "part": 2,
+      "brand": "OPEN-SOURCE CODING AGENTS",
+      "guide": "new",
+      "title": "Cline in VS Code: Set It Up and Choose What It Does Without Asking",
+      "guide_note": "2026-12-08: titles approved by Jabran (\"All three OK\"), 3 short parts (guide/open-source-coding-agents-plan.md section 3; he picked 3 short parts); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); levels Part 1 Novice to Intermediate, Part 2 Novice, Part 3 Intermediate (this part: Novice); docs only: no sign-ups, installs or spending, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/open-source-coding-agents-kit/osc_playlist.py); \"Zen\" is retired (now OpenCode Console): the title keeps the search word, the script says \"what used to be called Zen\" once; pronunciation Cline spoken \"Kline\", caption Cline (config.json key), OpenCode, Zen and Go as written, no aside; YOLO mode is [S], never spoken; kit guide/open-source-coding-agents-kit (board module osck.py), thumbnails guide/creator-thumbnails/open-source-coding-agents (thumbs2 key open-source-coding-agents, prefix osc_), facts guide/open-source-coding-agents-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-opensourcecodingagents.md, images guide/open-source-coding-agents-images/CREDITS.md; AFFIL Anomaly, Cline Bot Inc., Microsoft, Anthropic",
+      "watermark": true
+    },
+    {
+      "name": "Open-Source Coding Agents 3 - OpenCode Skills",
+      "series": "Open-Source Coding Agents",
+      "part": 3,
+      "brand": "OPEN-SOURCE CODING AGENTS",
+      "guide": "new",
+      "title": "OpenCode Skills: Teach OpenCode Your Project, Plus the Desktop App",
+      "guide_note": "2026-12-08: titles approved by Jabran (\"All three OK\"), 3 short parts (guide/open-source-coding-agents-plan.md section 3; he picked 3 short parts); every part a 3-minute small-demand part, about 500 spoken words (kit MAX_SEC 180); levels Part 1 Novice to Intermediate, Part 2 Novice, Part 3 Intermediate (this part: Intermediate); docs only: no sign-ups, installs or spending, every screen drawn and labelled as drawn unless a licensed image is cleared, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); playlist made and guide_playlist set before Part 1 uploads (guide/open-source-coding-agents-kit/osc_playlist.py); \"Zen\" is retired (now OpenCode Console): the title keeps the search word, the script says \"what used to be called Zen\" once; pronunciation Cline spoken \"Kline\", caption Cline (config.json key), OpenCode, Zen and Go as written, no aside; YOLO mode is [S], never spoken; kit guide/open-source-coding-agents-kit (board module osck.py), thumbnails guide/creator-thumbnails/open-source-coding-agents (thumbs2 key open-source-coding-agents, prefix osc_), facts guide/open-source-coding-agents-facts.md ([S] never spoken), writer brief guide/creator-series-kit/WRITER-BRIEF-opensourcecodingagents.md, images guide/open-source-coding-agents-images/CREDITS.md; AFFIL Anomaly, Cline Bot Inc., Microsoft, Anthropic",
+      "watermark": true
     }
   ]
 }
