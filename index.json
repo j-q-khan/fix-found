@@ -12810,11 +12810,16 @@
       "series": "AI for Finance and Accountants",
       "part": 2,
       "brand": "AI FOR FINANCE",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI for Accounting: Bookkeeping, Reconciliations and Audit",
-      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "guide_note": "2026-12-08: approved, 4 parts, all 3-minute tier (guide/ai-for-finance-plan.md); Parts 3-4 are Jabran's value-add top-10 parts (scores do not matter); docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-finance-kit, thumbnails guide/creator-thumbnails/ai-for-finance, images guide/ai-for-finance-images/CREDITS.md; facts guide/ai-for-finance-facts.md ([S] facts never spoken); writer brief guide/creator-series-kit/WRITER-BRIEF-aiforfinance.md; not financial or tax advice, A.I. output is a draft a qualified accountant checks, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-08 render check PASS (sheets/p02-render-check.md), render approved under AUTOPOST",
       "watermark": true,
-      "guide_playlist": "PLQ9XqjYpDcZI"
+      "guide_playlist": "PLQ9XqjYpDcZI",
+      "guide_youtube_url": "https://youtu.be/T692pqOouik",
+      "guide_uploaded_on": "2026-12-08",
+      "generation": 6,
+      "guide_publish_at": "2026-12-10T18:00:00Z",
+      "guide_visibility": "private until Thu 10 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "AI for Finance and Accountants 3 - Top 10 Open-Source Repos",
