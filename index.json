@@ -13014,6 +13014,66 @@
       "title": "Raspberry Pi AI: Run a Local AI Assistant on the AI HAT+ 2",
       "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes",
       "watermark": true
+    },
+    {
+      "name": "Qwen 4 1 - Qwen 4 Explained",
+      "series": "Qwen 4",
+      "part": 1,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Qwen 4 Explained: What's New and Which Size to Pick",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Qwen 4 2 - Run Qwen Locally",
+      "series": "Qwen 4",
+      "part": 2,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Qwen Local Setup: Run Qwen 4 with Ollama, LM Studio or llama.cpp",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Qwen 4 3 - Qwen API and Cloud",
+      "series": "Qwen 4",
+      "part": 3,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Qwen API Key and Qwen Cloud: Free Tokens, Prices and Plans",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Qwen 4 4 - Qwen Code Setup",
+      "series": "Qwen 4",
+      "part": 4,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Qwen Code: Set Up the Qwen Coding CLI (vs Claude Code)",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Qwen 4 5 - Local AI vs Cloud AI",
+      "series": "Qwen 4",
+      "part": 5,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Local AI vs Cloud AI: Qwen 4 on Your PC or in the Cloud?",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Qwen 4 6 - Qwen vs Claude",
+      "series": "Qwen 4",
+      "part": 6,
+      "brand": "QWEN 4",
+      "guide": "new",
+      "title": "Qwen vs Claude: Qwen 4 Max, Opus 5.5, Gemma 4 and Kimi",
+      "guide_note": "2026-12-11: titles approved by Jabran, 6 parts (guide/qwen-4-plan.md; \"Yes. Docs only, auto post, 5 min\"); Part 1 standard (about 5 min, kit MAX_SEC 330), Parts 2-6 3-minute parts (MAX_SEC 180); Novice (Part 4 Novice to Mid); docs only: nothing installed or run, every screen drawn and labelled as drawn, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/qwen-4-kit, thumbnails guide/creator-thumbnails/qwen-4, images guide/qwen-4-images/CREDITS.md, facts guide/qwen-4-facts.md ([S] facts never spoken); Qwen as written, llama.cpp spoken \"llama dot C.P.P.\", 35B-A3B \"thirty-five B, A three B\"; links Run Open Models, Claude Code with Other Models, Codex With; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
