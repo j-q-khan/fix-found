@@ -13000,20 +13000,30 @@
       "series": "Claude for Electronics",
       "part": 3,
       "brand": "CLAUDE FOR ELECTRONICS",
-      "guide": "planned",
+      "guide": "scheduled",
       "title": "Arduino with Claude: Your First Project in the Arduino IDE",
-      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes",
-      "watermark": true
+      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes | 2026-12-12: viewer pass + render check PASS; render approved under AUTOPOST (Jabran 2026-12-11).",
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/gbIPeYkNa6g",
+      "guide_uploaded_on": "2026-12-12",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T00:00:00Z",
+      "guide_visibility": "private until Sat 12 Dec 2026 19:00 EST, then public automatically"
     },
     {
       "name": "Claude for Electronics 4 - Raspberry Pi with Claude Code",
       "series": "Claude for Electronics",
       "part": 4,
       "brand": "CLAUDE FOR ELECTRONICS",
-      "guide": "planned",
+      "guide": "scheduled",
       "title": "Raspberry Pi with Claude Code: Set Up a Pi 5 and Build a First Project",
-      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes",
-      "watermark": true
+      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes | 2026-12-12: viewer pass + render check PASS; render approved under AUTOPOST (Jabran 2026-12-11).",
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/JN1YJaNHSfI",
+      "guide_uploaded_on": "2026-12-12",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T01:00:00Z",
+      "guide_visibility": "private until Sat 12 Dec 2026 20:00 EST, then public automatically"
     },
     {
       "name": "Claude for Electronics 5 - Raspberry Pi AI",
