@@ -13170,6 +13170,56 @@
       "title": "Karpathy Skills for Claude Code: the CLAUDE.md File With 4 Rules",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/karpathy-plan.md; \"Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from licensed READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/karpathy-kit, thumbnails guide/creator-thumbnails/karpathy, images guide/karpathy-images/CREDITS.md, facts guide/karpathy-facts.md ([S] facts never spoken); his public repos only, no likeness, no endorsement claim; Part 3 repo is Jiayuan Zhang's, not Karpathy's; links LLM, Claude Skills, Claude Code for Beginners; playlist made and guide_playlist set before Part 1 uploads; Part 3 Novice",
       "watermark": true
+    },
+    {
+      "name": "Zotero and AI Research 1 - Zotero 10 Tutorial",
+      "series": "Zotero and AI Research",
+      "part": 1,
+      "brand": "ZOTERO AND AI RESEARCH",
+      "guide": "planned",
+      "title": "Zotero Tutorial for Beginners: How to Use Zotero 10",
+      "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Zotero and AI Research 2 - Zotero in Word and Docs",
+      "series": "Zotero and AI Research",
+      "part": 2,
+      "brand": "ZOTERO AND AI RESEARCH",
+      "guide": "planned",
+      "title": "Zotero in Word and Google Docs: Add Citations and a Bibliography",
+      "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Zotero and AI Research 3 - Zotero and Obsidian",
+      "series": "Zotero and AI Research",
+      "part": 3,
+      "brand": "ZOTERO AND AI RESEARCH",
+      "guide": "planned",
+      "title": "Zotero and Obsidian: Turn PDF Highlights Into Linked Notes",
+      "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Zotero and AI Research 4 - Zotero and Claude MCP",
+      "series": "Zotero and AI Research",
+      "part": 4,
+      "brand": "ZOTERO AND AI RESEARCH",
+      "guide": "planned",
+      "title": "Zotero AI: Connect Zotero to Claude With an MCP Server",
+      "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Zotero and AI Research 5 - AI Citation Checker",
+      "series": "Zotero and AI Research",
+      "part": 5,
+      "brand": "ZOTERO AND AI RESEARCH",
+      "guide": "planned",
+      "title": "AI Citation Checker: Catch Fake Citations With Zotero",
+      "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
