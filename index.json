@@ -13192,11 +13192,17 @@
       "series": "Zotero and AI Research",
       "part": 2,
       "brand": "ZOTERO AND AI RESEARCH",
-      "guide": "in progress",
+      "guide": "scheduled",
       "title": "Zotero in Word and Google Docs: Add Citations and a Bibliography",
       "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLYz1i8Zllm60"
+      "guide_playlist": "PLYz1i8Zllm60",
+      "not_before": "2026-12-13T09:00",
+      "guide_youtube_url": "https://youtu.be/LQ5BXEkkTvw",
+      "guide_uploaded_on": "2026-12-12",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T16:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 11:00 EST, then public automatically"
     },
     {
       "name": "Zotero and AI Research 3 - Zotero and Obsidian",
@@ -13207,29 +13213,32 @@
       "title": "Zotero and Obsidian: Turn PDF Highlights Into Linked Notes",
       "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLYz1i8Zllm60"
+      "guide_playlist": "PLYz1i8Zllm60",
+      "not_before": "2026-12-13T09:00"
     },
     {
       "name": "Zotero and AI Research 4 - Zotero and Claude MCP",
       "series": "Zotero and AI Research",
       "part": 4,
       "brand": "ZOTERO AND AI RESEARCH",
-      "guide": "planned",
+      "guide": "in progress",
       "title": "Zotero AI: Connect Zotero to Claude With an MCP Server",
       "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLYz1i8Zllm60"
+      "guide_playlist": "PLYz1i8Zllm60",
+      "not_before": "2026-12-13T09:00"
     },
     {
       "name": "Zotero and AI Research 5 - AI Citation Checker",
       "series": "Zotero and AI Research",
       "part": 5,
       "brand": "ZOTERO AND AI RESEARCH",
-      "guide": "planned",
+      "guide": "in progress",
       "title": "AI Citation Checker: Catch Fake Citations With Zotero",
       "guide_note": "2026-12-12: titles approved by Jabran, 5 parts (guide/zotero-ai-plan.md; he chose the full 5 parts despite narrow phrases under 100); all 3-minute parts (about 500 words, kit MAX_SEC 180); docs only: nothing installed or run, any output labelled \"Example output\"; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/zotero-ai-kit, thumbnails guide/creator-thumbnails/zotero-ai, images guide/zotero-ai-images/CREDITS.md, facts guide/zotero-ai-facts.md ([S] facts never spoken); Zotero 10.0.10 current; Part 3 ZotLit (Zotero Integration failed the repo check); Part 4 read-only kujenga/zotero-mcp; links NotebookLM, Give Claude New Abilities, Prompt Engineering, MCP Servers; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
-      "guide_playlist": "PLYz1i8Zllm60"
+      "guide_playlist": "PLYz1i8Zllm60",
+      "not_before": "2026-12-13T09:00"
     },
     {
       "name": "Fine-Tune an LLM 1 - Fine Tuning vs RAG",
