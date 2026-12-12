@@ -13365,6 +13365,46 @@
       "title": "Embeddings Explained: How AI Turns Words Into Numbers",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 6 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 6 Novice",
       "watermark": true
+    },
+    {
+      "name": "AI for Lawyers 1 - Research and Drafting",
+      "series": "AI for Lawyers",
+      "part": 1,
+      "brand": "AI FOR LAWYERS",
+      "guide": "approved",
+      "title": "AI for Lawyers: Legal Research and Drafting Without Fake Cases",
+      "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Lawyers 2 - Contract Review",
+      "series": "AI for Lawyers",
+      "part": 2,
+      "brand": "AI FOR LAWYERS",
+      "guide": "approved",
+      "title": "AI for Lawyers: How to Review a Contract with AI",
+      "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Lawyers 3 - Agents and Automation",
+      "series": "AI for Lawyers",
+      "part": 3,
+      "brand": "AI FOR LAWYERS",
+      "guide": "approved",
+      "title": "AI for Lawyers: AI Agents and Automation for Law Firms",
+      "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Lawyers 4 - Top 10 Open-Source Repos",
+      "series": "AI for Lawyers",
+      "part": 4,
+      "brand": "AI FOR LAWYERS",
+      "guide": "approved",
+      "title": "AI for Lawyers: Top 10 Open-Source Repos",
+      "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
