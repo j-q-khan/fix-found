@@ -13146,10 +13146,11 @@
       "series": "Karpathy for Beginners",
       "part": 1,
       "brand": "KARPATHY FOR BEGINNERS",
-      "guide": "planned",
+      "guide": "render approved",
       "title": "Karpathy nanoGPT: Train a Tiny GPT on Your Laptop in 3 Minutes",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/karpathy-plan.md; \"Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from licensed READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/karpathy-kit, thumbnails guide/creator-thumbnails/karpathy, images guide/karpathy-images/CREDITS.md, facts guide/karpathy-facts.md ([S] facts never spoken); his public repos only, no likeness, no endorsement claim; Part 3 repo is Jiayuan Zhang's, not Karpathy's; links LLM, Claude Skills, Claude Code for Beginners; playlist made and guide_playlist set before Part 1 uploads; Part 1 Mid level",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeDU6antiXSs"
     },
     {
       "name": "Karpathy for Beginners 2 - Autoresearch Explained",
@@ -13159,7 +13160,8 @@
       "guide": "planned",
       "title": "Autoresearch Explained: Karpathy's AI Agent That Runs Training Experiments Overnight",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/karpathy-plan.md; \"Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from licensed READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/karpathy-kit, thumbnails guide/creator-thumbnails/karpathy, images guide/karpathy-images/CREDITS.md, facts guide/karpathy-facts.md ([S] facts never spoken); his public repos only, no likeness, no endorsement claim; Part 3 repo is Jiayuan Zhang's, not Karpathy's; links LLM, Claude Skills, Claude Code for Beginners; playlist made and guide_playlist set before Part 1 uploads; Part 2 Mid level",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeDU6antiXSs"
     },
     {
       "name": "Karpathy for Beginners 3 - Karpathy Skills for Claude Code",
@@ -13169,7 +13171,8 @@
       "guide": "planned",
       "title": "Karpathy Skills for Claude Code: the CLAUDE.md File With 4 Rules",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/karpathy-plan.md; \"Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from licensed READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/karpathy-kit, thumbnails guide/creator-thumbnails/karpathy, images guide/karpathy-images/CREDITS.md, facts guide/karpathy-facts.md ([S] facts never spoken); his public repos only, no likeness, no endorsement claim; Part 3 repo is Jiayuan Zhang's, not Karpathy's; links LLM, Claude Skills, Claude Code for Beginners; playlist made and guide_playlist set before Part 1 uploads; Part 3 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeDU6antiXSs"
     },
     {
       "name": "Zotero and AI Research 1 - Zotero 10 Tutorial",
