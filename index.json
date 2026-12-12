@@ -12978,7 +12978,8 @@
       "guide_uploaded_on": "2026-12-12",
       "generation": 6,
       "guide_publish_at": "2026-12-12T21:00:00Z",
-      "guide_visibility": "private until Sat 12 Dec 2026 16:00 EST, then public automatically"
+      "guide_visibility": "private until Sat 12 Dec 2026 16:00 EST, then public automatically",
+      "guide_playlist": "PLAJuDhM6D38g"
     },
     {
       "name": "Claude for Electronics 2 - ESP32 with Claude Code",
@@ -12993,7 +12994,8 @@
       "guide_uploaded_on": "2026-12-12",
       "generation": 6,
       "guide_publish_at": "2026-12-12T23:00:00Z",
-      "guide_visibility": "private until Sat 12 Dec 2026 18:00 EST, then public automatically"
+      "guide_visibility": "private until Sat 12 Dec 2026 18:00 EST, then public automatically",
+      "guide_playlist": "PLAJuDhM6D38g"
     },
     {
       "name": "Claude for Electronics 3 - Arduino with Claude",
@@ -13008,7 +13010,8 @@
       "guide_uploaded_on": "2026-12-12",
       "generation": 6,
       "guide_publish_at": "2026-12-13T00:00:00Z",
-      "guide_visibility": "private until Sat 12 Dec 2026 19:00 EST, then public automatically"
+      "guide_visibility": "private until Sat 12 Dec 2026 19:00 EST, then public automatically",
+      "guide_playlist": "PLAJuDhM6D38g"
     },
     {
       "name": "Claude for Electronics 4 - Raspberry Pi with Claude Code",
@@ -13023,17 +13026,24 @@
       "guide_uploaded_on": "2026-12-12",
       "generation": 6,
       "guide_publish_at": "2026-12-13T01:00:00Z",
-      "guide_visibility": "private until Sat 12 Dec 2026 20:00 EST, then public automatically"
+      "guide_visibility": "private until Sat 12 Dec 2026 20:00 EST, then public automatically",
+      "guide_playlist": "PLAJuDhM6D38g"
     },
     {
       "name": "Claude for Electronics 5 - Raspberry Pi AI",
       "series": "Claude for Electronics",
       "part": 5,
       "brand": "CLAUDE FOR ELECTRONICS",
-      "guide": "planned",
+      "guide": "scheduled",
       "title": "Raspberry Pi AI: Run a Local AI Assistant on the AI HAT+ 2",
-      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes",
-      "watermark": true
+      "guide_note": "2026-12-11: approved, 5 parts; Part 1 standard length, Parts 2-5 3-minute tier (guide/claude-electronics-plan.md); docs only, any output labelled Example output; AUTOPOST when every gate passes | 2026-12-12: viewer pass + render check PASS; render approved under AUTOPOST (Jabran 2026-12-11).",
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/fh5b7F5V5A8",
+      "guide_uploaded_on": "2026-12-12",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T02:00:00Z",
+      "guide_visibility": "private until Sat 12 Dec 2026 21:00 EST, then public automatically",
+      "guide_playlist": "PLAJuDhM6D38g"
     },
     {
       "name": "Qwen 4 1 - Qwen 4 Explained",
