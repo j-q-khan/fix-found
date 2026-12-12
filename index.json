@@ -13405,6 +13405,36 @@
       "title": "AI for Lawyers: Top 10 Open-Source Repos",
       "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads",
       "watermark": true
+    },
+    {
+      "name": "Fine-Tune with Unsloth 1 - No-Code Fine-Tuning",
+      "series": "Fine-Tune with Unsloth",
+      "part": 1,
+      "brand": "FINE-TUNE WITH UNSLOTH",
+      "guide": "planned",
+      "title": "Unsloth Tutorial: Fine-Tune Your First AI Model With No Code",
+      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Fine-Tune with Unsloth 2 - Fine-Tune Qwen 3.8",
+      "series": "Fine-Tune with Unsloth",
+      "part": 2,
+      "brand": "FINE-TUNE WITH UNSLOTH",
+      "guide": "planned",
+      "title": "Unsloth Qwen 3.8: Fine-Tune Qwen 3.8 27B on Your Own Data for Free",
+      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Fine-Tune with Unsloth 3 - Fine-Tune Gemma 4",
+      "series": "Fine-Tune with Unsloth",
+      "part": 3,
+      "brand": "FINE-TUNE WITH UNSLOTH",
+      "guide": "planned",
+      "title": "Unsloth Gemma 4: Fine-Tune Gemma 4 on an 8 GB GPU",
+      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
