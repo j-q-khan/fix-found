@@ -13305,6 +13305,66 @@
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 3 Mid level; shows stopping and deleting the rented instance",
       "watermark": true,
       "guide_playlist": "PLOSkGIDaXFqE"
+    },
+    {
+      "name": "Machine Learning for Beginners 1 - Machine Learning Explained",
+      "series": "Machine Learning for Beginners",
+      "part": 1,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "Machine Learning Explained for Beginners: AI vs Machine Learning vs Deep Learning",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 1 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 1 Novice",
+      "watermark": true
+    },
+    {
+      "name": "Machine Learning for Beginners 2 - Neural Networks Explained",
+      "series": "Machine Learning for Beginners",
+      "part": 2,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "Neural Networks Explained: Weights, Biases and How a Network Learns",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 2 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 2 Novice",
+      "watermark": true
+    },
+    {
+      "name": "Machine Learning for Beginners 3 - Network From Scratch",
+      "series": "Machine Learning for Beginners",
+      "part": 3,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "Neural Network From Scratch in Python: 50 Lines, Step by Step",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 3 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 3 Novice",
+      "watermark": true
+    },
+    {
+      "name": "Machine Learning for Beginners 4 - PyTorch First Model",
+      "series": "Machine Learning for Beginners",
+      "part": 4,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "PyTorch Tutorial for Beginners: Train Your First Model",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 4 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 4 Novice",
+      "watermark": true
+    },
+    {
+      "name": "Machine Learning for Beginners 5 - AI Weights Explained",
+      "series": "Machine Learning for Beginners",
+      "part": 5,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "AI Weights Explained: Weights vs Parameters, Open Weights vs Open Source",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 5 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 5 Novice",
+      "watermark": true
+    },
+    {
+      "name": "Machine Learning for Beginners 6 - Embeddings Explained",
+      "series": "Machine Learning for Beginners",
+      "part": 6,
+      "brand": "MACHINE LEARNING FOR BEGINNERS",
+      "guide": "planned",
+      "title": "Embeddings Explained: How AI Turns Words Into Numbers",
+      "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 6 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 6 Novice",
+      "watermark": true
     }
   ]
 }
