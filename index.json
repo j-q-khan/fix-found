@@ -13236,10 +13236,16 @@
       "series": "Fine-Tune an LLM",
       "part": 1,
       "brand": "FINE-TUNE AN LLM",
-      "guide": "planned",
+      "guide": "scheduled",
       "title": "Fine Tuning vs RAG: Which One Does Your AI Project Need?",
-      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 1 Novice",
-      "watermark": true
+      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 1 Novice; 2026-12-12: all gates passed (critic, build, viewer pass after fix, render, render check), render approved under AUTOPOST; 2026-12-12: Jabran \"all remaining videos should be scheduled after 9am 12/13\": moved from 04:00Z to 15:00Z (10:00 NY 12-13); config schedule_guide.start 2026-12-13",
+      "watermark": true,
+      "guide_playlist": "PLOSkGIDaXFqE",
+      "guide_youtube_url": "https://youtu.be/GHOmt6dlfto",
+      "guide_uploaded_on": "2026-12-12",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T15:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 10:00 EST, then public automatically"
     },
     {
       "name": "Fine-Tune an LLM 2 - Fine-Tune an LLM on Your Own Data",
@@ -13249,7 +13255,8 @@
       "guide": "planned",
       "title": "Fine-Tune an LLM on Your Own Data: Train an AI Model in Google Colab",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 2 Mid level",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLOSkGIDaXFqE"
     },
     {
       "name": "Fine-Tune an LLM 3 - LoRA Training Tutorial",
@@ -13259,7 +13266,8 @@
       "guide": "planned",
       "title": "LoRA Training Tutorial: Train an Image LoRA With AI Toolkit on a Rented GPU",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 3 Mid level; shows stopping and deleting the rented instance",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLOSkGIDaXFqE"
     }
   ]
 }
