@@ -13178,11 +13178,16 @@
       "series": "Karpathy for Beginners",
       "part": 3,
       "brand": "KARPATHY FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Karpathy Skills for Claude Code: the CLAUDE.md File With 4 Rules",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/karpathy-plan.md; \"Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from licensed READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/karpathy-kit, thumbnails guide/creator-thumbnails/karpathy, images guide/karpathy-images/CREDITS.md, facts guide/karpathy-facts.md ([S] facts never spoken); his public repos only, no likeness, no endorsement claim; Part 3 repo is Jiayuan Zhang's, not Karpathy's; links LLM, Claude Skills, Claude Code for Beginners; playlist made and guide_playlist set before Part 1 uploads; Part 3 Novice",
       "watermark": true,
-      "guide_playlist": "PLeDU6antiXSs"
+      "guide_playlist": "PLeDU6antiXSs",
+      "guide_youtube_url": "https://youtu.be/dwcMmvnNaLg",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T14:00:00Z",
+      "guide_visibility": "private until Mon 14 Dec 2026 09:00 EST, then public automatically"
     },
     {
       "name": "Zotero and AI Research 1 - Zotero 10 Tutorial",
@@ -13300,71 +13305,112 @@
       "series": "Fine-Tune an LLM",
       "part": 3,
       "brand": "FINE-TUNE AN LLM",
-      "guide": "planned",
+      "guide": "scheduled",
       "title": "LoRA Training Tutorial: Train an Image LoRA With AI Toolkit on a Rented GPU",
-      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 3 Mid level; shows stopping and deleting the rented instance",
+      "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/fine-tune-llm-plan.md; \"Unsloth series takes them / Yes / Docs only / Auto post\"); all 3-minute tier (kit MAX_SEC 180); docs only: nothing installed, rented or run, every output labelled \"Example output\", screens from licensed docs/READMEs or drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/fine-tune-llm-kit, thumbnails guide/creator-thumbnails/fine-tune-llm, images guide/fine-tune-llm-images/CREDITS.md, facts guide/fine-tune-llm-facts.md ([S] facts never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named), no personal/scraped data, no uncensored models, no face or character LoRA; no Unsloth app part (the unparked Unsloth series owns it); links LLM Part 2, Karpathy nanoGPT, Run Open Models, Qwen 4, ComfyUI Part 4, Rent a GPU for AI once public; playlist made and guide_playlist set before Part 1 uploads; Part 3 Mid level; shows stopping and deleting the rented instance; 2026-12-12: all gates passed (critic, build, viewer pass after fix, render, render check), render approved under AUTOPOST",
       "watermark": true,
-      "guide_playlist": "PLOSkGIDaXFqE"
+      "guide_playlist": "PLOSkGIDaXFqE",
+      "guide_youtube_url": "https://youtu.be/0PoDH4hGKQk",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T15:00:00Z",
+      "guide_visibility": "private until Mon 14 Dec 2026 10:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 1 - Machine Learning Explained",
       "series": "Machine Learning for Beginners",
       "part": 1,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Machine Learning Explained for Beginners: AI vs Machine Learning vs Deep Learning",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 1 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 1 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/IWSkfgm4sOw",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-13T23:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 18:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 2 - Neural Networks Explained",
       "series": "Machine Learning for Beginners",
       "part": 2,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Neural Networks Explained: Weights, Biases and How a Network Learns",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 2 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 2 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/TTv3pe1xppA",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T00:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 19:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 3 - Network From Scratch",
       "series": "Machine Learning for Beginners",
       "part": 3,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Neural Network From Scratch in Python: 50 Lines, Step by Step",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 3 standard length (kit MAX_SEC 360); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 3 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/JHrBNwMHn24",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T01:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 20:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 4 - PyTorch First Model",
       "series": "Machine Learning for Beginners",
       "part": 4,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "PyTorch Tutorial for Beginners: Train Your First Model",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 4 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 4 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/i6ZficTngeY",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T02:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 21:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 5 - AI Weights Explained",
       "series": "Machine Learning for Beginners",
       "part": 5,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI Weights Explained: Weights vs Parameters, Open Weights vs Open Source",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 5 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 5 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/6Up3TDtmygc",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T03:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 22:00 EST, then public automatically"
     },
     {
       "name": "Machine Learning for Beginners 6 - Embeddings Explained",
       "series": "Machine Learning for Beginners",
       "part": 6,
       "brand": "MACHINE LEARNING FOR BEGINNERS",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Embeddings Explained: How AI Turns Words Into Numbers",
       "guide_note": "2026-12-12: titles approved by Jabran, 6 parts (guide/machine-learning-beginners-plan.md; \"Titles OK, docs only, post automatically at the gates\"); Part 6 3-minute tier (kit MAX_SEC 180); docs only: nothing installed or run, every script output labelled \"Example output\", screens drawn and labelled as drawn or plain code/output panels (no images cleared at setup); AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/machine-learning-beginners-kit, thumbnails guide/creator-thumbnails/machine-learning-beginners, images guide/machine-learning-beginners-images/CREDITS.md, facts guide/machine-learning-beginners-facts.md ([S] facts never spoken); scripts under about 60 lines, CPU only, small openly licensed datasets (licence named); no maths walls; ideas from 3Blue1Brown, Karpathy or Andrew Ng credited by name, no visual copied; pronunciation per plan section 5 (Pie-torch, Num-pie, Three Blue One Brown, Kar-pathy K2, XOR never spoken); no referral links; playlist made and guide_playlist set before Part 1 uploads; Part 6 Novice",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLVa9IMqyo-x0",
+      "guide_youtube_url": "https://youtu.be/uszKZPE2MV0",
+      "guide_uploaded_on": "2026-12-13",
+      "generation": 6,
+      "guide_publish_at": "2026-12-14T04:00:00Z",
+      "guide_visibility": "private until Sun 13 Dec 2026 23:00 EST, then public automatically"
     },
     {
       "name": "AI for Lawyers 1 - Research and Drafting",
@@ -13374,7 +13420,8 @@
       "guide": "render approved",
       "title": "AI for Lawyers: Legal Research and Drafting Without Fake Cases",
       "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-12 Part 1: critic PASS (trimmed to 482 words for the 180 s cap), viewer pass FAIL (us-eli-mcp unexplained) then re-check PASS, render 19:44 QA PASS, render check PASS (sheets/p01-render-check.md); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-for-lawyers/part-01 (db9be3e); upload waits for the quota reset and the playlist",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLZ52odRWFvO0"
     },
     {
       "name": "AI for Lawyers 2 - Contract Review",
@@ -13384,7 +13431,8 @@
       "guide": "render approved",
       "title": "AI for Lawyers: How to Review a Contract with AI",
       "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-12 Part 2: critic PASS, viewer pass FAIL (3 narration) then re-check PASS, render 19:09 QA PASS, render check PASS (sheets/p02-render-check.md); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-for-lawyers/part-02 (db9be3e); upload waits for the quota reset and the playlist",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLZ52odRWFvO0"
     },
     {
       "name": "AI for Lawyers 3 - Agents and Automation",
@@ -13394,7 +13442,8 @@
       "guide": "render approved",
       "title": "AI for Lawyers: AI Agents and Automation for Law Firms",
       "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads; 2026-12-12 Part 3: critic PASS, viewer pass FAIL (4 board fixes) then re-check PASS, render 20:24 QA PASS, render check PASS (sheets/p03-render-check.md); render approved under AUTOPOST; files pushed to ai-toolbox-prompts/ai-for-lawyers/part-03 (b345a20); listen for 'and quote' at about 0:32; upload by the after-reset job",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLZ52odRWFvO0"
     },
     {
       "name": "AI for Lawyers 4 - Top 10 Open-Source Repos",
@@ -13404,7 +13453,8 @@
       "guide": "render approved",
       "title": "AI for Lawyers: Top 10 Open-Source Repos",
       "guide_note": "2026-12-12: approved, 4 parts, all 3-minute tier (guide/ai-for-lawyers-plan.md); Part 4 is Jabran's value-add top-10 repos part; docs only, any output labelled \"Example output\"; AUTOPOST at the gates, one video at a time, staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-lawyers-kit, thumbnails guide/creator-thumbnails/ai-for-lawyers, images guide/ai-for-lawyers-images/CREDITS.md; facts guide/ai-for-lawyers-facts.md ([S] facts never spoken, incl. ABA Opinion 512); repos guide/ai-for-lawyers-repos.md; writer brief guide/creator-series-kit/WRITER-BRIEF-aiforlawyers.md; not legal advice, check every citation and quote against the source, said in every part; playlist to be made and guide_playlist set before Part 1 uploads | 2026-12-13 render approved (AUTOPOST): viewer PASS, render check PASS, 164.7 s; Contracts heteronym = owner pick O2.",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLZ52odRWFvO0"
     },
     {
       "name": "Fine-Tune with Unsloth 1 - No-Code Fine-Tuning",
@@ -13414,7 +13464,8 @@
       "guide": "render approved",
       "title": "Unsloth Tutorial: Fine-Tune Your First AI Model With No Code",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads | 2026-12-12 render check PASS; AUTOPOST at the gates; upload waits for quota reset",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLN-Pk3Wkg5Xs"
     },
     {
       "name": "Fine-Tune with Unsloth 2 - Fine-Tune Qwen 3.8",
@@ -13424,7 +13475,8 @@
       "guide": "render approved",
       "title": "Unsloth Qwen 3.8: Fine-Tune Qwen 3.8 27B on Your Own Data for Free",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads | 2026-12-12 render check PASS; AUTOPOST at the gates; upload after Part 1 (quota reset)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLN-Pk3Wkg5Xs"
     },
     {
       "name": "Fine-Tune with Unsloth 3 - Fine-Tune Gemma 4",
@@ -13434,7 +13486,8 @@
       "guide": "render approved",
       "title": "Unsloth Gemma 4: Fine-Tune Gemma 4 on an 8 GB GPU",
       "guide_note": "2026-12-12: titles approved by Jabran, 3 parts (guide/unsloth-plan.md; \"Titles OK, Qwen 3.8, auto post at the gates\"); Part 1 standard 5-6 min (opens \"Unsloth\" 160), Parts 2-3 3-minute tier; docs only: nothing installed or run, every output labelled \"Example output\", screens from Unsloth's docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/unsloth-kit, thumbnails guide/creator-thumbnails/unsloth, images guide/unsloth-images/CREDITS.md, facts guide/unsloth-facts.md ([S] never spoken); LoRA spoken \"Laura\" (L1); invented or openly licensed data only (licence named); links Fine-Tune an LLM, Run Open Models, Qwen 4; playlist made and guide_playlist set before Part 1 uploads | 2026-12-12 render check PASS; AUTOPOST at the gates; upload after Part 2 (quota reset)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLN-Pk3Wkg5Xs"
     }
   ]
 }
