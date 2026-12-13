@@ -13528,6 +13528,56 @@
       "generation": 6,
       "guide_publish_at": "2026-12-14T22:00:00Z",
       "guide_visibility": "private until Mon 14 Dec 2026 17:00 EST, then public automatically"
+    },
+    {
+      "name": "Rent a GPU for AI 1 - RunPod and ComfyUI",
+      "series": "Rent a GPU for AI",
+      "part": 1,
+      "brand": "RENT A GPU FOR AI",
+      "guide": "new",
+      "title": "RunPod Tutorial: Run ComfyUI on a Rented GPU (and Stop Paying When You're Done)",
+      "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Rent a GPU for AI 2 - Vast.ai Step by Step",
+      "series": "Rent a GPU for AI",
+      "part": 2,
+      "brand": "RENT A GPU FOR AI",
+      "guide": "new",
+      "title": "Vast.ai Tutorial: Rent a GPU for AI, Step by Step",
+      "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Rent a GPU for AI 3 - RunPod vs Vast.ai",
+      "series": "Rent a GPU for AI",
+      "part": 3,
+      "brand": "RENT A GPU FOR AI",
+      "guide": "new",
+      "title": "RunPod vs Vast.ai: Prices, Setup and Which One to Pick",
+      "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Rent a GPU for AI 4 - Rent or Buy a GPU",
+      "series": "Rent a GPU for AI",
+      "part": 4,
+      "brand": "RENT A GPU FOR AI",
+      "guide": "new",
+      "title": "GPU for AI: Rent a Cloud GPU or Buy Your Own? (Plus the Free Options)",
+      "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "Rent a GPU for AI 5 - Vast.ai Hosting",
+      "series": "Rent a GPU for AI",
+      "part": 5,
+      "brand": "RENT A GPU FOR AI",
+      "guide": "new",
+      "title": "Vast.ai Hosting: Rent Out Your GPU, the Setup, Payouts and Risks",
+      "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
