@@ -13578,6 +13578,226 @@
       "title": "Vast.ai Hosting: Rent Out Your GPU, the Setup, Payouts and Risks",
       "guide_note": "2026-12-13: titles approved by Jabran, 5 parts (guide/rent-gpu-for-ai-plan.md; \"Titles OK, docs only, post when gates pass\"); Parts 1-2 standard 5-6 min (open \"runpod\" 157 / \"vast ai\" 153), Parts 3-5 3-minute tier; docs only: nothing signed up for, rented, installed or run, every output labelled \"Example output\", screens from the makers' docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/rent-gpu-for-ai-kit, thumbnails guide/creator-thumbnails/rent-gpu-for-ai, images guide/rent-gpu-for-ai-images/CREDITS.md, facts guide/rent-gpu-for-ai-facts.md ([S] never spoken); every part shows stopping and deleting the rented machine; throwaway key, dummy data; Part 5 no income figures, no mining; links ComfyUI, Run Open Models, Fine-Tune an LLM, Unsloth, Qwen 4; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true
+    },
+    {
+      "name": "AI for Researchers 1 - Find and Read Papers",
+      "series": "AI for Researchers",
+      "part": 1,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Researchers: Find and Read Papers Faster (Literature Review Tools)",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 2 - Write Your Paper",
+      "series": "AI for Researchers",
+      "part": 2,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Researchers: Write Your Paper with Claude (Without Breaking Journal Rules)",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 3 - Data Analysis",
+      "series": "AI for Researchers",
+      "part": 3,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Researchers: Data Analysis with Claude for Scientists",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 4 - Math",
+      "series": "AI for Researchers",
+      "part": 4,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Math: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 5 - Chemistry",
+      "series": "AI for Researchers",
+      "part": 5,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Chemistry: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 6 - Drug Discovery",
+      "series": "AI for Researchers",
+      "part": 6,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI Drug Discovery: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 7 - Economics",
+      "series": "AI for Researchers",
+      "part": 7,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Economics: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 8 - Market Research",
+      "series": "AI for Researchers",
+      "part": 8,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Market Research: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 9 - Physics",
+      "series": "AI for Researchers",
+      "part": 9,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Physics: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 10 - Biology",
+      "series": "AI for Researchers",
+      "part": 10,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Biology: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 11 - Statistics",
+      "series": "AI for Researchers",
+      "part": 11,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Statistics: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 12 - Genetics",
+      "series": "AI for Researchers",
+      "part": 12,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Genetics: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 13 - Materials Science",
+      "series": "AI for Researchers",
+      "part": 13,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Materials Science: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 14 - Earth Science and Geology",
+      "series": "AI for Researchers",
+      "part": 14,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Earth Science and Geology: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 15 - Astronomy",
+      "series": "AI for Researchers",
+      "part": 15,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Astronomy: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 16 - Social Science",
+      "series": "AI for Researchers",
+      "part": 16,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Social Science: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 17 - Biochemistry",
+      "series": "AI for Researchers",
+      "part": 17,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Biochemistry: Top 10 Open-Source AI Protein Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 18 - Ecology",
+      "series": "AI for Researchers",
+      "part": 18,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Ecology: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 19 - Bioinformatics",
+      "series": "AI for Researchers",
+      "part": 19,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Bioinformatics: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 20 - Neuroscience",
+      "series": "AI for Researchers",
+      "part": 20,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Neuroscience: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 21 - Psychology",
+      "series": "AI for Researchers",
+      "part": 21,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Psychology: Top 10 Open-Source AI Tools for Researchers",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
+    },
+    {
+      "name": "AI for Researchers 22 - Climate Science",
+      "series": "AI for Researchers",
+      "part": 22,
+      "brand": "AI FOR RESEARCHERS",
+      "guide": "new",
+      "title": "AI for Climate: Top 10 Open-Source AI Tools for Climate Science",
+      "guide_note": "2026-12-13: approved, 22 parts, all 3-minute tier (guide/ai-for-researchers-plan.md: Parts 1-3 \"Titles\", Parts 4-22 \"Final titles\"); docs only, any output labelled \"Example output\"; AUTOPOST public when every gate passes, one at a time on staggered slots; generation 6, YouTube only (no generation or tiktok field); kit guide/ai-for-researchers-kit, thumbnails guide/creator-thumbnails/ai-for-researchers, images guide/ai-for-researchers-images/CREDITS.md; facts guide/ai-for-researchers-facts.md ([S] facts never spoken); repos guide/ai-for-researchers-repos-core.md (Parts 1-3) and -repos-quant/-phys/-life.md (Parts 4-22, no repo in two parts); check every citation against the paper, said in every part; pronunciation: LaTeX \"Lay-tek\", GROBID \"Grow-bid\", arXiv \"archive\", marimo \"ma-ree-mo\", scite and Datasette as written; playlist to be made and guide_playlist set before Part 1 uploads",
+      "watermark": true
     }
   ]
 }
