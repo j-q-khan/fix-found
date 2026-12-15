@@ -14017,10 +14017,16 @@
       "series": "AI Harness Engineering",
       "part": 1,
       "brand": "AI HARNESS ENGINEERING",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Agent Harness Explained: The Loop, Tools and Rules Around an AI Model",
-      "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line); 2026-12-15: Part 1 all gates passed (critic, build, viewer pass after fix and re-check, render, render check 336.2 s), render approved under AUTOPOST",
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU",
+      "guide_youtube_url": "https://youtu.be/dFFXc_JnE-M",
+      "guide_uploaded_on": "2026-12-15",
+      "generation": 6,
+      "guide_publish_at": "2026-12-17T14:00:00Z",
+      "guide_visibility": "private until Thu 17 Dec 2026 09:00 EST, then public automatically"
     },
     {
       "name": "AI Harness Engineering 2 - AGENTS.md",
@@ -14030,7 +14036,8 @@
       "guide": "new",
       "title": "AGENTS.md Explained: One Instructions File for Codex, Copilot and Claude Code",
       "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU"
     },
     {
       "name": "AI Harness Engineering 3 - Harness Engineering",
@@ -14040,7 +14047,8 @@
       "guide": "new",
       "title": "Harness Engineering: Fix Each Agent Mistake for Good in Claude Code",
       "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU"
     },
     {
       "name": "AI Harness Engineering 4 - Loop Engineering",
@@ -14050,7 +14058,8 @@
       "guide": "new",
       "title": "Loop Engineering with Claude Code: /loop, /goal and Stop Hooks",
       "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU"
     },
     {
       "name": "AI Harness Engineering 5 - Spec Driven Development",
@@ -14060,7 +14069,8 @@
       "guide": "new",
       "title": "Spec Driven Development with Claude Code: Spec Kit vs OpenSpec vs Kiro",
       "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU"
     },
     {
       "name": "AI Harness Engineering 6 - 10 Open-Source Repos",
@@ -14070,7 +14080,8 @@
       "guide": "new",
       "title": "10 Open-Source Repos for AI Harness Engineering",
       "guide_note": "2026-12-15: titles approved by Jabran, 5 parts (guide/ai-harness-plan.md; \"Titles OK, skip Part 6, docs only, auto post\"); Parts 1, 2, 4, 5 standard 5-6 min (agent harness 210, agents md 179, loop engineering 160, spec driven development 165), Part 3 3-minute tier (harness engineering 140); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-harness-kit, thumbnails guide/creator-thumbnails/ai-harness, images guide/ai-harness-images/CREDITS.md, facts guide/ai-harness-facts.md ([S] never spoken; lead corrections win); every term credited to its source in its own words, both meanings said where there are two; no claim a method makes agents reliable; playlist made and guide_playlist set before Part 1 uploads; 2026-12-15: Part 6 \"10 Open-Source Repos for AI Harness Engineering\" added under RULEBOOK §2 open-source repos part (no score, 3-minute tier, last part, carries the playlist line)",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLCag5w2lZ_gU"
     },
     {
       "name": "Agent Orchestration 1 - Agent Orchestration",
