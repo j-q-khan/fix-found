@@ -13966,33 +13966,51 @@
       "series": "Claude New Features",
       "part": 1,
       "brand": "CLAUDE NEW FEATURES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Copilot Claude Models: How to Use Claude in GitHub Copilot and Microsoft 365 Copilot",
-      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing)",
+      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing) | 2026-12-15: viewer pass (after one fix round each) and render check PASS (sheets/p01-render-check.md); render approved: AUTOPOST at the gates, and Jabran 2026-12-15 \"upload them when part 1 is done\"; GitHub part folders pushed (1c30af7, b4742f3); playlist New in Claude, parts appended at its end (guide_playlist_name)",
       "watermark": true,
-      "guide_playlist": "PLAiNtR3JLduA"
+      "guide_playlist": "PLAiNtR3JLduA",
+      "guide_playlist_name": "New in Claude",
+      "guide_youtube_url": "https://youtu.be/kZo-bfYjTaY",
+      "guide_uploaded_on": "2026-12-15",
+      "generation": 6,
+      "guide_publish_at": "2026-12-16T22:00:00Z",
+      "guide_visibility": "private until Wed 16 Dec 2026 17:00 EST, then public automatically"
     },
     {
       "name": "Claude New Features 2 - Claude Voice Mode",
       "series": "Claude New Features",
       "part": 2,
       "brand": "CLAUDE NEW FEATURES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Voice Mode in the App: Turn It On, Talk Hands-Free, and Fix It When It's Not Working",
-      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing)",
+      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing) | 2026-12-15: viewer pass (after one fix round each) and render check PASS (sheets/p02-render-check.md); render approved: AUTOPOST at the gates, and Jabran 2026-12-15 \"upload them when part 1 is done\"; GitHub part folders pushed (1c30af7, b4742f3); playlist New in Claude, parts appended at its end (guide_playlist_name)",
       "watermark": true,
-      "guide_playlist": "PLAiNtR3JLduA"
+      "guide_playlist": "PLAiNtR3JLduA",
+      "guide_playlist_name": "New in Claude",
+      "guide_youtube_url": "https://youtu.be/tRjgY3yrvFg",
+      "guide_uploaded_on": "2026-12-15",
+      "generation": 6,
+      "guide_publish_at": "2026-12-16T23:00:00Z",
+      "guide_visibility": "private until Wed 16 Dec 2026 18:00 EST, then public automatically"
     },
     {
       "name": "Claude New Features 3 - Claude Managed Agents",
       "series": "Claude New Features",
       "part": 3,
       "brand": "CLAUDE NEW FEATURES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Managed Agents: What They Are, How to Start One, and What It Costs",
-      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing)",
+      "guide_note": "2026-12-15: titles approved by Jabran, 3 parts (guide/claude-new-features-plan.md; \"yes, drop agent teams, New in Claude playlist, post automatically\"); Part 1 standard 5-6 min (\"copilot claude\" 177), Parts 2-3 3-minute tier (120, 142); docs only: nothing signed up for, installed or run, every output labelled \"Example output\", screens from the vendors' docs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/claude-new-features-kit, thumbnails guide/creator-thumbnails/claude-new-features, images guide/claude-new-features-images/CREDITS.md, facts guide/claude-new-features-facts.md; playlist New in Claude (existing) | 2026-12-15: viewer pass (after one fix round each) and render check PASS (sheets/p03-render-check.md); render approved: AUTOPOST at the gates, and Jabran 2026-12-15 \"upload them when part 1 is done\"; GitHub part folders pushed (1c30af7, b4742f3); playlist New in Claude, parts appended at its end (guide_playlist_name)",
       "watermark": true,
-      "guide_playlist": "PLAiNtR3JLduA"
+      "guide_playlist": "PLAiNtR3JLduA",
+      "guide_playlist_name": "New in Claude",
+      "guide_youtube_url": "https://youtu.be/45v8XpKnyyc",
+      "guide_uploaded_on": "2026-12-15",
+      "generation": 6,
+      "guide_publish_at": "2026-12-17T00:00:00Z",
+      "guide_visibility": "private until Wed 16 Dec 2026 19:00 EST, then public automatically"
     },
     {
       "name": "AI Harness Engineering 1 - Agent Harness",
@@ -14059,10 +14077,16 @@
       "series": "Agent Orchestration",
       "part": 1,
       "brand": "AGENT ORCHESTRATION",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Agent Orchestration Explained: How AI Agents Work as a Team",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8",
+      "guide_youtube_url": "https://youtu.be/wqt780xatkM",
+      "guide_uploaded_on": "2026-12-15",
+      "generation": 6,
+      "guide_publish_at": "2026-12-16T21:00:00Z",
+      "guide_visibility": "private until Wed 16 Dec 2026 16:00 EST, then public automatically"
     },
     {
       "name": "Agent Orchestration 2 - Graph Engineering",
@@ -14072,7 +14096,8 @@
       "guide": "new",
       "title": "Graph Engineering Explained: What Comes After Loop Engineering",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 3 - Ralph Loop",
@@ -14082,7 +14107,8 @@
       "guide": "new",
       "title": "Ralph Loop Explained: The Simplest Agent Loop for Claude Code",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 4 - Orchestrator Agent",
@@ -14092,7 +14118,8 @@
       "guide": "new",
       "title": "Orchestrator Agent in Claude Code: One Claude That Hands Out the Work",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 5 - Orchestration Patterns",
@@ -14102,7 +14129,8 @@
       "guide": "new",
       "title": "Agent Orchestration Patterns: Chain, Route, Parallel, Orchestrator, Checker",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 6 - Agent Routing",
@@ -14112,7 +14140,8 @@
       "guide": "new",
       "title": "Agent Routing: Send Each Job to the Right Model",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 7 - Parallel Agents",
@@ -14122,7 +14151,8 @@
       "guide": "new",
       "title": "Parallel Agents in Claude Code: One Git Worktree per Agent",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 8 - Agent Handoff",
@@ -14132,7 +14162,8 @@
       "guide": "new",
       "title": "Agent Handoff: Pass the Work On Without Losing the Thread",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 9 - Agent Memory",
@@ -14142,7 +14173,8 @@
       "guide": "new",
       "title": "Agent Memory Explained: What AI Agents Remember, and Where",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 10 - Human in the Loop",
@@ -14152,7 +14184,8 @@
       "guide": "new",
       "title": "Human in the Loop AI Agents: Where an Agent Must Stop and Ask",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 11 - Agent Evaluation",
@@ -14162,7 +14195,8 @@
       "guide": "new",
       "title": "Agent Evaluation: How to Tell If an AI Agent Did the Job",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 12 - Agent Observability",
@@ -14172,7 +14206,8 @@
       "guide": "new",
       "title": "Agent Observability: See What Your Agents Did and What It Cost",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 13 - A2A vs MCP",
@@ -14182,7 +14217,8 @@
       "guide": "new",
       "title": "A2A vs MCP: The A2A Protocol Explained",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 14 - Dynamic Workflows",
@@ -14192,7 +14228,8 @@
       "guide": "new",
       "title": "Dynamic Workflows in Claude Code: Let Claude Write the Orchestration",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 15 - Agent Swarm",
@@ -14202,7 +14239,8 @@
       "guide": "new",
       "title": "Agent Swarm Explained: Many Agents at Once, and When It's a Waste",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 16 - Self-Improving Agents",
@@ -14212,7 +14250,8 @@
       "guide": "new",
       "title": "Self-Improving Agents: Can an AI Agent Learn From Its Own Mistakes?",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 17 - Repos: Build the Team",
@@ -14222,7 +14261,8 @@
       "guide": "new",
       "title": "5 Open-Source Repos to Build an Agent Team",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     },
     {
       "name": "Agent Orchestration 18 - Repos: Memory and Checks",
@@ -14232,7 +14272,8 @@
       "guide": "new",
       "title": "5 Open-Source Repos for Agent Memory, Routing and Checks",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLeLlr_yqC8P8"
     }
   ]
 }
