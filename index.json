@@ -14491,6 +14491,42 @@
       "generation": 6,
       "guide_publish_at": "2026-12-21T21:00:00Z",
       "guide_visibility": "private until Mon 21 Dec 2026 16:00 EST, then public automatically"
+    },
+    {
+      "name": "Gemini Notebook 1 - Video and Podcast",
+      "series": "Gemini Notebook",
+      "part": 1,
+      "brand": "GEMINI NOTEBOOK",
+      "guide": "new",
+      "title": "Gemini Notebook Video and Podcast (NotebookLM): Turn Your Notes into a Video or Audio Show",
+      "guide_note": "2026-12-17: titles approved by Jabran (guide/gemini-notebook-plan.md), 3 parts, all 3-minute tier (180 s); parts 6-8 of NotebookLM on YouTube; docs only: nothing signed in to, installed or run, every output labelled \"Example output\", every Google screen a drawn board labelled as drawn; Part 3 says Google's page does not say whether .pptx text stays editable; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/gemini-notebook-kit, thumbnails guide/creator-thumbnails/gemini-notebook, images guide/gemini-notebook-images/CREDITS.md, facts guide/gemini-notebook-facts.md ([S] facts never spoken); \"NotebookLM\" and \"Gemini Notebook\" as written; playlist NotebookLM PLac_H0x0gFjM (existing), appended at its end (guide_playlist_name, upload with SKIP)",
+      "watermark": true,
+      "guide_playlist": "PLac_H0x0gFjM",
+      "guide_playlist_name": "NotebookLM"
+    },
+    {
+      "name": "Gemini Notebook 2 - Research",
+      "series": "Gemini Notebook",
+      "part": 2,
+      "brand": "GEMINI NOTEBOOK",
+      "guide": "new",
+      "title": "Gemini Notebook for Research (NotebookLM): Papers, Deep Research and Literature Reviews",
+      "guide_note": "2026-12-17: titles approved by Jabran (guide/gemini-notebook-plan.md), 3 parts, all 3-minute tier (180 s); parts 6-8 of NotebookLM on YouTube; docs only: nothing signed in to, installed or run, every output labelled \"Example output\", every Google screen a drawn board labelled as drawn; Part 3 says Google's page does not say whether .pptx text stays editable; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/gemini-notebook-kit, thumbnails guide/creator-thumbnails/gemini-notebook, images guide/gemini-notebook-images/CREDITS.md, facts guide/gemini-notebook-facts.md ([S] facts never spoken); \"NotebookLM\" and \"Gemini Notebook\" as written; playlist NotebookLM PLac_H0x0gFjM (existing), appended at its end (guide_playlist_name, upload with SKIP)",
+      "watermark": true,
+      "guide_playlist": "PLac_H0x0gFjM",
+      "guide_playlist_name": "NotebookLM"
+    },
+    {
+      "name": "Gemini Notebook 3 - Slides",
+      "series": "Gemini Notebook",
+      "part": 3,
+      "brand": "GEMINI NOTEBOOK",
+      "guide": "new",
+      "title": "Gemini Notebook Slides (NotebookLM): Make a Deck and Export It to PowerPoint",
+      "guide_note": "2026-12-17: titles approved by Jabran (guide/gemini-notebook-plan.md), 3 parts, all 3-minute tier (180 s); parts 6-8 of NotebookLM on YouTube; docs only: nothing signed in to, installed or run, every output labelled \"Example output\", every Google screen a drawn board labelled as drawn; Part 3 says Google's page does not say whether .pptx text stays editable; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/gemini-notebook-kit, thumbnails guide/creator-thumbnails/gemini-notebook, images guide/gemini-notebook-images/CREDITS.md, facts guide/gemini-notebook-facts.md ([S] facts never spoken); \"NotebookLM\" and \"Gemini Notebook\" as written; playlist NotebookLM PLac_H0x0gFjM (existing), appended at its end (guide_playlist_name, upload with SKIP)",
+      "watermark": true,
+      "guide_playlist": "PLac_H0x0gFjM",
+      "guide_playlist_name": "NotebookLM"
     }
   ]
 }
