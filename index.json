@@ -14564,22 +14564,32 @@
       "series": "AI Glasses",
       "part": 2,
       "brand": "AI GLASSES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Glasses Apps: What Really Runs on Them",
-      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads",
+      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads | 2026-12-18: critic, viewer pass, render and render check PASS (sheets/p02-render-check.md); render approved: AUTOPOST at the gates (Jabran 2026-12-18); GitHub part folder pushed (1dc6a76)",
       "watermark": true,
-      "guide_playlist": "PLWcLdu8_dlW8"
+      "guide_playlist": "PLWcLdu8_dlW8",
+      "guide_youtube_url": "https://youtu.be/3dR_aoZrtbE",
+      "guide_uploaded_on": "2026-12-18",
+      "generation": 6,
+      "guide_publish_at": "2026-12-22T20:00:00Z",
+      "guide_visibility": "private until Tue 22 Dec 2026 15:00 EST, then public automatically"
     },
     {
       "name": "AI Glasses 3 - Vibe Coding",
       "series": "AI Glasses",
       "part": 3,
       "brand": "AI GLASSES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Glasses Vibe Coding: What People Build With Claude Code",
-      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads",
+      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads | 2026-12-18: critic, viewer pass, render and render check PASS (sheets/p03-render-check.md); render approved: AUTOPOST at the gates (Jabran 2026-12-18); GitHub part folder pushed (1dc6a76)",
       "watermark": true,
-      "guide_playlist": "PLWcLdu8_dlW8"
+      "guide_playlist": "PLWcLdu8_dlW8",
+      "guide_youtube_url": "https://youtu.be/yWdaEiqEpz4",
+      "guide_uploaded_on": "2026-12-18",
+      "generation": 6,
+      "guide_publish_at": "2026-12-22T21:00:00Z",
+      "guide_visibility": "private until Tue 22 Dec 2026 16:00 EST, then public automatically"
     },
     {
       "name": "AI Glasses 4 - First App With Claude",
