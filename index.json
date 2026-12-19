@@ -14660,22 +14660,32 @@
       "series": "AI Glasses",
       "part": 8,
       "brand": "AI GLASSES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Glasses for Blind and Deaf Users: What Helps Today",
-      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads",
+      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads | 2026-12-18: critic, viewer pass, render and render check PASS (sheets/p08-render-check.md); render approved: AUTOPOST at the gates (Jabran 2026-12-18); GitHub part folder pushed (fdbc785)",
       "watermark": true,
-      "guide_playlist": "PLWcLdu8_dlW8"
+      "guide_playlist": "PLWcLdu8_dlW8",
+      "guide_youtube_url": "https://youtu.be/fab3tjwNiEo",
+      "guide_uploaded_on": "2026-12-18",
+      "generation": 6,
+      "guide_publish_at": "2026-12-23T16:00:00Z",
+      "guide_visibility": "private until Wed 23 Dec 2026 11:00 EST, then public automatically"
     },
     {
       "name": "AI Glasses 9 - Meta Privacy",
       "series": "AI Glasses",
       "part": 9,
       "brand": "AI GLASSES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Meta Glasses Privacy: The Light, Your Recordings, Who Sees Them",
-      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads",
+      "guide_note": "2026-12-18: titles approved by Jabran (guide/ai-glasses-plan.md: \"Approved, docs only, auto post\"), 12 parts, all 3-minute tier (180 s); docs only: we never wore, tried or tested any glasses, every output labelled \"Example output\", screens are drawn boards labelled as drawn unless cleared in guide/ai-glasses-images/CREDITS.md; privacy line every part; AUTOPOST public when every gate passes, one at a time, staggered slots; YouTube only (Generation 6); kit guide/ai-glasses-kit, thumbnails guide/creator-thumbnails/ai-glasses, facts guide/ai-glasses-facts.md ([S] facts never spoken); own playlist, made before Part 1 uploads | 2026-12-18: critic, viewer pass, render and render check PASS (sheets/p09-render-check.md); render approved: AUTOPOST at the gates (Jabran 2026-12-18); GitHub part folder pushed (fdbc785)",
       "watermark": true,
-      "guide_playlist": "PLWcLdu8_dlW8"
+      "guide_playlist": "PLWcLdu8_dlW8",
+      "guide_youtube_url": "https://youtu.be/46oHIlvEblA",
+      "guide_uploaded_on": "2026-12-18",
+      "generation": 6,
+      "guide_publish_at": "2026-12-23T17:00:00Z",
+      "guide_visibility": "private until Wed 23 Dec 2026 12:00 EST, then public automatically"
     },
     {
       "name": "AI Glasses 10 - How to Use Meta Glasses",
