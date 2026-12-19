@@ -30,6 +30,7 @@ node toolchain/capture.mjs <dir> x.mp4 1.0 "3,12,30"  # stills only: still_<t>.j
 node toolchain/capture.mjs <dir> "renders/<file>.mp4" 1.0   # the render
 python toolchain/thumb.py <dir> "IS YOUR AI LYING?" --logo
 ffprobe -v error -show_entries stream=codec_name,width,height,sample_rate,channels -show_entries format=duration -of compact "renders/<file>.mp4"
+python toolchain/analytics90.py [--days 90] [--out x.json]   # read-only channel stats for sponsor rate cards; own token, no upload quota
 ```
 
 ## The voice
