@@ -15573,6 +15573,66 @@
       "watermark": true,
       "guide_playlist": "PLeLlr_yqC8P8",
       "guide_playlist_name": "Agent Orchestration"
+    },
+    {
+      "name": "GPT Astra 1 - Dots on Plus",
+      "series": "ChatGPT 6.3 Astra",
+      "part": 1,
+      "brand": "CHATGPT 6.3 ASTRA",
+      "guide": "new",
+      "title": "ChatGPT Dots on Plus: How to Set Up Your First Dot",
+      "level": "Novice",
+      "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
+      "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
+      "watermark": true
+    },
+    {
+      "name": "GPT Astra 2 - What's New and What It Costs",
+      "series": "ChatGPT 6.3 Astra",
+      "part": 2,
+      "brand": "CHATGPT 6.3 ASTRA",
+      "guide": "new",
+      "title": "ChatGPT 6.3 Astra: What's New, Who Gets It and What It Costs",
+      "level": "Novice",
+      "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
+      "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
+      "watermark": true
+    },
+    {
+      "name": "GPT Astra 3 - Astra vs Opus and Fable",
+      "series": "ChatGPT 6.3 Astra",
+      "part": 3,
+      "brand": "CHATGPT 6.3 ASTRA",
+      "guide": "new",
+      "title": "ChatGPT 6.3 Astra vs Claude Opus 5.5 and Fable 5.2: Which One for Which Job?",
+      "level": "Mid level",
+      "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
+      "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
+      "watermark": true
+    },
+    {
+      "name": "GPT Astra 4 - Astra with Blender",
+      "series": "ChatGPT 6.3 Astra",
+      "part": 4,
+      "brand": "CHATGPT 6.3 ASTRA",
+      "guide": "new",
+      "title": "ChatGPT 6.3 Astra with Blender: What It Can Make and How to Connect It",
+      "level": "Mid level",
+      "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
+      "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
+      "watermark": true
+    },
+    {
+      "name": "GPT Astra 5 - Computer Use with Skydive",
+      "series": "ChatGPT 6.3 Astra",
+      "part": 5,
+      "brand": "CHATGPT 6.3 ASTRA",
+      "guide": "new",
+      "title": "ChatGPT Computer Use with Skydive: Let ChatGPT Use Your Computer, Safely",
+      "level": "Novice",
+      "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
+      "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
+      "watermark": true
     }
   ]
 }
