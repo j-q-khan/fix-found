@@ -15740,13 +15740,18 @@
       "series": "AI News December 2026",
       "part": 8,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI News December 2026: Claude Widgets on Your Home Screen and Claude on Apple Watch",
       "level": "Novice",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/ATSxnN9U-Kk",
+      "guide_uploaded_on": "2026-12-21",
+      "generation": 6,
+      "guide_publish_at": "2026-12-28T14:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 09:00 EST, then public automatically"
     },
     {
       "name": "AI News 9 - Muse Charm",
