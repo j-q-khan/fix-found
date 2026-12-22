@@ -15602,13 +15602,18 @@
       "series": "ChatGPT 6.3 Astra",
       "part": 2,
       "brand": "CHATGPT 6.3 ASTRA",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "ChatGPT 6.3 Astra: What It Can Do, and What People Are Already Building With It",
       "level": "Novice",
       "guide_note": "2026-12-21: ChatGPT 6.3 Astra, what is new in ChatGPT for people deciding whether it matters to them; 5 titles approved by Jabran 2026-12-21 (\"OK, auto post at the gates\"); a model/launch series, so no open-source repos part, Part 5 carries the playlist line; Parts 1-2 3-5 min, Parts 3-5 3 min at most; each video says once that OpenAI's name is GPT-6.3 Astra; every Astra-versus-Claude number said as its maker's; Blender through the community Blender MCP server, never presented as OpenAI's; docs only, no logos, no likeness of any real person; YouTube only; kit guide/gpt-astra-kit, thumbnails guide/creator-thumbnails/gpt-astra, plan guide/gpt-astra-plan.md, prompt guide/gpt-astra-new-chat-prompt.md, facts guide/gpt-astra-facts.md; posting: AUTOPOST (Jabran 2026-12-21 \"auto post at the gates\"), one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "ChatGPT 6.3 Astra: Dots, Astra vs Claude, Blender and Skydive",
       "watermark": true,
-      "guide_playlist": "PLEKOPK5u01Yk"
+      "guide_playlist": "PLEKOPK5u01Yk",
+      "guide_youtube_url": "https://youtu.be/C5Ij0QbMWoU",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_publish_at": "2026-12-29T14:00:00Z",
+      "guide_visibility": "private until Tue 29 Dec 2026 09:00 EST, then public automatically"
     },
     {
       "name": "GPT Astra 3 - Astra vs Opus and Fable",
@@ -15654,7 +15659,7 @@
       "series": "AI News December 2026",
       "part": 1,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "AI News December 2026: Anthropic Rattle, the New Programming Language That Proves Code Is Correct",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15664,8 +15669,7 @@
       "guide_youtube_url": "https://youtu.be/mBv7FK73dXs",
       "guide_uploaded_on": "2026-12-22",
       "generation": 6,
-      "guide_publish_at": "2026-12-28T19:00:00Z",
-      "guide_visibility": "private until Mon 28 Dec 2026 14:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 2 - Rattle Tutorial",
@@ -15685,20 +15689,24 @@
       "series": "AI News December 2026",
       "part": 3,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "AI News December 2026: Gemini Helium, Google's New Faster Model, and Which Gemini Model to Pick",
       "level": "Novice",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/APmL-v1F8JI",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 4 - Mistral 5",
       "series": "AI News December 2026",
       "part": 4,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "AI News December 2026: Mistral 5 Nano and Flash, Open Models You Can Download",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15708,34 +15716,42 @@
       "guide_youtube_url": "https://youtu.be/oaREBMjLZSM",
       "guide_uploaded_on": "2026-12-21",
       "generation": 6,
-      "guide_publish_at": "2026-12-28T17:00:00Z",
-      "guide_visibility": "private until Mon 28 Dec 2026 12:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 5 - DeepSeek V4.1 Flash API",
       "series": "AI News December 2026",
       "part": 5,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI News December 2026: DeepSeek V4.1 Flash API, and How to Use It",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/0mzthQxNkpw",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_publish_at": "2026-12-28T14:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 09:00 EST, then public automatically"
     },
     {
       "name": "AI News 6 - Amazon Ergo",
       "series": "AI News December 2026",
       "part": 6,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "render approved",
+      "guide": "posted",
       "title": "AI News December 2026: Amazon Ergo, the Open Coding Model on Bedrock",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/bug3i3vjEmw",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 7 - Hunyuan 3D 3.6 Flash",
@@ -15752,8 +15768,8 @@
       "guide_youtube_url": "https://youtu.be/GWzjs9_sk2Y",
       "guide_uploaded_on": "2026-12-21",
       "generation": 6,
-      "guide_publish_at": "2026-12-28T14:00:00Z",
-      "guide_visibility": "private until Mon 28 Dec 2026 09:00 EST, then public automatically"
+      "guide_publish_at": "2026-12-28T15:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 10:00 EST, then public automatically"
     },
     {
       "name": "AI News 8 - Claude Widgets and Apple Watch",
@@ -15770,34 +15786,44 @@
       "guide_youtube_url": "https://youtu.be/ATSxnN9U-Kk",
       "guide_uploaded_on": "2026-12-21",
       "generation": 6,
-      "guide_publish_at": "2026-12-28T15:00:00Z",
-      "guide_visibility": "private until Mon 28 Dec 2026 10:00 EST, then public automatically"
+      "guide_publish_at": "2026-12-28T17:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 12:00 EST, then public automatically"
     },
     {
       "name": "AI News 9 - Muse Charm",
       "series": "AI News December 2026",
       "part": 9,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI News December 2026: Muse Charm, Meta's $299 A.I. Gadget",
       "level": "Novice",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/cgwPO8PiG-g",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_publish_at": "2026-12-28T18:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "AI News 10 - GLM 5.4",
       "series": "AI News December 2026",
       "part": 10,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "AI News December 2026: GLM 5.4, Z.ai's New Coding Model",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "AI News December 2026",
       "watermark": true,
-      "guide_playlist": "PLc4fY1LOUU1U"
+      "guide_playlist": "PLc4fY1LOUU1U",
+      "guide_youtube_url": "https://youtu.be/sR2SjMgHV40",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_publish_at": "2026-12-28T19:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "AI News 12 - Gemini 4 Live Translate",
@@ -15908,7 +15934,7 @@
       "series": "AI News December 2026",
       "part": 11,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "Claude Opus 5.6 vs Sonnet 5.6: Price and Performance Compared",
       "level": "Intermediate",
       "guide_note": "2026-12-21: Part 11 (was 20; took dropped Sculta's slot) added by Jabran 2026-12-21 (\"Make a video on Opus 5.6 and Sonnet 5.6, came out today!\", \"Compare on price and performance\"; title OK, \"post automatically\"); built next, ahead of 10-12. AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15918,8 +15944,7 @@
       "guide_youtube_url": "https://youtu.be/_S64HKO8-Lw",
       "guide_uploaded_on": "2026-12-22",
       "generation": 6,
-      "guide_publish_at": "2026-12-23T15:00:00Z",
-      "guide_visibility": "private until Wed 23 Dec 2026 10:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "Make Money with AI: Creative Jobs 1 - Video Editor Setup",
