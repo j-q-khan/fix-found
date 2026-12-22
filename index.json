@@ -15377,12 +15377,17 @@
       "series": "Install GitHub Repos in Claude",
       "part": 1,
       "brand": "GITHUB REPOS",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "How to Install GitHub Repos in Claude: Use Any Open-Source Repo (Beginners)",
       "guide_note": "2026-12-20: title OK by Jabran (guide/install-github-repos-claude-plan.md), one video, the start-here video for every repo-list video; phrase \"how to install github repo\" (87 on suggest.py 2026-12-20; 181 on find-whoppers 2026-12-15); Novice; 3-minute tier (~550 words); docs only: nothing installed or run, every output labelled \"Example output\"; AUTOPOST at the gates; YouTube only (Generation 6); kit guide/install-github-repos-claude-kit, thumbnail guide/creator-thumbnails/install-github-repos-claude, images guide/install-github-repos-claude-images/CREDITS.md, facts guide/install-github-repos-claude-facts.md; playlist GitHub with AI (existing), placed first by hand after series_upload.sh with SKIP",
       "watermark": true,
       "guide_playlist": "PLE8bfogdEM5g",
-      "guide_playlist_name": "GitHub with AI"
+      "guide_playlist_name": "GitHub with AI",
+      "guide_youtube_url": "https://youtu.be/pjmjhnMOQOk",
+      "guide_uploaded_on": "2026-12-22",
+      "generation": 6,
+      "guide_publish_at": "2026-12-29T18:00:00Z",
+      "guide_visibility": "private until Tue 29 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "AI 10X by Generation 1 - Gen Z",
@@ -15917,7 +15922,7 @@
       "series": "AI News December 2026",
       "part": 16,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "new",
+      "guide": "render approved",
       "title": "AI News December 2026: HappyWan, Alibaba's 45-Second Videos With Sound",
       "level": "Novice",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
