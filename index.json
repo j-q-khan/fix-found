@@ -14305,14 +14305,18 @@
       "series": "Agent Orchestration",
       "part": 13,
       "brand": "AGENT ORCHESTRATION",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "A2A vs MCP: The A2A Protocol Explained",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
       "guide_playlist": "PLeLlr_yqC8P8",
       "generation": 6,
       "guide_replaced_youtube_url": "https://youtu.be/1WjQleJzVug",
-      "guide_replaced_note": "2026-12-23: Jabran \"A2A is mispronounced... make a new one, then replace the one on YouTube\"; narration now A.2.A.; old video set private after the new one is public"
+      "guide_replaced_note": "2026-12-23: Jabran \"A2A is mispronounced... make a new one, then replace the one on YouTube\"; narration now A.2.A.; old video set private after the new one is public",
+      "guide_youtube_url": "https://youtu.be/KSHtg_bEZeY",
+      "guide_uploaded_on": "2026-12-24",
+      "guide_publish_at": "2026-12-31T22:00:00Z",
+      "guide_visibility": "private until Thu 31 Dec 2026 17:00 EST, then public automatically"
     },
     {
       "name": "Agent Orchestration 14 - Dynamic Workflows",
@@ -15709,7 +15713,7 @@
       "series": "AI News December 2026",
       "part": 2,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "Anthropic Rattle Tutorial: Where to Learn It and How to Start with Claude Code",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15719,8 +15723,7 @@
       "guide_youtube_url": "https://youtu.be/irio_h7EOH8",
       "guide_uploaded_on": "2026-12-23",
       "generation": 6,
-      "guide_publish_at": "2026-12-28T19:00:00Z",
-      "guide_visibility": "private until Mon 28 Dec 2026 14:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 3 - Gemini Helium",
@@ -15850,7 +15853,7 @@
       "series": "AI News December 2026",
       "part": 10,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "AI News December 2026: GLM 5.4, Z.ai's New Coding Model",
       "level": "Intermediate",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15860,15 +15863,14 @@
       "guide_youtube_url": "https://youtu.be/sR2SjMgHV40",
       "guide_uploaded_on": "2026-12-22",
       "generation": 6,
-      "guide_publish_at": "2026-12-29T15:00:00Z",
-      "guide_visibility": "private until Tue 29 Dec 2026 10:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 12 - Gemini 4 Live Translate",
       "series": "AI News December 2026",
       "part": 12,
       "brand": "AI NEWS DECEMBER 2026",
-      "guide": "scheduled",
+      "guide": "posted",
       "title": "AI News December 2026: Gemini 4 Live and Live Translate in Google Translate and Meet",
       "level": "Novice",
       "guide_note": "2026-12-21: AI News December 2026, one launch per video, 3 min at most; 19 titles approved by Jabran 2026-12-21 (\"yes, approved, post automatically when gates pass\"); December cut parts 1-12, 13-19 only if the render slot allows; any part not uploaded by 2026-12-31 moves to AI News January 2027; launch series, no repos part, the last part made carries the playlist line; every video: who should use it, before and now, the catch; maker's own pages only, figures said as the maker's; docs only, no logos, no likeness; YouTube only; kit guide/ai-news-2026-12-kit, thumbnails guide/creator-thumbnails/ai-news-2026-12, plan guide/ai-news-2026-12-plan.md, prompt guide/ai-news-2026-12-new-chat-prompt.md, facts guide/ai-news-2026-12-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
@@ -15878,8 +15880,7 @@
       "guide_youtube_url": "https://youtu.be/bdGptDTaW8c",
       "guide_uploaded_on": "2026-12-22",
       "generation": 6,
-      "guide_publish_at": "2026-12-29T19:00:00Z",
-      "guide_visibility": "private until Tue 29 Dec 2026 14:00 EST, then public automatically"
+      "guide_visibility": "public"
     },
     {
       "name": "AI News 13 - MiniMax M4",
@@ -16316,52 +16317,72 @@
       "series": "Claude Opus 5.6",
       "part": 1,
       "brand": "CLAUDE OPUS 5.6",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Claude Opus 5.6 vs 5.5: What It Can Do Now, with Real Examples",
       "level": "Novice",
       "guide_note": "2026-12-23: Claude Opus 5.6 (released 2026-12-21), what it can do that Opus 5.5 couldn't, for ordinary Claude users; 4 titles OK'd by Jabran 2026-12-23 (\"Titles OK, add to Claude Opus playlist, autopost\"); a model series, so no open-source repos part; about 3 min each (450-600 words), made fast (launch week); docs only, every figure said as Anthropic's or the named source's; never a way around a safeguard (Part 3); no logos, no likeness of any real person; YouTube only; joins the existing Claude Opus playlist PLa-eQbb_PowM after its 4 parts (upload with SKIP, then append at positions 5-8); kit guide/claude-opus-5-6-kit, thumbnails guide/creator-thumbnails/claude-opus-5-6, plan guide/claude-opus-5-6-plan.md, prompt guide/claude-opus-5-6-new-chat-prompt.md, facts guide/claude-opus-5-6-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "Claude Opus",
       "guide_playlist": "PLa-eQbb_PowM",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/kM9C5p_riCM",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-31T18:00:00Z",
+      "guide_visibility": "private until Thu 31 Dec 2026 13:00 EST, then public automatically"
     },
     {
       "name": "Claude Opus 5.6 2 - 3D Builds",
       "series": "Claude Opus 5.6",
       "part": 2,
       "brand": "CLAUDE OPUS 5.6",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Claude Opus 5.6 3D Builds: Turn a Description Into a 3D Print",
       "level": "Novice",
       "guide_note": "2026-12-23: Claude Opus 5.6 (released 2026-12-21), what it can do that Opus 5.5 couldn't, for ordinary Claude users; 4 titles OK'd by Jabran 2026-12-23 (\"Titles OK, add to Claude Opus playlist, autopost\"); a model series, so no open-source repos part; about 3 min each (450-600 words), made fast (launch week); docs only, every figure said as Anthropic's or the named source's; never a way around a safeguard (Part 3); no logos, no likeness of any real person; YouTube only; joins the existing Claude Opus playlist PLa-eQbb_PowM after its 4 parts (upload with SKIP, then append at positions 5-8); kit guide/claude-opus-5-6-kit, thumbnails guide/creator-thumbnails/claude-opus-5-6, plan guide/claude-opus-5-6-plan.md, prompt guide/claude-opus-5-6-new-chat-prompt.md, facts guide/claude-opus-5-6-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "Claude Opus",
       "guide_playlist": "PLa-eQbb_PowM",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/L1A3UPd7W7I",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-31T19:00:00Z",
+      "guide_visibility": "private until Thu 31 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "Claude Opus 5.6 3 - Blocked Requests",
       "series": "Claude Opus 5.6",
       "part": 3,
       "brand": "CLAUDE OPUS 5.6",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Claude Opus 5.6 Blocked Your Request? Why Claude Safeguards Flag It and What to Do",
       "level": "Novice",
       "guide_note": "2026-12-23: Claude Opus 5.6 (released 2026-12-21), what it can do that Opus 5.5 couldn't, for ordinary Claude users; 4 titles OK'd by Jabran 2026-12-23 (\"Titles OK, add to Claude Opus playlist, autopost\"); a model series, so no open-source repos part; about 3 min each (450-600 words), made fast (launch week); docs only, every figure said as Anthropic's or the named source's; never a way around a safeguard (Part 3); no logos, no likeness of any real person; YouTube only; joins the existing Claude Opus playlist PLa-eQbb_PowM after its 4 parts (upload with SKIP, then append at positions 5-8); kit guide/claude-opus-5-6-kit, thumbnails guide/creator-thumbnails/claude-opus-5-6, plan guide/claude-opus-5-6-plan.md, prompt guide/claude-opus-5-6-new-chat-prompt.md, facts guide/claude-opus-5-6-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "Claude Opus",
       "guide_playlist": "PLa-eQbb_PowM",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/iL1bGjgQfFM",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-31T20:00:00Z",
+      "guide_visibility": "private until Thu 31 Dec 2026 15:00 EST, then public automatically"
     },
     {
       "name": "Claude Opus 5.6 4 - Computer Use",
       "series": "Claude Opus 5.6",
       "part": 4,
       "brand": "CLAUDE OPUS 5.6",
-      "guide": "render approved",
+      "guide": "scheduled",
       "title": "Claude Computer Use with Opus 5.6: What It Can Now Finish on Its Own",
       "level": "Novice",
       "guide_note": "2026-12-23: Claude Opus 5.6 (released 2026-12-21), what it can do that Opus 5.5 couldn't, for ordinary Claude users; 4 titles OK'd by Jabran 2026-12-23 (\"Titles OK, add to Claude Opus playlist, autopost\"); a model series, so no open-source repos part; about 3 min each (450-600 words), made fast (launch week); docs only, every figure said as Anthropic's or the named source's; never a way around a safeguard (Part 3); no logos, no likeness of any real person; YouTube only; joins the existing Claude Opus playlist PLa-eQbb_PowM after its 4 parts (upload with SKIP, then append at positions 5-8); kit guide/claude-opus-5-6-kit, thumbnails guide/creator-thumbnails/claude-opus-5-6, plan guide/claude-opus-5-6-plan.md, prompt guide/claude-opus-5-6-new-chat-prompt.md, facts guide/claude-opus-5-6-facts.md; posting: AUTOPOST, one at a time when every gate passes, staggered slots",
       "guide_playlist_name": "Claude Opus",
       "guide_playlist": "PLa-eQbb_PowM",
-      "watermark": true
+      "watermark": true,
+      "guide_youtube_url": "https://youtu.be/FBqiBpiCiME",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-31T21:00:00Z",
+      "guide_visibility": "private until Thu 31 Dec 2026 16:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Best Practices 1 - What the Guide Changes",
