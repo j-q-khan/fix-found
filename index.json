@@ -14305,17 +14305,17 @@
       "series": "Agent Orchestration",
       "part": 13,
       "brand": "AGENT ORCHESTRATION",
-      "guide": "posted",
+      "guide": "render approved",
       "title": "A2A vs MCP: The A2A Protocol Explained",
       "guide_note": "2026-12-15: titles approved by Jabran, 16 parts (guide/agent-orchestration-plan.md; \"Titles OK, docs only, auto post\"), plus Parts 17 \"5 Open-Source Repos to Build an Agent Team\" and 18 \"5 Open-Source Repos for Agent Memory, Routing and Checks\" added by Jabran the same day (one repos video split in two; Intermediate, no search score): 18 parts; every part 3 minutes at most, about 450-550 spoken words (Jabran's override of Gen 6 length-by-demand: \"many more parts so we can get into the details without rushing, and short videos\"; MAX_SEC 180); docs only: nothing installed or run, every output labelled \"Example output\", screens from official docs or licensed READMEs, else drawn and labelled as drawn; AUTOPOST at the gates (critic, build, viewer pass, render, render check), one video at a time, staggered slots; YouTube only (Generation 6); kit guide/agent-orchestration-kit, thumbnails guide/creator-thumbnails/agent-orchestration, images guide/agent-orchestration-images/CREDITS.md, facts guide/agent-orchestration-facts.md ([S] never spoken; lead corrections win); one running example in all 18 parts (an invented small shop whose agents research, write, check and publish a product page); every term credited to its source in its own words, disputed origins said to be disputed; more agents cost more tokens, numbers only from a dated source; no claim a pattern makes agents reliable; playlist made and guide_playlist set before Part 1 uploads",
       "watermark": true,
       "guide_playlist": "PLeLlr_yqC8P8",
       "generation": 6,
-      "guide_replaced_youtube_url": "https://youtu.be/1WjQleJzVug",
-      "guide_replaced_note": "2026-12-23: Jabran \"A2A is mispronounced... make a new one, then replace the one on YouTube\"; narration now A.2.A.; new KSHtg_bEZeY public and old 1WjQleJzVug private on 2026-12-24",
-      "guide_youtube_url": "https://youtu.be/KSHtg_bEZeY",
-      "guide_uploaded_on": "2026-12-24",
-      "guide_visibility": "public"
+      "guide_replaced_youtube_url": [
+        "https://youtu.be/1WjQleJzVug",
+        "https://youtu.be/KSHtg_bEZeY"
+      ],
+      "guide_replaced_note": "2026-12-23/24: A2A mispronounced; first redo said A.2.A. (KSHtg_bEZeY, still wrong to Jabran); second redo says \"A, two, A,\" (his pick P3). Jabran 2026-12-24: delete the old videos once the new one is live."
     },
     {
       "name": "Agent Orchestration 14 - Dynamic Workflows",
@@ -16423,55 +16423,70 @@
       "series": "Claude Code Best Practices",
       "part": 1,
       "brand": "CLAUDE CODE BEST PRACTICES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Code Setup: Rethinking Claude Code Best Practices, Anthropic's New Guide Explained",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY",
+      "guide_youtube_url": "https://youtu.be/2TnXrljkuqE",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-28T19:00:00Z",
+      "guide_visibility": "private until Mon 28 Dec 2026 14:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Best Practices 2 - CLAUDE.md Audit",
       "series": "Claude Code Best Practices",
       "part": 2,
       "brand": "CLAUDE CODE BEST PRACTICES",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "Claude Code CLAUDE.md: Run /doctor prompt-audit | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY",
+      "guide_youtube_url": "https://youtu.be/15x5JS1Njws",
+      "guide_uploaded_on": "2026-12-24",
+      "generation": 6,
+      "guide_publish_at": "2026-12-29T15:00:00Z",
+      "guide_visibility": "private until Tue 29 Dec 2026 10:00 EST, then public automatically"
     },
     {
       "name": "Claude Code Best Practices 3 - Auto Mode",
       "series": "Claude Code Best Practices",
       "part": 3,
       "brand": "CLAUDE CODE BEST PRACTICES",
-      "guide": "new",
+      "guide": "render approved",
       "title": "Claude Code Auto Mode: Stop Approving Every Command | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY"
     },
     {
       "name": "Claude Code Best Practices 4 - Sandbox and Cloud",
       "series": "Claude Code Best Practices",
       "part": 4,
       "brand": "CLAUDE CODE BEST PRACTICES",
-      "guide": "new",
+      "guide": "render approved",
       "title": "Claude Code Sandbox and Cloud: Run Long Tasks Safely | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY"
     },
     {
       "name": "Claude Code Best Practices 5 - Stop Hooks",
       "series": "Claude Code Best Practices",
       "part": 5,
       "brand": "CLAUDE CODE BEST PRACTICES",
-      "guide": "new",
+      "guide": "render approved",
       "title": "Claude Code Hooks: Make Claude Pass Your Checks | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY"
     },
     {
       "name": "Claude Code Best Practices 6 - PR Review",
@@ -16482,7 +16497,8 @@
       "title": "Claude Code Review: Let Claude Review Every PR First | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
-      "watermark": true
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY"
     },
     {
       "name": "Claude Code Best Practices 7 - Projects",
@@ -16493,6 +16509,73 @@
       "title": "Claude Code Projects: One Session That Starts the Others | Rethinking Claude Code Best Practices",
       "level": "Intermediate",
       "guide_note": "2026-12-23: Anthropic's guide \"Rethinking Claude Code best practices\" by Lydia Hallie (claude.dev, 2026-12-16), part by part, for existing Claude Code users; 7 titles approved by Jabran 2026-12-23, each carrying the guide's title; no open-source repos part (one article, one product); docs only, every claim the guide's or the Claude Code docs'; no logos, no likeness of any real person (Lydia Hallie as text only, spoken \"Anthropic's guide\"); YouTube only; its own new playlist, made by the lead with guide/claude-code-best-practices-kit/make_playlist.py before Part 1 uploads; kit guide/claude-code-best-practices-kit (board module ccb.py), thumbnails guide/creator-thumbnails/claude-code-best-practices (thumbs2 key claude-code-best-practices, prefix ccb_), plan guide/claude-code-best-practices-plan.md, prompt guide/claude-code-best-practices-new-chat-prompt.md, facts guide/claude-code-best-practices-facts.md",
+      "watermark": true,
+      "guide_playlist": "PLLqO1Hyf_-YY"
+    },
+    {
+      "name": "NVIDIA NOCA 1 - Explained",
+      "series": "NVIDIA NOCA",
+      "part": 1,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "NVIDIA NOCA Explained: The Free Open-Source Computer Use Agent, and Who It's For",
+      "level": "Novice",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
+      "watermark": true
+    },
+    {
+      "name": "NVIDIA NOCA 2 - Install",
+      "series": "NVIDIA NOCA",
+      "part": 2,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "NVIDIA NOCA Install: Set Up the Computer Use Agent on Mac, Linux or Windows (WSL2)",
+      "level": "Able",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
+      "watermark": true
+    },
+    {
+      "name": "NVIDIA NOCA 3 - With Claude Code",
+      "series": "NVIDIA NOCA",
+      "part": 3,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "NVIDIA NOCA with Claude Code: Drive a Sandboxed Desktop from Your Terminal",
+      "level": "Able",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
+      "watermark": true
+    },
+    {
+      "name": "NVIDIA NOCA 4 - Five Safety Controls",
+      "series": "NVIDIA NOCA",
+      "part": 4,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "NVIDIA NOCA Safety: The Five Controls That Keep a Computer Use Agent in Scope",
+      "level": "Novice",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
+      "watermark": true
+    },
+    {
+      "name": "NVIDIA NOCA 5 - vs Claude Computer Use",
+      "series": "NVIDIA NOCA",
+      "part": 5,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "Claude Computer Use vs NVIDIA NOCA: Which Should You Use?",
+      "level": "Novice",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
+      "watermark": true
+    },
+    {
+      "name": "NVIDIA NOCA 6 - Modes and MCP",
+      "series": "NVIDIA NOCA",
+      "part": 6,
+      "brand": "NVIDIA NOCA",
+      "guide": "new",
+      "title": "NVIDIA NOCA Modes Explained: Native, Codex and Lite, with MCP Servers and Approvals",
+      "level": "Able",
+      "guide_note": "2026-12-24: NVIDIA NOCA, NVIDIA's experimental open-source computer use toolkit for researchers; 6 titles approved by Jabran 2026-12-24 (\"yes titles OK, post automatically when gates pass\"): AUTOPOST, one at a time; no phrase clears 150, so 3 minutes at most per part; docs only, every command typed from NVIDIA's docs, nothing run by us; target a spare machine or a VM; no logos, no likeness of any real person; no repos part (product series); YouTube only; its own new playlist, made by the lead with guide/nvidia-noca-kit/make_playlist.py before Part 1 uploads; kit guide/nvidia-noca-kit (board module nca.py), thumbnails guide/creator-thumbnails/nvidia-noca (thumbs2 key nvidia-noca, prefix nca_), plan guide/nvidia-noca-plan.md, prompt guide/nvidia-noca-new-chat-prompt.md, facts guide/nvidia-noca-facts.md, writer brief guide/creator-series-kit/WRITER-BRIEF-noca.md",
       "watermark": true
     }
   ]
