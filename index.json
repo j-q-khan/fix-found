@@ -17648,13 +17648,18 @@
       "series": "AI Dropshipping",
       "part": 6,
       "brand": "AI Dropshipping",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "10 Open-Source Repos for AI Dropshipping",
       "level": "Novice",
-      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md. 2027-01-01: critic, viewer pass and render check PASS; render approved under his AUTOPOST OK",
       "watermark": true,
       "guide_playlist": "PLav9od1xqw5Q",
-      "not_before": "2027-01-07T14:30"
+      "not_before": "2027-01-07T14:30",
+      "guide_youtube_url": "https://youtu.be/S9PaOOA_ji8",
+      "guide_uploaded_on": "2027-01-01",
+      "generation": 6,
+      "guide_publish_at": "2027-01-07T20:00:00Z",
+      "guide_visibility": "private until Thu 07 Jan 2027 15:00 EST, then public automatically"
     }
   ]
 }
