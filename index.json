@@ -17594,13 +17594,18 @@
       "series": "AI Dropshipping",
       "part": 3,
       "brand": "AI Dropshipping",
-      "guide": "new",
+      "guide": "scheduled",
       "title": "AI Dropshipping Store: Build a Shopify Store with AI, Step by Step",
       "level": "Novice",
-      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md. 2027-01-01: critic, viewer pass and render check PASS; render approved under his AUTOPOST OK",
       "watermark": true,
       "guide_playlist": "PLav9od1xqw5Q",
-      "not_before": "2027-01-07T11:30"
+      "not_before": "2027-01-07T11:30",
+      "guide_youtube_url": "https://youtu.be/6Nvw2JVIKmY",
+      "guide_uploaded_on": "2027-01-01",
+      "generation": 6,
+      "guide_publish_at": "2027-01-07T17:00:00Z",
+      "guide_visibility": "private until Thu 07 Jan 2027 12:00 EST, then public automatically"
     },
     {
       "name": "AI Dropshipping 4 - With Claude",
@@ -17613,7 +17618,7 @@
       "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md",
       "watermark": true,
       "guide_playlist": "PLav9od1xqw5Q",
-      "not_before": "2027-01-07T11:30"
+      "not_before": "2027-01-07T12:30"
     },
     {
       "name": "AI Dropshipping 5 - Ads vs Organic",
@@ -17626,7 +17631,7 @@
       "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md",
       "watermark": true,
       "guide_playlist": "PLav9od1xqw5Q",
-      "not_before": "2027-01-07T11:30"
+      "not_before": "2027-01-07T12:30"
     },
     {
       "name": "AI Dropshipping 6 - 10 Open-Source Repos",
@@ -17639,7 +17644,7 @@
       "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-dropshipping-kit, plan guide/ai-dropshipping-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-dropshipping.md",
       "watermark": true,
       "guide_playlist": "PLav9od1xqw5Q",
-      "not_before": "2027-01-07T11:30"
+      "not_before": "2027-01-07T12:30"
     }
   ]
 }
