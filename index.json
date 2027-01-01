@@ -17660,6 +17660,83 @@
       "generation": 6,
       "guide_publish_at": "2027-01-07T20:00:00Z",
       "guide_visibility": "private until Thu 07 Jan 2027 15:00 EST, then public automatically"
+    },
+    {
+      "name": "AI SEO 1 - How to Get Found",
+      "series": "AI SEO",
+      "part": 1,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO for Beginners: How to Get Your Website Found, Step by Step",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 2 - Keyword Research with Claude",
+      "series": "AI SEO",
+      "part": 2,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO Keyword Research with Claude: Find What People Search For",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 3 - Audit with Claude",
+      "series": "AI SEO",
+      "part": 3,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO Audit with Claude: Check a Page and Get a Fix List",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 4 - Write a Page",
+      "series": "AI SEO",
+      "part": 4,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO Content: Write a Page with AI That Follows Google's Rules",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 5 - ChatGPT and AI Overviews",
+      "series": "AI SEO",
+      "part": 5,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO for ChatGPT and AI Overviews: What Works and What to Skip",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 3 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 6 - Search Console Weekly Check",
+      "series": "AI SEO",
+      "part": 6,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "AI SEO with Google Search Console and Claude: Your Weekly Check",
+      "level": "Mid",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
+    },
+    {
+      "name": "AI SEO 7 - 10 Open-Source Repos",
+      "series": "AI SEO",
+      "part": 7,
+      "brand": "AI SEO",
+      "guide": "new",
+      "title": "10 Open-Source Repos for AI SEO",
+      "level": "Novice",
+      "guide_note": "2027-01-01: titles OK by Jabran (\"yes, titles ok, docs only, auto post\"): AUTOPOST at the gates, one at a time, in part order; ElevenLabs Joseph; docs only; 5-6 min; kit guide/ai-seo-kit, plan guide/ai-seo-plan.md, writer brief guide/creator-series-kit/WRITER-BRIEF-aiseo.md",
+      "watermark": true
     }
   ]
 }
